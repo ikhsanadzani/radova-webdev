@@ -1,0 +1,61 @@
+name: "Pull Request Rules"
+
+on:
+  push:
+    branches: [ "work" ]
+  pull_request:
+    branches: [ "work" ]
+
+jobs:
+  # JOB 1: CodeQL (Security Scan untuk JS & HTML)
+  analyze:
+    name: Security Scan (CodeQL)
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+      actions: read
+      contents: read
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Initialize CodeQL (JS & HTML)
+      uses: github/codeql-action/init@v3
+      with:
+        languages: 'javascript-typescript'
+
+    - name: Perform CodeQL Analysis
+      uses: github/codeql-action/analyze@v3
+
+  # JOB 2: Pengecekan Kualitas HTML & Standar Dasar SEO
+  html-seo-check:
+    name: Semantic HTML & SEO Scan
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    # Menggunakan HTMLHint untuk cek struktur semantik HTML
+    - name: Check Semantic HTML
+      uses: htmlhint/htmlhint-action@v2
+      with:
+        rules: 'tagname-lowercase=true,attr-lowercase=true,id-unique=true,src-not-empty=true,alt-require=true,title-require=false'
+
+  # JOB 3: AI Code Reviewer (Hanya berjalan otomatis saat ada Pull Request)
+  ai-review:
+    name: AI Automated Code Review
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write # Diperlukan agar AI bisa memberikan komentar di PR
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    # Menggunakan CodeRabbit AI (Gratis & Tanpa Batas untuk Public Repo)
+    - name: Run AI Code Review
+      uses: coderabbitai/ai-pr-reviewer@latest
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # Token bawaan GitHub, tidak perlu setup manual
