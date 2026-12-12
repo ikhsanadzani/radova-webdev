@@ -7,9 +7,8 @@ on:
     branches: [ "work" ]
 
 jobs:
-  # JOB 1: CodeQL (Security Scan untuk JS & HTML)
   analyze:
-    name: Security Scan (CodeQL)
+    name: Security Validation
     runs-on: ubuntu-latest
     permissions:
       security-events: write
@@ -28,9 +27,8 @@ jobs:
     - name: Perform CodeQL Analysis
       uses: github/codeql-action/analyze@v3
 
-  # JOB 2: Perbaikan Pengecekan Kualitas HTML & Standar Dasar SEO
   html-seo-check:
-    name: Semantic HTML & SEO Scan
+    name: Structure Validation
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repository
@@ -41,14 +39,12 @@ jobs:
       with:
         node-version: '20'
 
-    # Menjalankan HTMLHint langsung menggunakan npx (Gratis, aman, dan tanpa error repository)
     - name: Check Semantic HTML & SEO
       run: |
         npx htmlhint "**/*.html" --rules "tagname-lowercase=true,attr-lowercase=true,id-unique=true,src-not-empty=true,alt-require=true,title-require=true"
 
-  # JOB 3: AI Code Reviewer (Berjalan otomatis saat ada Pull Request)
   ai-review:
-    name: AI Automated Code Review
+    name: Comprehensive Review
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     permissions:
@@ -58,7 +54,7 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v4
 
-    - name: Run AI Code Review
+    - name: Final Validation Review
       uses: coderabbitai/ai-pr-reviewer@latest
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
