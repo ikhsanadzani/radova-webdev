@@ -7,7 +7,7 @@ on:
     branches: [ "work" ]
 
 jobs:
-  analyze:
+  core-analyze:
     name: Security Validation
     runs-on: ubuntu-latest
     permissions:
@@ -19,31 +19,39 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v4
 
-    - name: Initialize CodeQL (JS & HTML)
+    - name: Set up Environtment
       uses: github/codeql-action/init@v3
       with:
         languages: 'javascript-typescript'
 
-    - name: Perform CodeQL Analysis
+    - name: Starting Audit
       uses: github/codeql-action/analyze@v3
 
-  html-seo-check:
-    name: Structure Validation
+  html-analyze:
+    name: Performance Analysis
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
 
-    - name: Set up Node.js
+    - name: Set up Environtment
       uses: actions/setup-node@v4
       with:
         node-version: '20'
 
-    - name: Check Semantic HTML & SEO
-      run: |
-        npx htmlhint "**/*.html" --rules "tagname-lowercase=true,attr-lowercase=true,id-unique=true,src-not-empty=true,alt-require=true,title-require=true"
+    - name: Prepare Requirement
+      run: npm install -g @lhci/cli@0.13.x
 
-  ai-review:
+    - name: Starting Audit
+      run: |
+        lhci healthcheck
+        npx lhci autorun --collect.staticDistDir=. --collect.numberOfRuns=3 \
+          --assert.assertions.accessibility="['error', {'minScore': 0.99}]" \
+          --assert.assertions.seo="['error', {'minScore': 0.99}]" \
+          --assert.assertions.best-practices="['error', {'minScore': 0.99}]" \
+          --assert.assertions.performance="['error', {'minScore': 0.99}]"
+
+  last-analyze:
     name: Comprehensive Review
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
@@ -54,7 +62,7 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v4
 
-    - name: Final Validation Review
+    - name: Starting Audit
       uses: coderabbitai/ai-pr-reviewer@latest
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
