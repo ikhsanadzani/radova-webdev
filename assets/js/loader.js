@@ -37,9 +37,9 @@
     loaded = true;
     events.forEach(function (ev) { removeEventListener(ev, load); });
     document.removeEventListener("click", onClick, true);
-    addScript("core.js", function () {
-      addScript("main.js");
-    });
+    // fetch both in parallel; async=false keeps execution order (core before main)
+    addScript("core.js");
+    addScript("main.js");
   }
 
   document.addEventListener("click", onClick, true);
@@ -54,11 +54,16 @@
     }
   } catch (_) {}
 
-  if (document.readyState === "complete" || document.readyState === "interactive") {
-    setTimeout(load, 1);
-  } else {
-    document.addEventListener("DOMContentLoaded", function () {
+  // Only latest/learns load right after DOM ready (as before);
+  // home/about/events wait for the first interaction to keep TBT = 0.
+  var eager = /^(latest|learns)$/.test(document.documentElement.getAttribute("data-section") || "");
+  if (eager) {
+    if (document.readyState === "complete" || document.readyState === "interactive") {
       setTimeout(load, 1);
-    }, { once: true });
+    } else {
+      document.addEventListener("DOMContentLoaded", function () {
+        setTimeout(load, 1);
+      }, { once: true });
+    }
   }
 })();
