@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html data-section="home" lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <script>try{if(localStorage.getItem("radova-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(_){}</script>
+  <title>Radova Linux — Sistem Manajemen Informasi Terpusat.</title>
+  <meta name="description" content="Radova Linux adalah sistem operasi berkinerja tinggi dan berkeamanan ketat untuk arsip, perpustakaan, museum, DAM, repositori institusi, pendidikan, kesehatan, dan data rahasia.">
+  <meta property="og:title" content="Radova Linux — OS Berdaulat untuk Memori Institusi & Data Terklasifikasi">
+  <meta property="og:description" content="Sistem operasi Linux berkinerja tinggi dengan keamanan berlapis yang dirancang untuk arsip, perpustakaan, museum, DAM, repositori institusi, pendidikan, dan kesehatan.">
+  <link rel="canonical" href="https://radova.org/id/">
+  <link rel="icon" type="image/png" href="../assets/media/logo.png">
+<meta name="htmx-config" content='{"allowEval":false,"allowScriptTags":false,"selfRequestsOnly":true,"includeIndicatorStyles":false}'>
+  <link rel="alternate" hreflang="en" href="https://radova.org/">
+  <link rel="alternate" hreflang="id" href="https://radova.org/id/">
+  <link rel="alternate" hreflang="ar" href="https://radova.org/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://radova.org/">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/home.css">
+  </head>
+<body>
+
+  <p class="m-0"><a class="skip-link" href="#main">Langsung ke konten</a></p>
+
+<header class="site-header d-flex items-center justify-between w-full">
+  <a class="brand-lockup d-inline-flex items-center no-underline" href="./">
+    <img src="../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
+    <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+  </a>
+
+  <div id="primary-nav" class="header-menu">
+    <nav aria-label="Navigasi utama">
+      <ul class="nav-list d-flex items-center">
+        <li><a class="no-underline" target="_blank" rel="noopener" href="https://packer.radova.org">Paket</a></li>
+        <li><a class="no-underline" href="https://radova.org/learns/id/">Belajar</a></li>
+        <li><a class="no-underline" href="https://radova.org/events/id/">Acara</a></li>
+        <li><a class="no-underline" href="https://radova.org/latest/id/">Terbaru</a></li>
+      </ul>
+    </nav>
+
+    <div class="dropdown navbar rel">
+      <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">Tentang</button>
+      <div class="menu-arrow" aria-hidden="true"></div>
+      <div class="dropdown-content">
+        <a class="d-content-h" href="https://radova.org/about/id/">Tentang</a>
+        <a class="d-content-r" href="https://radova.org/about/id/history">Sejarah</a>
+        <a class="d-content-c" href="https://radova.org/about/id/contact">Kontak</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Beralih ke mode gelap" aria-pressed="false" title="Beralih ke mode gelap">
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Beralih ke mode gelap</span>
+  </button>
+
+  <button
+    type="button"
+    class="nav-toggle flex-col items-center justify-center m-0 p-0"
+    aria-label="Buka menu navigasi"
+    aria-controls="primary-nav"
+    aria-expanded="false"
+  >
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span class="visually-hidden">Buka menu navigasi</span>
+  </button>
+
+    <div class="lang-menu">
+      <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="ID: pilih bahasa" aria-expanded="false" aria-controls="lang-list"><span>ID</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+      <ul id="lang-list" class="lang-list" hidden>
+        <li><a href="./" hreflang="id" lang="id" aria-current="true">Bahasa Indonesia</a></li>
+        <li><a href="../ar/" hreflang="ar" lang="ar">العربية</a></li>
+        <li><a href="../" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </div>
+</header>
+  <main id="main" tabindex="-1">
+
+    <section id="hero" class="hero rel" aria-labelledby="hero-title">
+      <div class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="SYS // INIT 1 ">
+        <p class="hero-chip d-inline-flex items-center fw-700 m-0">Siap Digunakan<span class="visually-hidden"> — SYS // INIT 1</span></p>
+      </div>
+
+      <div class="hero-split d-grid">
+        <div class="hero-split-left min-w-0">
+          <div class="hero-media">
+            <!-- ponytail: native <img> works both with and without JS/CSS -->
+            <img src="../assets/media/home-page-600.webp" srcset="../assets/media/home-page-400.webp 400w, ../assets/media/home-page-600.webp 600w, ../assets/media/home-page-800.webp 800w, ../assets/media/home-page-1200.webp 1200w" sizes="(min-width: 1280px) 480px, (min-width: 768px) 38vw, 92vw" data-light-src="../assets/media/home-page-600.webp" data-light-srcset="../assets/media/home-page-400.webp 400w, ../assets/media/home-page-600.webp 600w, ../assets/media/home-page-800.webp 800w, ../assets/media/home-page-1200.webp 1200w" data-dark-src="../assets/media/home-page-darkmode-600.webp" data-dark-srcset="../assets/media/home-page-darkmode-400.webp 400w, ../assets/media/home-page-darkmode-600.webp 600w, ../assets/media/home-page-darkmode-800.webp 800w, ../assets/media/home-page-darkmode-1200.webp 1200w" data-active-theme="light" alt="" width="1200" height="675" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+
+        <div class="hero-split-right min-w-0">
+          <h1 id="hero-title">Sistem Operasi untuk <br><span>Lembaga Informasi.</span></h1>
+          <p class="lead hero-lead">Radova Linux dirancang khusus untuk perpustakaan, lembaga kearsipan, museum, dan repositori institusi — memadukan keamanan berlapis dengan pengelolaan informasi siap pakai.</p>
+
+          <p class="hero-actions d-flex items-center flex-wrap m-0">
+            <a href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">Unduh</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur" data-label="JANGAN ULANGI DIRI ANDA" aria-labelledby="fitur-title" class="bg-page">
+      <p class="visually-hidden">// JANGAN ULANGI DIRI ANDA (01)</p>
+      <div class="fitur-head items-end justify-between flex-wrap">
+        <h2 id="fitur-title">Empat Pilar utama dalam <span>satu sistem Linux.</span></h2>
+        <p class="fitur-head-meta font-mono text-muted uppercase m-0">4 PILAR // ARSITEKTUR SISTEM</p>
+      </div>
+
+      <div class="fitur-matrix d-grid">
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">01</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-lightning" aria-hidden="true"></span></span>
+            <h3> Memora </h3>
+            <p>Jalankan aplikasi Memora yang sudah terpasang langsung dari desktop untuk mengelola operasional perpustakaan.</p>
+            <span class="spec-inline-note">Prosesor (CPU): x86_64 Dual-Core 1,5 GHz · Min 2 Core / Rek 4+ Core</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN PERPUSTAKAAN<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">02</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-feather" aria-hidden="true"></span></span>
+            <h3> Evrocks </h3>
+            <p>Akses aplikasi Evrocks bawaan secara instan tanpa perlu memasang atau mengatur software kearsipan tambahan.</p>
+            <span class="spec-inline-note">Memori (RAM): 2 GB RAM · Min 2 GB / Rek 4+ GB</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN ARSIP<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">03</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-git-branch" aria-hidden="true"></span></span>
+            <h3> Coretez </h3>
+            <p>Buka platform Coretez bawaan untuk mengelola aset digital begitu sistem selesai booting.</p>
+            <span class="spec-inline-note">Penyimpanan: 20 GB Ruang · Min 20 GB / Rek 50+ GB NVMe</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN ASET DIGITAL<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">04</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-arrows-clockwise" aria-hidden="true"></span></span>
+            <h3> Linkers </h3>
+            <p>Kelola repositori lembaga dan karya ilmiah dengan cepat melalui platform Linkers yang sudah siap pakai.</p>
+            <span class="spec-inline-note">Layar &amp; Grafis: 1024×768 · Min iGPU / VM / Rek 1080p+</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN REPOSITORI<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="manifesto" data-label="pernyataan" aria-labelledby="manifesto-title" class="bg-page">
+      <!-- ponytail: expose CSS ::before/::after section label to Lynx -->
+      <p class="visually-hidden">// PERNYATAAN (02)</p>
+      <div class="manifesto-grid d-grid">
+        <div class="manifesto-col-left">
+          <h2 id="manifesto-title" class="manifesto-title font-heading fw-900 text-heading m-0" data-sub="FILOSOFI // ARSITEKTUR ZERO-TRUST">Simpel saja, <br><span>jangan dipersulit</span></h2>
+          <p class="visually-hidden">FILOSOFI // ARSITEKTUR ZERO-TRUST</p>
+        </div>
+
+        <div class="manifesto-col-right">
+          <p class="manifesto-lead font-heading fw-700 text-heading">Kelola aset Anda tanpa kendala</p>
+          <p class="manifesto-deep text-muted">Radova Linux adalah sistem operasi mandiri yang dirancang khusus untuk pengelolaan arsip lembaga, perpustakaan, dan kedaulatan aset digital.</p>
+
+          
+          <div class="radova-featured-apps" style="margin-bottom:2rem">
+            <h3 style="font-size:1.1rem;margin:0 0 0.65rem">Aplikasi Unggulan Lembaga Informasi</h3>
+            <ul style="margin:0;padding-inline-start:1.2rem;display:grid;gap:0.4rem;list-style:disc;color:var(--text-muted)"><li><strong>Memora</strong> — Katalog perpustakaan, sirkulasi, dan alur kerja bibliografi.</li><li><strong>Evrocks</strong> — Pelestarian arsip jangka panjang dan verifikasi integritas.</li><li><strong>Coretez</strong> — Manajemen Aset Digital (DAM) terpusat untuk koleksi media.</li><li><strong>Linkers</strong> — Repositori institusi dan sinkronisasi metadata karya ilmiah.</li></ul>
+          </div>
+          <div class="swiss-ledger d-grid">
+            <article class="ledger-item m-0 rel" data-index="01 /">
+              <h3><span class="visually-hidden">01 / </span>Performa Tinggi</h3>
+              <p>Memangkas proses latar belakang yang tidak perlu agar perangkat Anda dapat memproses katalog besar dan berkas media dengan cepat.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="02 /">
+              <h3><span class="visually-hidden">02 / </span>Keamanan Berlapis</h3>
+              <p>Melindungi basis data lembaga dan arsip lokal lewat pengamanan kernel Linux serta kontrol akses yang ketat.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="03 /">
+              <h3><span class="visually-hidden">03 / </span>Kontrol Aset Terpusat</h3>
+              <p>Unggah, beri tag, dan temukan kembali aset lembaga Anda melalui satu aplikasi terpusat.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="04 /">
+              <h3><span class="visually-hidden">04 / </span>Kedaulatan Data</h3>
+              <p>Kendali penuh ada di tangan lembaga Anda atas seluruh katalog, arsip, dan berkas digital di atas Linux.</p>
+            </article>
+          </div>
+
+          <blockquote class="manifesto-quote">
+            <p>"Hari ini harus lebih baik dari hari esok"</p>
+            <cite> - null</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPONSOR SECTION (commented out sementara)
+    <section id="sponsor" data-label="Sponsor" aria-labelledby="sponsor-title" class="bg-page">
+      <p class="visually-hidden">// SPONSOR (03)</p>
+      <div class="sponsor-golden">
+        <div class="sponsor-showcase">
+          <article class="sponsor-tier-lead">
+            <p class="sponsor-kicker">01 // MITRA INSTITUSI UTAMA</p>
+            <div>
+              <h3>Sponsor Institusi Terbuka</h3>
+              <p>Dukung infrastruktur Linux berdaulat bagi perpustakaan, lembaga arsip, museum, dan repositori akademik.</p>
+            </div>
+            <span class="sponsor-slot-pill">Slot Terbuka · 2026</span>
+          </article>
+          <article class="sponsor-tier-card">
+            <p class="sponsor-kicker">02 // INFRASTRUKTUR</p>
+            <h3>Mirror &amp; Server Build</h3>
+            <p>Dukung bandwidth mirror ISO, server build paket, atau node penyimpanan arsip.</p>
+          </article>
+          <article class="sponsor-tier-card">
+            <p class="sponsor-kicker">03 // KOMUNITAS</p>
+            <h3>Riset &amp; Hibah</h3>
+            <p>Danai pengembangan perangkat lunak pelestarian terbuka, dokumentasi, dan uji coba institusi.</p>
+          </article>
+        </div>
+
+        <aside class="sponsor-cta-panel" aria-labelledby="sponsor-title">
+          <div>
+            <p class="sponsor-kicker">GOLDEN RATIO // KEMITRAAN</p>
+            <h2 id="sponsor-title">Dukung ekosistem <span>memori institusi.</span></h2>
+            <p>Setiap dukungan sponsor dialokasikan langsung untuk audit keamanan independen, uji perangkat keras, dan distribusi gratis bagi lembaga publik.</p>
+            <ul class="sponsor-benefits">
+              <li>Laporan transparan &amp; rilis berlisensi MIT</li>
+              <li>Pencantuman logo &amp; kredit mitra pada catatan rilis</li>
+              <li>Kanal teknis langsung untuk pilot implementasi</li>
+            </ul>
+          </div>
+          <p class="m-0">
+            <a href="https://radova.org/about/id/contact" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">Jadi Sponsor</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+    END SPONSOR SECTION -->
+
+    <!-- Old #spesifikasi commented out per revision:
+    <section id="spesifikasi" data-label="Kebutuhan Sistem" aria-labelledby="spesifikasi-title" class="bg-page">
+      <p class="visually-hidden">// KEBUTUHAN SISTEM (03)</p>
+      <h2 id="spesifikasi-title" class="section-center font-heading fw-900 text-heading">Tak perlu perangkat mahal.</h2>
+      <p class="lead section-lead text-muted">Radova Linux berjalan ringan baik di komputer perpustakaan yang sudah ada maupun workstation arsip modern.</p>
+
+      <div class="specs-grid d-grid">
+        <article class="spec-card d-flex flex-col rel" data-icon="cpu">
+          <h3>Prosesor (CPU)</h3>
+          <p class="spec-val font-mono"><strong>x86_64 Dual-Core 1,5 GHz</strong></p>
+          <p>Mendukung prosesor Intel dan AMD 64-bit standar untuk menjalankan Memora, Evrocks, dan Coretez dengan lancar.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimal</dt><dd>2 Core</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Disarankan</dt><dd>4 Core+</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="memory">
+          <h3>Memori (RAM)</h3>
+          <p class="spec-val font-mono"><strong>2 GB RAM</strong></p>
+          <p>Menyisakan ruang memori yang lega untuk mengindeks katalog perpustakaan sambil membuka arsip digital.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimal</dt><dd>2 GB</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Disarankan</dt><dd>4 GB+</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="hard-drives">
+          <h3>Penyimpanan</h3>
+          <p class="spec-val font-mono"><strong>Ruang Kosong 20 GB</strong></p>
+          <p>Ukuran instalasi ringkas dengan enkripsi disk penuh untuk menjaga keamanan data lembaga dan aset digital lokal.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimal</dt><dd>20 GB</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Disarankan</dt><dd>50+ GB NVMe</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="monitor">
+          <h3>Layar & Grafis</h3>
+          <p class="spec-val font-mono"><strong>Resolusi 1024×768</strong></p>
+          <p>Berjalan baik di grafis bawaan Intel/AMD maupun layar virtual agar dokumen tetap terbaca jelas.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimal</dt><dd>iGPU / VM</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Disarankan</dt><dd>1080p+</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+    -->
+
+  </main>
+
+  <footer class="site-footer w-full">
+    <div class="footer-grid d-grid">
+      <nav class="footer-col d-block" aria-label="Tentang Radova">
+        <h2 class="footer-heading font-heading fw-700 text-white">Tentang Radova</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://radova.org/about/id/">Tentang</a></li>
+          <li><a class="no-underline" href="https://radova.org/about/id/history">Sejarah</a></li>
+          <li><a class="no-underline" href="https://radova.org/latest/id/">Terbaru</a></li>
+          <li><a class="no-underline" href="https://radova.org/events/id/">Acara</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="Sumber Daya">
+        <h2 class="footer-heading font-heading fw-700 text-white">Sumber Daya</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" target="_blank" rel="noopener" href="https://packer.radova.org">Paket</a></li>
+          <li><a class="no-underline" target="_blank" rel="noopener" href="https://wiki.radova.org">Wiki</a></li>
+          <li><a class="no-underline" href="https://radova.org/learns/id/">Belajar</a></li>
+          <li><a class="no-underline" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">Unduh ISO</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="Pilar Utama">
+        <h2 class="footer-heading font-heading fw-700 text-white">Pilar Utama</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="#fitur">Memora</a></li>
+          <li><a class="no-underline" href="#fitur">Evrocks</a></li>
+          <li><a class="no-underline" href="#fitur">Coretez</a></li>
+          <li><a class="no-underline" href="#fitur">Linkers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="Bantuan & Spesifikasi">
+        <h2 class="footer-heading font-heading fw-700 text-white">Bantuan & Spesifikasi</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://radova.org/about/id/contact">Kontak</a></li>
+          <li><a class="no-underline" href="#spesifikasi">Kebutuhan Sistem</a></li>
+          <li><a class="no-underline" href="https://radova.org/latest/id/security/">Info Keamanan</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom d-flex flex-col items-start">
+      <div class="footer-brand-bar d-flex flex-wrap items-center">
+        <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
+          <img src="../assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+          <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+        </span>
+        <p class="footer-copy m-0">© 2026 yuros.org · Dirilis di bawah Lisensi MIT</p>
+      </div>
+
+      <a class="footer-top font-mono fw-700 uppercase no-underline" href="#main">Ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/loader.js" defer></script>
+</body>
+</html>

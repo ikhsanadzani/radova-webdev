@@ -1,8 +1,365 @@
-<html>
-  <head>
-    <title>Test</title>
+<!DOCTYPE html>
+<html data-section="home" lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <script>try{if(localStorage.getItem("radova-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(_){}</script>
+  <title>Radova Linux — Centralized Information Management System.</title>
+  <meta name="description" content="Radova Linux is a high-performance, hardened OS built for archives, libraries, museums, DAM, institutional repositories, education, healthcare, and classified data.">
+  <meta property="og:title" content="Radova Linux — Sovereign OS for Institutional Memory & Classified Data">
+  <meta property="og:description" content="A high-performance, security-hardened Linux operating system engineered for archives, libraries, museums, DAM, institutional repositories, education, healthcare, and classified information.">
+  <link rel="canonical" href="https://radova.org/">
+  <link rel="icon" type="image/png" href="assets/media/logo.png">
+<meta name="htmx-config" content='{"allowEval":false,"allowScriptTags":false,"selfRequestsOnly":true,"includeIndicatorStyles":false}'>
+  <link rel="alternate" hreflang="en" href="https://radova.org/">
+  <link rel="alternate" hreflang="id" href="https://radova.org/id/">
+  <link rel="alternate" hreflang="ar" href="https://radova.org/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://radova.org/">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/pages/home.css">
   </head>
-  <body>
-    <h1>karim</h1>
-  </body>
+<body>
+
+  <p class="m-0"><a class="skip-link" href="#main">Skip to content</a></p>
+
+<header class="site-header d-flex items-center justify-between w-full">
+  <a class="brand-lockup d-inline-flex items-center no-underline" href="./">
+    <img src="assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
+    <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+  </a>
+
+  <div id="primary-nav" class="header-menu">
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list d-flex items-center">
+        <li><a class="no-underline" target="_blank" rel="noopener" href="https://packer.radova.org">Packages</a></li>
+        <li><a class="no-underline" href="https://radova.org/learns/">Learning</a></li>
+        <li><a class="no-underline" href="https://radova.org/events/">Events</a></li>
+        <li><a class="no-underline" href="https://radova.org/latest/">Latest</a></li>
+      </ul>
+    </nav>
+
+    <div class="dropdown navbar rel">
+      <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+      <div class="menu-arrow" aria-hidden="true"></div>
+      <div class="dropdown-content">
+        <a class="d-content-h" href="https://radova.org/about/">About</a>
+        <a class="d-content-r" href="https://radova.org/about/history">History</a>
+        <a class="d-content-c" href="https://radova.org/about/contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
+  </button>
+
+  <button
+    type="button"
+    class="nav-toggle flex-col items-center justify-center m-0 p-0"
+    aria-label="Open navigation menu"
+    aria-controls="primary-nav"
+    aria-expanded="false"
+  >
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span class="visually-hidden">Open navigation menu</span>
+  </button>
+
+    <div class="lang-menu">
+      <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+      <ul id="lang-list" class="lang-list" hidden>
+        <li><a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+        <li><a href="ar/" hreflang="ar" lang="ar">العربية</a></li>
+        <li><a href="./" hreflang="en" lang="en" aria-current="true">English</a></li>
+      </ul>
+    </div>
+</header>
+  <main id="main" tabindex="-1">
+
+    <section id="hero" class="hero rel" aria-labelledby="hero-title">
+      <div class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="SYS // INIT 1 ">
+        <p class="hero-chip d-inline-flex items-center fw-700 m-0">Ready to Rock<span class="visually-hidden"> — SYS // INIT 1</span></p>
+      </div>
+
+      <div class="hero-split d-grid">
+        <div class="hero-split-left min-w-0">
+          <div class="hero-media">
+            <!-- ponytail: native <img> works both with and without JS/CSS -->
+            <img src="assets/media/home-page-600.webp" srcset="assets/media/home-page-400.webp 400w, assets/media/home-page-600.webp 600w, assets/media/home-page-800.webp 800w, assets/media/home-page-1200.webp 1200w" sizes="(min-width: 1280px) 480px, (min-width: 768px) 38vw, 92vw" data-light-src="assets/media/home-page-600.webp" data-light-srcset="assets/media/home-page-400.webp 400w, assets/media/home-page-600.webp 600w, assets/media/home-page-800.webp 800w, assets/media/home-page-1200.webp 1200w" data-dark-src="assets/media/home-page-darkmode-600.webp" data-dark-srcset="assets/media/home-page-darkmode-400.webp 400w, assets/media/home-page-darkmode-600.webp 600w, assets/media/home-page-darkmode-800.webp 800w, assets/media/home-page-darkmode-1200.webp 1200w" data-active-theme="light" alt="" width="1200" height="675" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+
+        <div class="hero-split-right min-w-0">
+          <h1 id="hero-title">Sovereign OS for <br><span>Information Institutions.</span></h1>
+          <p class="lead hero-lead">Radova Linux is engineered for libraries, archives, museums, and institutional repositories — combining zero-trust security with ready-to-use information management out of the box.</p>
+
+          <p class="hero-actions d-flex items-center flex-wrap m-0">
+            <a href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">Download</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur" data-label="DONT REPEAT YOURSELF" aria-labelledby="fitur-title" class="bg-page">
+      <p class="visually-hidden">// DONT REPEAT YOURSELF (01)</p>
+      <div class="fitur-head items-end justify-between flex-wrap">
+        <h2 id="fitur-title">Four core Pillars built <span>into one Linux system.</span></h2>
+        <p class="fitur-head-meta font-mono text-muted uppercase m-0">4 PILLARS // SYSTEM ARCHITECTURE</p>
+      </div>
+
+      <div class="fitur-matrix d-grid">
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">01</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-lightning" aria-hidden="true"></span></span>
+            <h3> Memora </h3>
+            <p>Launch the pre-integrated Memora application directly from your desktop to run library operations.</p>
+            <span class="spec-inline-note">Processor (CPU): x86_64 Dual-Core 1.5 GHz · Min 2 Cores / Rec 4+ Cores</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">LIBRARY MANAGEMENT<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Status On Development</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">02</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-feather" aria-hidden="true"></span></span>
+            <h3> Evrocks </h3>
+            <p>Access the pre-installed Evrocks application immediately without setting up external archival software manually.</p>
+            <span class="spec-inline-note">Memory (RAM): 2 GB RAM · Min 2 GB / Rec 4+ GB</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">ARCHIVE MANAGEMENT<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Status On Development</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">03</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-git-branch" aria-hidden="true"></span></span>
+            <h3> Coretez </h3>
+            <p>Open the built-in Coretez platform to handle digital asset management right after booting.</p>
+            <span class="spec-inline-note">Storage: 20 GB Space · Min 20 GB / Rec 50+ GB NVMe</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">DAM MANAGEMENT<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Status On Development</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">04</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-arrows-clockwise" aria-hidden="true"></span></span>
+            <h3> Linkers </h3>
+            <p>Manage institutional repositories and academic works immediately through the pre-configured Linkers platform.</p>
+            <span class="spec-inline-note">Display &amp; Graphics: 1024×768 · Min iGPU / VM / Rec 1080p+</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">REPOSITORY MANAGEMENT<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Status On Development</strong></span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="manifesto" data-label="statement" aria-labelledby="manifesto-title" class="bg-page">
+      <!-- ponytail: expose CSS ::before/::after section label to Lynx -->
+      <p class="visually-hidden">// STATEMENT (02)</p>
+      <div class="manifesto-grid d-grid">
+        <div class="manifesto-col-left">
+          <h2 id="manifesto-title" class="manifesto-title font-heading fw-900 text-heading m-0" data-sub="PHILOSOPHY // ZERO-TRUST ARCHITECTURE">Keep it, <br><span>simple stupid</span></h2>
+          <p class="visually-hidden">PHILOSOPHY // ZERO-TRUST ARCHITECTURE</p>
+        </div>
+
+        <div class="manifesto-col-right">
+          <p class="manifesto-lead font-heading fw-700 text-heading">Manage your assets flawlessly</p>
+          <p class="manifesto-deep text-muted">Radova Linux delivers an autonomous operating system built for institutional memory, archives, and digital asset sovereignty.</p>
+
+          
+          <div class="radova-featured-apps" style="margin-bottom:2rem">
+            <h3 style="font-size:1.1rem;margin:0 0 0.65rem">Pre-Integrated Institutional Applications</h3>
+            <ul style="margin:0;padding-inline-start:1.2rem;display:grid;gap:0.4rem;list-style:disc;color:var(--text-muted)"><li><strong>Memora</strong> — Library catalog, circulation, and bibliographic workflows.</li><li><strong>Evrocks</strong> — Long-term archival preservation and checksum integrity.</li><li><strong>Coretez</strong> — Centralized Digital Asset Management (DAM) media pools.</li><li><strong>Linkers</strong> — Open institutional repository and academic metadata sync.</li></ul>
+          </div>
+          <div class="swiss-ledger d-grid">
+            <article class="ledger-item m-0 rel" data-index="01 /">
+              <h3><span class="visually-hidden">01 / </span>Performance</h3>
+              <p>Strips unnecessary background processes so your hardware processes large catalogs and media files quickly.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="02 /">
+              <h3><span class="visually-hidden">02 / </span>Hardening</h3>
+              <p>Protects institutional databases and local archives through strict Linux kernel security and access controls.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="03 /">
+              <h3><span class="visually-hidden">03 / </span>Centralized Asset Control</h3>
+              <p>Upload, tag, and retrieve institutional assets using the centralized application.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="04 /">
+              <h3><span class="visually-hidden">04 / </span>Data Sovereignty</h3>
+              <p>Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.</p>
+            </article>
+          </div>
+
+          <blockquote class="manifesto-quote">
+            <p>"Today must be better than tomorrow"</p>
+            <cite> - null</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPONSOR SECTION (commented out sementara)
+    <section id="sponsor" data-label="Sponsors" aria-labelledby="sponsor-title" class="bg-page">
+      <p class="visually-hidden">// SPONSORS (03)</p>
+      <div class="sponsor-golden">
+        <div class="sponsor-showcase">
+          <article class="sponsor-tier-lead">
+            <p class="sponsor-kicker">01 // FOUNDING INSTITUTIONAL PARTNER</p>
+            <div>
+              <h3>Open Institutional Sponsorship</h3>
+              <p>Support sovereign Linux infrastructure for libraries, public archives, museums, and academic repositories worldwide.</p>
+            </div>
+            <span class="sponsor-slot-pill">Slot Open · 2026 Cohort</span>
+          </article>
+          <article class="sponsor-tier-card">
+            <p class="sponsor-kicker">02 // INFRASTRUCTURE</p>
+            <h3>Mirror &amp; Build Nodes</h3>
+            <p>Sponsor ISO mirror bandwidth, reproducible package builders, or archival storage nodes.</p>
+          </article>
+          <article class="sponsor-tier-card">
+            <p class="sponsor-kicker">03 // COMMUNITY</p>
+            <h3>Research &amp; Grants</h3>
+            <p>Back open-source preservation tools, documentation sprints, and institutional pilots.</p>
+          </article>
+        </div>
+
+        <aside class="sponsor-cta-panel" aria-labelledby="sponsor-title">
+          <div>
+            <p class="sponsor-kicker">GOLDEN RATIO // PARTNERSHIP</p>
+            <h2 id="sponsor-title">Back open <span>institutional memory.</span></h2>
+            <p>Every sponsorship directly funds independent security audits, hardware testing, and free distribution for public-interest institutions.</p>
+            <ul class="sponsor-benefits">
+              <li>Transparent public ledger &amp; MIT-licensed deliverables</li>
+              <li>Logo &amp; institutional credit on release notes</li>
+              <li>Direct engineering channel for deployment pilots</li>
+            </ul>
+          </div>
+          <p class="m-0">
+            <a href="https://radova.org/about/contact" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">Become a Sponsor</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+    END SPONSOR SECTION -->
+
+    <!-- Old #spesifikasi commented out per revision:
+    <section id="spesifikasi" data-label="Requirements" aria-labelledby="spesifikasi-title" class="bg-page">
+      <p class="visually-hidden">// REQUIREMENTS (03)</p>
+      <h2 id="spesifikasi-title" class="section-center font-heading fw-900 text-heading">No flagship hardware.</h2>
+      <p class="lead section-lead text-muted">Radova Linux runs effortlessly on existing library computers and modern archival workstations alike.</p>
+
+      <div class="specs-grid d-grid">
+        <article class="spec-card d-flex flex-col rel" data-icon="cpu">
+          <h3>Processor (CPU)</h3>
+          <p class="spec-val font-mono"><strong>x86_64 Dual-Core 1.5 GHz</strong></p>
+          <p>Supports standard 64-bit Intel and AMD processors to run Memora, Evrocks, and Coretez smoothly.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimum</dt><dd>2 Cores</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Recommended</dt><dd>4 Cores+</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="memory">
+          <h3>Memory (RAM)</h3>
+          <p class="spec-val font-mono"><strong>2 GB RAM</strong></p>
+          <p>Leaves plenty of memory headroom to index library catalogs and browse digital archives simultaneously.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimum</dt><dd>2 GB</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Recommended</dt><dd>4 GB+</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="hard-drives">
+          <h3>Storage</h3>
+          <p class="spec-val font-mono"><strong>20 GB Storage Space</strong></p>
+          <p>Compact base installation with full-disk encryption to protect institutional records and local digital assets.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimum</dt><dd>20 GB</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Recommended</dt><dd>50+ GB NVMe</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="monitor">
+          <h3>Display & Graphics</h3>
+          <p class="spec-val font-mono"><strong>1024×768 Resolution</strong></p>
+          <p>Works on integrated Intel or AMD graphics and virtualized displays for clear document viewing.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>Minimum</dt><dd>iGPU / VM</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>Recommended</dt><dd>1080p+</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+    -->
+
+  </main>
+
+  <footer class="site-footer w-full">
+    <div class="footer-grid d-grid">
+      <nav class="footer-col d-block" aria-label="Learn About Radova">
+        <h2 class="footer-heading font-heading fw-700 text-white">Learn About Radova</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://radova.org/about/">About</a></li>
+          <li><a class="no-underline" href="https://radova.org/about/history">History</a></li>
+          <li><a class="no-underline" href="https://radova.org/latest/">Latest</a></li>
+          <li><a class="no-underline" href="https://radova.org/events/">Events</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="Resources">
+        <h2 class="footer-heading font-heading fw-700 text-white">Resources</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" target="_blank" rel="noopener" href="https://packer.radova.org">Packages</a></li>
+          <li><a class="no-underline" target="_blank" rel="noopener" href="https://wiki.radova.org">Wiki</a></li>
+          <li><a class="no-underline" href="https://radova.org/learns/">Learning</a></li>
+          <li><a class="no-underline" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">Download ISO</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="Core Pillars">
+        <h2 class="footer-heading font-heading fw-700 text-white">Core Pillars</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="#fitur">Memora</a></li>
+          <li><a class="no-underline" href="#fitur">Evrocks</a></li>
+          <li><a class="no-underline" href="#fitur">Coretez</a></li>
+          <li><a class="no-underline" href="#fitur">Linkers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="Help & Specs">
+        <h2 class="footer-heading font-heading fw-700 text-white">Help & Specs</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://radova.org/about/contact">Contact</a></li>
+          <li><a class="no-underline" href="#spesifikasi">System Requirements</a></li>
+          <li><a class="no-underline" href="https://radova.org/latest/security/">Security Advisories</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom d-flex flex-col items-start">
+      <div class="footer-brand-bar d-flex flex-wrap items-center">
+        <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
+          <img src="assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+          <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+        </span>
+        <p class="footer-copy m-0">© 2026 yuros.org · Released under the MIT License</p>
+      </div>
+
+      <a class="footer-top font-mono fw-700 uppercase no-underline" href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/loader.js" defer></script>
+</body>
 </html>

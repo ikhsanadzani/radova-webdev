@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html data-section="home" lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <script>try{if(localStorage.getItem("radova-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(_){}</script>
+  <title>Radova Linux — نظام مركزي لإدارة المعلومات.</title>
+  <meta name="description" content="Radova Linux هو نظام تشغيل عالي الأداء ومحصّن أمنيًا صُمّم للأرشيفات والمكتبات والمتاحف وإدارة الأصول الرقمية والمستودعات المؤسسية والتعليم والرعاية الصحية والبيانات المصنّفة.">
+  <meta property="og:title" content="Radova Linux — نظام تشغيل سيادي للذاكرة المؤسسية والبيانات المصنّفة">
+  <meta property="og:description" content="نظام تشغيل لينكس عالي الأداء ومحصّن أمنيًا صُمّم للأرشيفات والمكتبات والمتاحف وإدارة الأصول الرقمية والمستودعات المؤسسية والتعليم والرعاية الصحية.">
+  <link rel="canonical" href="https://radova.org/ar/">
+  <link rel="icon" type="image/png" href="../assets/media/logo.png">
+<meta name="htmx-config" content='{"allowEval":false,"allowScriptTags":false,"selfRequestsOnly":true,"includeIndicatorStyles":false}'>
+  <link rel="alternate" hreflang="en" href="https://radova.org/">
+  <link rel="alternate" hreflang="id" href="https://radova.org/id/">
+  <link rel="alternate" hreflang="ar" href="https://radova.org/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://radova.org/">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/home.css">
+  </head>
+<body>
+
+  <p class="m-0"><a class="skip-link" href="#main">انتقل إلى المحتوى</a></p>
+
+<header class="site-header d-flex items-center justify-between w-full">
+  <a class="brand-lockup d-inline-flex items-center no-underline" href="./">
+    <img src="../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
+    <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+  </a>
+
+  <div id="primary-nav" class="header-menu">
+    <nav aria-label="التنقل الرئيسي">
+      <ul class="nav-list d-flex items-center">
+        <li><a class="no-underline" target="_blank" rel="noopener" href="https://packer.radova.org">الحزم</a></li>
+        <li><a class="no-underline" href="https://radova.org/learns/ar/">التعلّم</a></li>
+        <li><a class="no-underline" href="https://radova.org/events/ar/">الفعاليات</a></li>
+        <li><a class="no-underline" href="https://radova.org/latest/ar/">الأحدث</a></li>
+      </ul>
+    </nav>
+
+    <div class="dropdown navbar rel">
+      <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">من نحن</button>
+      <div class="menu-arrow" aria-hidden="true"></div>
+      <div class="dropdown-content">
+        <a class="d-content-h" href="https://radova.org/about/ar/">من نحن</a>
+        <a class="d-content-r" href="https://radova.org/about/ar/history">التاريخ</a>
+        <a class="d-content-c" href="https://radova.org/about/ar/contact">اتصل بنا</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false" title="التبديل إلى الوضع الداكن">
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">التبديل إلى الوضع الداكن</span>
+  </button>
+
+  <button
+    type="button"
+    class="nav-toggle flex-col items-center justify-center m-0 p-0"
+    aria-label="فتح قائمة التنقل"
+    aria-controls="primary-nav"
+    aria-expanded="false"
+  >
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span class="visually-hidden">فتح قائمة التنقل</span>
+  </button>
+
+    <div class="lang-menu">
+      <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="AR: اختر اللغة" aria-expanded="false" aria-controls="lang-list"><span>AR</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+      <ul id="lang-list" class="lang-list" hidden>
+        <li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+        <li><a href="./" hreflang="ar" lang="ar" aria-current="true">العربية</a></li>
+        <li><a href="../" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </div>
+</header>
+  <main id="main" tabindex="-1">
+
+    <section id="hero" class="hero rel" aria-labelledby="hero-title">
+      <div class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="SYS // INIT 1 ">
+        <p class="hero-chip d-inline-flex items-center fw-700 m-0">جاهز للانطلاق<span class="visually-hidden"> — SYS // INIT 1</span></p>
+      </div>
+
+      <div class="hero-split d-grid">
+        <div class="hero-split-left min-w-0">
+          <div class="hero-media">
+            <!-- ponytail: native <img> works both with and without JS/CSS -->
+            <img src="../assets/media/home-page-600.webp" srcset="../assets/media/home-page-400.webp 400w, ../assets/media/home-page-600.webp 600w, ../assets/media/home-page-800.webp 800w, ../assets/media/home-page-1200.webp 1200w" sizes="(min-width: 1280px) 480px, (min-width: 768px) 38vw, 92vw" data-light-src="../assets/media/home-page-600.webp" data-light-srcset="../assets/media/home-page-400.webp 400w, ../assets/media/home-page-600.webp 600w, ../assets/media/home-page-800.webp 800w, ../assets/media/home-page-1200.webp 1200w" data-dark-src="../assets/media/home-page-darkmode-600.webp" data-dark-srcset="../assets/media/home-page-darkmode-400.webp 400w, ../assets/media/home-page-darkmode-600.webp 600w, ../assets/media/home-page-darkmode-800.webp 800w, ../assets/media/home-page-darkmode-1200.webp 1200w" data-active-theme="light" alt="" width="1200" height="675" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+
+        <div class="hero-split-right min-w-0">
+          <h1 id="hero-title">نظام تشغيل مخصّص <br><span>لمؤسسات المعلومات.</span></h1>
+          <p class="lead hero-lead">صُمّم Radova Linux للمكتبات ودور الأرشيف والمتاحف والمستودعات المؤسسية — يجمع بين الأمان المتقدّم وأدوات إدارة المعلومات الجاهزة فور التشغيل.</p>
+
+          <p class="hero-actions d-flex items-center flex-wrap m-0">
+            <a href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">تنزيل</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur" data-label="لا تكرّر نفسك" aria-labelledby="fitur-title" class="bg-page">
+      <p class="visually-hidden">// لا تكرّر نفسك (01)</p>
+      <div class="fitur-head items-end justify-between flex-wrap">
+        <h2 id="fitur-title">أربع ركائز أساسية مدمجة <span>في نظام لينكس واحد.</span></h2>
+        <p class="fitur-head-meta font-mono text-muted uppercase m-0">4 ركائز // بنية النظام</p>
+      </div>
+
+      <div class="fitur-matrix d-grid">
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">01</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-lightning" aria-hidden="true"></span></span>
+            <h3> Memora </h3>
+            <p>شغّل تطبيق Memora المدمج مسبقًا مباشرة من سطح المكتب لإدارة عمليات المكتبة.</p>
+            <span class="spec-inline-note">المعالج (CPU): x86_64 ثنائي النواة 1.5 GHz · أدنى 2 / موصى 4+</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة المكتبات<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">قيد التطوير</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">02</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-feather" aria-hidden="true"></span></span>
+            <h3> Evrocks </h3>
+            <p>استخدم تطبيق Evrocks المثبّت مسبقًا على الفور دون الحاجة إلى إعداد برمجيات أرشفة خارجية يدويًا.</p>
+            <span class="spec-inline-note">الذاكرة (RAM): 2 GB RAM · أدنى 2 GB / موصى 4+ GB</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة الأرشيف<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">قيد التطوير</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">03</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-git-branch" aria-hidden="true"></span></span>
+            <h3> Coretez </h3>
+            <p>افتح منصة Coretez المدمجة لإدارة الأصول الرقمية فور إقلاع النظام.</p>
+            <span class="spec-inline-note">التخزين: 20 GB · أدنى 20 GB / موصى 50+ GB NVMe</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة الأصول الرقمية<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">قيد التطوير</strong></span></p>
+          </div>
+        </article>
+
+        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+          <div class="card-zone-body rel d-flex flex-col items-start">
+            <span class="card-index-pill font-mono fw-700" aria-hidden="true">04</span>
+            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-arrows-clockwise" aria-hidden="true"></span></span>
+            <h3> Linkers </h3>
+            <p>أدِر المستودعات المؤسسية والأعمال الأكاديمية فورًا عبر منصة Linkers المهيّأة مسبقًا.</p>
+            <span class="spec-inline-note">الشاشة والرسوميات: 1024×768 · أدنى iGPU/VM / موصى 1080p+</span>
+          </div>
+          <div class="card-dock mt-auto font-mono w-full">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة المستودعات<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">قيد التطوير</strong></span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="manifesto" data-label="البيان" aria-labelledby="manifesto-title" class="bg-page">
+      <!-- ponytail: expose CSS ::before/::after section label to Lynx -->
+      <p class="visually-hidden">// البيان (02)</p>
+      <div class="manifesto-grid d-grid">
+        <div class="manifesto-col-left">
+          <h2 id="manifesto-title" class="manifesto-title font-heading fw-900 text-heading m-0" data-sub="الفلسفة // بنية انعدام الثقة (ZERO-TRUST)">اجعلها بسيطة، <br><span>بلا تعقيد</span></h2>
+          <p class="visually-hidden">الفلسفة // بنية انعدام الثقة (ZERO-TRUST)</p>
+        </div>
+
+        <div class="manifesto-col-right">
+          <p class="manifesto-lead font-heading fw-700 text-heading">أدِر أصولك بكفاءة تامة</p>
+          <p class="manifesto-deep text-muted">يقدّم Radova Linux نظام تشغيل مستقلًا صُمّم للذاكرة المؤسسية والأرشيفات وسيادة الأصول الرقمية.</p>
+
+          
+          <div class="radova-featured-apps" style="margin-bottom:2rem">
+            <h3 style="font-size:1.1rem;margin:0 0 0.65rem">تطبيقات مؤسسات المعلومات المدمجة</h3>
+            <ul style="margin:0;padding-inline-start:1.2rem;display:grid;gap:0.4rem;list-style:disc;color:var(--text-muted)"><li><strong>Memora</strong> — فهرسة المكتبات وإدارتها وسير العمل الببليوغرافي.</li><li><strong>Evrocks</strong> — الحفظ الأرشيفي طويل الأمد والتحقق من سلامة البيانات.</li><li><strong>Coretez</strong> — إدارة الأصول الرقمية (DAM) المركزية للمجموعات الإعلامية.</li><li><strong>Linkers</strong> — المستودعات المؤسسية ومزامنة البيانات الوصفية العلمية.</li></ul>
+          </div>
+          <div class="swiss-ledger d-grid">
+            <article class="ledger-item m-0 rel" data-index="01 /">
+              <h3><span class="visually-hidden">01 / </span>الأداء</h3>
+              <p>يزيل العمليات الخلفية غير الضرورية ليعالج عتادك الفهارس الضخمة وملفات الوسائط بسرعة فائقة.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="02 /">
+              <h3><span class="visually-hidden">02 / </span>التحصين الأمني</h3>
+              <p>يحمي قواعد البيانات المؤسسية والأرشيفات المحلية عبر أمان صارم لنواة لينكس وضوابط وصول دقيقة.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="03 /">
+              <h3><span class="visually-hidden">03 / </span>تحكم مركزي بالأصول</h3>
+              <p>ارفع الأصول المؤسسية وصنّفها واسترجعها باستخدام التطبيق المركزي الموحّد.</p>
+            </article>
+            <article class="ledger-item m-0 rel" data-index="04 /">
+              <h3><span class="visually-hidden">04 / </span>سيادة البيانات</h3>
+              <p>احتفظ بالملكية المؤسسية الكاملة لفهارسك وأرشيفاتك وملفاتك الرقمية على نظام لينكس.</p>
+            </article>
+          </div>
+
+          <blockquote class="manifesto-quote">
+            <p>"يجب أن يكون اليوم أفضل من الغد"</p>
+            <cite> - null</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPONSOR SECTION (commented out sementara)
+    <section id="sponsor" data-label="الرعاة" aria-labelledby="sponsor-title" class="bg-page">
+      <p class="visually-hidden">// الرعاة (03)</p>
+      <div class="sponsor-golden">
+        <div class="sponsor-showcase">
+          <article class="sponsor-tier-lead">
+            <p class="sponsor-kicker">01 // الشريك المؤسسي الرئيسي</p>
+            <div>
+              <h3>الرعاية المؤسسية المفتوحة</h3>
+              <p>ادعم البنية التحتية المستقلة لنظام Linux للمكتبات ودور الأرشيف والمتاحف والمستودعات الأكاديمية.</p>
+            </div>
+            <span class="sponsor-slot-pill">متاح للرعاية · 2026</span>
+          </article>
+          <article class="sponsor-tier-card">
+            <p class="sponsor-kicker">02 // البنية التحتية</p>
+            <h3>خوادم النسخ والبناء</h3>
+            <p>رعاية سعة خوادم تنزيل ISO أو عقد بناء الحزم أو التخزين الأرشيفي.</p>
+          </article>
+          <article class="sponsor-tier-card">
+            <p class="sponsor-kicker">03 // المجتمع</p>
+            <h3>الأبحاث والمنح</h3>
+            <p>دعم أدوات الحفظ مفتوحة المصدر والتوثيق والتجارب المؤسسية.</p>
+          </article>
+        </div>
+
+        <aside class="sponsor-cta-panel" aria-labelledby="sponsor-title">
+          <div>
+            <p class="sponsor-kicker">النسبة الذهبية // الشراكة</p>
+            <h2 id="sponsor-title">ساهم في دعم <span>الذاكرة المؤسسية.</span></h2>
+            <p>يُخصَّص كل دعم مالي مباشرةً للتدقيق الأمني المستقل واختبار العتاد والتوزيع المجاني للمؤسسات العامة.</p>
+            <ul class="sponsor-benefits">
+              <li>سجل شفاف ومخرجات مرخصة تحت MIT</li>
+              <li>عرض الشعار والتقدير المؤسسي في ملاحظات الإصدار</li>
+              <li>قناة هندسية مباشرة للمشاريع التجريبية</li>
+            </ul>
+          </div>
+          <p class="m-0">
+            <a href="https://radova.org/about/ar/contact" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">كن راعيًا</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+    END SPONSOR SECTION -->
+
+    <!-- Old #spesifikasi commented out per revision:
+    <section id="spesifikasi" data-label="المتطلبات" aria-labelledby="spesifikasi-title" class="bg-page">
+      <p class="visually-hidden">// المتطلبات (03)</p>
+      <h2 id="spesifikasi-title" class="section-center font-heading fw-900 text-heading">لا حاجة إلى عتاد باهظ.</h2>
+      <p class="lead section-lead text-muted">يعمل Radova Linux بسلاسة على حواسيب المكتبات الحالية ومحطات عمل الأرشفة الحديثة على حدٍّ سواء.</p>
+
+      <div class="specs-grid d-grid">
+        <article class="spec-card d-flex flex-col rel" data-icon="cpu">
+          <h3>المعالج (CPU)</h3>
+          <p class="spec-val font-mono"><strong>x86_64 ثنائي النواة 1.5 GHz</strong></p>
+          <p>يدعم معالجات Intel وAMD القياسية بمعمارية 64-بت لتشغيل Memora وEvrocks وCoretez بسلاسة.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>نواتان</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>4 أنوية فأكثر</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="memory">
+          <h3>الذاكرة (RAM)</h3>
+          <p class="spec-val font-mono"><strong>2 GB RAM</strong></p>
+          <p>يوفر مساحة ذاكرة كافية لفهرسة سجلات المكتبة وتصفح الأرشيفات الرقمية في آنٍ واحد.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>2 GB</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>4 GB+</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="hard-drives">
+          <h3>التخزين</h3>
+          <p class="spec-val font-mono"><strong>مساحة تخزين 20 GB</strong></p>
+          <p>تثبيت أساسي مدمج مع تشفير كامل للقرص لحماية السجلات المؤسسية والأصول الرقمية المحلية.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>20 GB</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>50+ GB NVMe</dd></div>
+          </dl>
+        </article>
+
+        <article class="spec-card d-flex flex-col rel" data-icon="monitor">
+          <h3>الشاشة والرسوميات</h3>
+          <p class="spec-val font-mono"><strong>دقة 1024×768</strong></p>
+          <p>يعمل على بطاقات الرسوميات المدمجة من Intel أو AMD والشاشات الافتراضية لعرض المستندات بوضوح.</p>
+          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
+            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>iGPU / VM</dd></div>
+            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>1080p+</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+    -->
+
+  </main>
+
+  <footer class="site-footer w-full">
+    <div class="footer-grid d-grid">
+      <nav class="footer-col d-block" aria-label="تعرّف على Radova">
+        <h2 class="footer-heading font-heading fw-700 text-white">تعرّف على Radova</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://radova.org/about/ar/">من نحن</a></li>
+          <li><a class="no-underline" href="https://radova.org/about/ar/history">التاريخ</a></li>
+          <li><a class="no-underline" href="https://radova.org/latest/ar/">الأحدث</a></li>
+          <li><a class="no-underline" href="https://radova.org/events/ar/">الفعاليات</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="الموارد">
+        <h2 class="footer-heading font-heading fw-700 text-white">الموارد</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" target="_blank" rel="noopener" href="https://packer.radova.org">الحزم</a></li>
+          <li><a class="no-underline" target="_blank" rel="noopener" href="https://wiki.radova.org">ويكي</a></li>
+          <li><a class="no-underline" href="https://radova.org/learns/ar/">التعلّم</a></li>
+          <li><a class="no-underline" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">تنزيل ISO</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="الركائز الأساسية">
+        <h2 class="footer-heading font-heading fw-700 text-white">الركائز الأساسية</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="#fitur">Memora</a></li>
+          <li><a class="no-underline" href="#fitur">Evrocks</a></li>
+          <li><a class="no-underline" href="#fitur">Coretez</a></li>
+          <li><a class="no-underline" href="#fitur">Linkers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col d-block" aria-label="المساعدة والمواصفات">
+        <h2 class="footer-heading font-heading fw-700 text-white">المساعدة والمواصفات</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://radova.org/about/ar/contact">اتصل بنا</a></li>
+          <li><a class="no-underline" href="#spesifikasi">متطلبات النظام</a></li>
+          <li><a class="no-underline" href="https://radova.org/latest/ar/security/">التنبيهات الأمنية</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom d-flex flex-col items-start">
+      <div class="footer-brand-bar d-flex flex-wrap items-center">
+        <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
+          <img src="../assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+          <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+        </span>
+        <p class="footer-copy m-0">© 2026 yuros.org · صدر بموجب رخصة MIT</p>
+      </div>
+
+      <a class="footer-top font-mono fw-700 uppercase no-underline" href="#main">العودة إلى الأعلى ↑</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/loader.js" defer></script>
+</body>
+</html>
