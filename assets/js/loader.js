@@ -37,6 +37,12 @@
     loaded = true;
     events.forEach(function (ev) { removeEventListener(ev, load); });
     document.removeEventListener("click", onClick, true);
+    if (!document.querySelector('link[href*="fonts.css"]')) {
+      var fl = document.createElement("link");
+      fl.rel = "stylesheet";
+      fl.href = new URL("../css/fonts.css", base).href;
+      document.head.appendChild(fl);
+    }
     // fetch both in parallel; async=false keeps execution order (core before main)
     addScript("core.js");
     addScript("main.js");
