@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://radova.org/sitemap.xml
+Sitemap: https://devel.radova.org/sitemap.xml
