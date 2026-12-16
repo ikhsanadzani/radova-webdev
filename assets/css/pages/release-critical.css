@@ -33,8 +33,6 @@
   position: relative;
   min-height: 320px;
   border-bottom: 1px solid var(--border-line);
-  background-image: radial-gradient(var(--border-card) 1px, transparent 1px);
-  background-size: 22px 22px;
   overflow: hidden;
 }
 
