@@ -79,7 +79,7 @@
 :root[data-theme="dark"] .site-footer {
     background: linear-gradient(
         180deg,
-        var(--navy-900) 0%,
+        #17111F 0%,
         var(--navy-950) 100%
     );
     border-top-color: var(--red-600);

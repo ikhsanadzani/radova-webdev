@@ -1,5 +1,6 @@
-/* Radova shared CSS (tokens + base + layout + utilities + components). Built by tools/build-css.sh */
-/* ---- tokens ---- */
+/* Radova shared CSS (tokens + base + layout + utilities + components). */
+
+/* ---- tokens.css ---- */
 :root {
     color-scheme: light;
     --font-heading: "Lato", system-ui, -apple-system, sans-serif;
@@ -43,9 +44,9 @@
 :root[data-theme="dark"] {
     color-scheme: dark;
     --surface-page: #0b0711;
-    --surface-card: #150b52;
-    --surface-subtle: #150b52;
-    --surface-dock: #0e0347;
+    --surface-card: #17111F;
+    --surface-subtle: #17111F;
+    --surface-dock: #120D19;
     --surface-header: rgba(11, 7, 17, 0.88);
     --text-primary: #ffffff;
     --text-heading: #ffffff;
@@ -82,9 +83,9 @@
 :root[data-theme="dark"] {
     color-scheme: dark;
     --surface-page: #0b0711;
-    --surface-card: #150b52;
-    --surface-subtle: #0e0347;
-    --surface-dock: #0e0347;
+    --surface-card: #17111F;
+    --surface-subtle: #17111F;
+    --surface-dock: #120D19;
     --text-primary: #ffffff;
     --text-heading: #ffffff;
     --text-muted: #c4c0d4;
@@ -93,7 +94,7 @@
     --border-card: rgba(196, 192, 212, 0.16);
 }
 
-/* ---- base ---- */
+/* ---- base.css ---- */
 html,
 :root {
     --pico-font-size: 100% !important;
@@ -326,7 +327,7 @@ textarea {
     margin-bottom: 0;
 }
 
-/* ---- layout ---- */
+/* ---- layout.css ---- */
 main > section {
     width: 100%;
     padding-inline: max(var(--pad-x), calc((100% - var(--container-max)) / 2));
@@ -365,7 +366,7 @@ section[data-label]::after {
     pointer-events: none;
 }
 
-/* ---- utilities ---- */
+/* ---- utilities.css ---- */
 .d-flex {
     display: flex;
 }
@@ -460,9 +461,9 @@ section[data-label]::after {
     font-family: var(--font-body);
 }
 
-/* ---- components/header ---- */
+/* ---- components/header.css ---- */
 :root[data-theme="dark"] .lang-menu .lang-list {
-    background: #150b52;
+    background: #17111F;
     border-color: rgba(196, 192, 212, 0.22);
 }
 :root[data-theme="dark"] .lang-menu .lang-list a {
@@ -821,7 +822,7 @@ button.btn-theme + button.btn-lang {
 :root[data-theme="dark"] .dropdown-content button.d-content-back:hover,
 :root[data-theme="dark"] button.btn-theme:hover,
 :root[data-theme="dark"] button.btn-lang:hover {
-    background-color: var(--navy-900);
+    background-color: #17111F;
     color: #ffffff;
 }
 .lang-menu {
@@ -1034,7 +1035,7 @@ body > header.site-header,
 :root[data-theme="dark"] .site-header .btn-navy,
 :root[data-theme="dark"] .site-header #about-menu-btn.btn-navy,
 :root[data-theme="dark"] .site-header button.btn-lang {
-    background-color: #150b52;
+    background-color: #17111F;
     color: #ffffff;
     border-color: rgba(196, 192, 212, 0.28);
 }
@@ -1108,7 +1109,7 @@ body > header.site-header,
     }
 }
 
-/* ---- components/footer ---- */
+/* ---- components/footer.css ---- */
 .site-footer {
     background: #6d0000;
     border-top: 3px solid var(--red-600);
@@ -1190,7 +1191,7 @@ body > header.site-header,
 :root[data-theme="dark"] .site-footer {
     background: linear-gradient(
         180deg,
-        var(--navy-900) 0%,
+        #17111F 0%,
         var(--navy-950) 100%
     );
     border-top-color: var(--red-600);
@@ -1277,7 +1278,7 @@ body > footer.site-footer,
     padding: 7px 14px;
 }
 
-/* ---- components/button ---- */
+/* ---- components/button.css ---- */
 a.btn,
 button.btn {
   text-decoration: none;
@@ -1347,7 +1348,7 @@ button.btn {
   gap: 0.75rem;
 }
 :root[data-theme="dark"] .btn-navy {
-  background-color: var(--navy-800);
+  background-color: #17111F;
   border-color: rgba(196, 192, 212, 0.28);
   color: var(--white);
 }
@@ -1360,7 +1361,7 @@ button.btn {
   transform: translateX(-10px) scaleX(-1);
 }
 
-/* ---- components/hero ---- */
+/* ---- components/hero.css ---- */
 .hero {
     background: var(--surface-page);
     padding-top: clamp(1rem, 2vw, 1.75rem);
@@ -1477,7 +1478,7 @@ button.btn {
     object-fit: cover;
 }
 
-/* ---- components/card ---- */
+/* ---- components/card.css ---- */
 .btn-arrow::after {
    content: "";
    display: inline-block;
@@ -1543,14 +1544,14 @@ button.btn {
    color: var(--white);
 }
 :root[data-theme="dark"] .card-icon-wrap {
-   background-color: var(--navy-900);
+   background-color: #17111F;
    border: 1px solid var(--border-line);
 }
 [dir="rtl"] .btn-arrow::after {
    transform: scaleX(-1);
 }
 
-/* ---- components/form ---- */
+/* ---- components/form.css ---- */
 form {
     margin: 0;
 }
@@ -1569,7 +1570,7 @@ textarea:focus-visible {
     outline-offset: 3px;
 }
 
-/* ---- components/icon ---- */
+/* ---- components/icon.css ---- */
 :root {
     --ic-arrow-red: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%20fill%3D%22%23DB000F%22%3E%3Cpath%20d%3D%22M200%2C64V168a8%2C8%2C0%2C0%2C1-16%2C0V83.31L69.66%2C197.66a8%2C8%2C0%2C0%2C1-11.32-11.32L172.69%2C72H88a8%2C8%2C0%2C0%2C1%2C0-16H192A8%2C8%2C0%2C0%2C1%2C200%2C64Z%22%2F%3E%3C%2Fsvg%3E");
     --ic-arrows-clockwise: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%20fill%3D%22currentColor%22%3E%3Cpath%20d%3D%22M224%2C48V96a8%2C8%2C0%2C0%2C1-8%2C8H168a8%2C8%2C0%2C0%2C1%2C0-16h28.69L182.06%2C73.37a79.56%2C79.56%2C0%2C0%2C0-56.13-23.43h-.45A79.52%2C79.52%2C0%2C0%2C0%2C69.59%2C72.71%2C8%2C8%2C0%2C0%2C1%2C58.41%2C61.27a96%2C96%2C0%2C0%2C1%2C135%2C.79L208%2C76.69V48a8%2C8%2C0%2C0%2C1%2C16%2C0ZM186.41%2C183.29a80%2C80%2C0%2C0%2C1-112.47-.66L59.31%2C168H88a8%2C8%2C0%2C0%2C0%2C0-16H40a8%2C8%2C0%2C0%2C0-8%2C8v48a8%2C8%2C0%2C0%2C0%2C16%2C0V179.31l14.63%2C14.63A95.43%2C95.43%2C0%2C0%2C0%2C130%2C222.06h.53a95.36%2C95.36%2C0%2C0%2C0%2C67.07-27.33%2C8%2C8%2C0%2C0%2C0-11.18-11.44Z%22%2F%3E%3C%2Fsvg%3E");
@@ -1636,4 +1637,3 @@ textarea:focus-visible {
 :root[data-theme="dark"] .spec-card::before {
     background-color: var(--lavender);
 }
-
