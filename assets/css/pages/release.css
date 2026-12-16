@@ -310,3 +310,9 @@
   border-radius: var(--radius-md);
   background: var(--surface-dock);
 }
+
+/* ponytail: pengganti inline style pada spine, bridge, monthly, dan continuum */
+.rel-grow { flex: 1; }
+.rel-xs { font-size: 11.5px; }
+.bridge-cfg { margin-top: 0.6rem; }
+.bridge-cfg .rel-code { margin-top: 0.5rem; }

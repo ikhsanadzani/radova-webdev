@@ -1,13 +1,12 @@
-/* ponytail: hanya delta above-the-fold; token, navbar, btn, dan section sudah dari main.css */
-.icon-sun {
-  display: none;
+
+
+/* ponytail: hapus blok .icon-sun/.icon-moon; tambahkan ini di bagian bawah */
+.rel-label {
+  min-width: 74px;
+  font-size: 12px;
 }
-:root[data-theme="dark"] .icon-moon {
-  display: none;
-}
-:root[data-theme="dark"] .icon-sun {
-  display: block;
-}
+
+
 
 .rel-rule {
   height: 2px;

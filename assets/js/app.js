@@ -3,10 +3,16 @@
   const SLIDES = window.RADOVA_SLIDES || [];
   const PAGE_SIZE = 4;
 
+  if (!CHAPTERS.length) {
+    throw new Error('Release chapter data is missing: expected window.RADOVA_CHAPTERS.');
+  }
+
+  const isChapter = document.body.dataset.page === 'chapter';
+  const root = isChapter ? '../..' : '..';
   const $ = (id) => document.getElementById(id);
   const isoName = (ch, m, arch) => `radova-ch${ch.num}-${ch.id}-${m.tag}-${arch}.iso`;
   const btnCls = (on) => `btn-navy font-mono ${on ? 'active' : 'is-ghost'}`;
-  const chapterUrl = (id) => `chapter/?c=${encodeURIComponent(id)}`;
+  const chapterUrl = (id) => `${isChapter ? './' : 'chapter/'}?c=${encodeURIComponent(id)}`;
 
   const wireframeSvg = (path) => `
     <svg class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -24,17 +30,13 @@
     });
   }
 
-  if (document.body.dataset.page === 'index') {
-    if (!CHAPTERS.length) {
-      throw new Error('Release chapter data is missing: expected window.RADOVA_CHAPTERS.');
-    }
-
+  if (!isChapter) {
     let channel = 'all', page = 1, focusedIdx = 1;
     const feat = CHAPTERS.find((chapter) => chapter.id === 'honshu') || CHAPTERS[0];
     $('featSvg').innerHTML = wireframeSvg(feat.svg);
     $('featDesc').textContent = feat.summary;
     $('featSpec').textContent = `x86_64 · Kernel ${feat.monthly[0].kernel} LTS · Update ${feat.monthly[0].tag}`;
-    $('featIsoLink').href = `../downloads/${isoName(feat, feat.monthly[0], 'x86_64')}`;
+    $('featIsoLink').href = `${root}/downloads/${isoName(feat, feat.monthly[0], 'x86_64')}`;
 
     const filtered = () => CHAPTERS.filter((c) => channel === 'all' || c.channel === channel);
 
@@ -65,11 +67,11 @@
         return `
           <a href="${chapterUrl(c.id)}" class="spine-row d-flex items-center justify-between no-underline ${idx === focusedIdx ? 'focused' : ''}" data-idx="${idx}">
             <span class="spine-node" aria-hidden="true"></span>
-            <div class="min-w-0" style="flex:1;">
+            <div class="min-w-0 rel-grow">
               <div class="d-flex items-center flex-wrap rel-gap-2">
-                <span class="font-mono fw-700 text-heading" style="font-size:12px;">${c.code}</span>
+                <span class="rel-xs font-mono fw-700 text-heading">${c.code}</span>
                 <strong class="text-heading">${c.island}</strong>
-                <span class="font-mono text-muted" style="font-size:11px;">${c.badge}</span>
+                <span class="rel-xs font-mono text-muted">${c.badge}</span>
               </div>
               <div class="spine-focus text-muted">${c.focus}</div>
             </div>
@@ -118,10 +120,6 @@
   }
 
   /* SINGLE CHAPTER PAGE */
-  if (!CHAPTERS.length) {
-    throw new Error('Release chapter data is missing: expected window.RADOVA_CHAPTERS.');
-  }
-
   const slug = new URLSearchParams(location.search).get('c') || 'honshu';
   const chIdx = Math.max(0, CHAPTERS.findIndex((c) => c.id === slug));
   const ch = CHAPTERS[chIdx];
@@ -142,7 +140,7 @@
     const iso = isoName(ch, m, arch);
     $('isoSpec').textContent = `${iso} · ${m.size[arch]} · Kernel ${m.kernel}`;
     $('downloadText').textContent = `Download ISO (${m.tag})`;
-    $('downloadBtn').href = `downloads/${iso}`;
+    $('downloadBtn').href = `${root}/downloads/${iso}`;
     $('shaHash').textContent = m.sha[arch];
     $('shaCmd').textContent = `sha256sum -c ${iso}.sha256`;
     $('monthPills').innerHTML = ch.monthly.map((item, i) =>
@@ -173,10 +171,10 @@
     const num = String(slideIdx + 1).padStart(2, '0');
     const title = `${ch.island} — ${num} ${SLIDES[slideIdx]}`;
     const img = $('wpMainImg');
-    img.src = `assets/wallpapers/${ch.id}-${num}.webp`;
+    img.src = `${root}/assets/wallpapers/${ch.id}-${num}.webp`;
     img.alt = title;
     $('wpActiveTitle').textContent = title;
-    $('wpPackLink').href = `downloads/radova-ch${ch.num}-${ch.id}-wallpapers-4k.tar.zst`;
+    $('wpPackLink').href = `${root}/downloads/radova-ch${ch.num}-${ch.id}-wallpapers-4k.tar.zst`;
     $('wpThumbs').querySelectorAll('.wp-thumb').forEach((btn, i) => {
       btn.classList.toggle('active', i === slideIdx);
       btn.setAttribute('aria-selected', String(i === slideIdx));
@@ -187,7 +185,7 @@
     const num = String(i + 1).padStart(2, '0');
     return `
       <button class="wp-thumb d-flex flex-col ${i === 0 ? 'active' : ''}" data-si="${i}" role="option" aria-selected="${i === 0}">
-        <div class="wp-thumb-img"><img src="assets/wallpapers/${ch.id}-${num}.webp" alt="${ch.island} ${mood}" loading="lazy" width="320" height="180" /></div>
+        <div class="wp-thumb-img"><img src="${root}/assets/wallpapers/${ch.id}-${num}.webp" alt="${ch.island} ${mood}" loading="lazy" width="320" height="180" /></div>
         <span class="wp-thumb-name fw-700">${num} · ${mood}</span>
       </button>`;
   }).join('');
@@ -199,6 +197,7 @@
     renderWallpaper();
   });
 
+  // ponytail: background dinamis per data warna tetap inline agar tidak membuat 48 class CSS
   $('wpSwatches').innerHTML = ch.palette.map((hex) =>
     `<button class="swatch d-inline-flex items-center" data-hex="${hex}"><span class="swatch-dot" style="background:${hex}"></span>${hex}</button>`
   ).join('');
@@ -219,16 +218,16 @@
   $('bridgeList').innerHTML = ch.bridges.map((b, i) => `
     <div class="bridge-row d-grid">
       <div>
-        <div class="font-mono fw-700 text-heading" style="font-size:12px;">0${i + 1} /</div>
+        <div class="rel-xs font-mono fw-700 text-heading">0${i + 1} /</div>
         <h3 class="m-0">${b.trait}</h3>
         <p class="m-0">${b.traitDesc}</p>
       </div>
       <div>
         <h3 class="m-0">→ ${b.patch}</h3>
         <p class="m-0">${b.patchDesc}</p>
-        <details class="bridge-cfg" style="margin-top:0.6rem;">
+        <details class="bridge-cfg">
           <summary>Lihat konfigurasi ▾</summary>
-          <div class="rel-code d-flex justify-between items-start rel-gap-2" style="margin-top:0.5rem;">
+          <div class="rel-code d-flex justify-between items-start rel-gap-2">
             <pre>${b.cfg}</pre>
             <button class="btn-navy is-ghost font-mono js-copy-cfg" data-cfg="${encodeURIComponent(b.cfg)}">Salin</button>
           </div>
@@ -252,12 +251,12 @@
                 <strong class="font-mono text-heading">${m.tag}</strong>
                 ${m.latest ? '<span class="hero-chip d-inline-flex items-center font-mono fw-700">LATEST</span>' : ''}
               </div>
-              <div class="font-mono text-muted" style="font-size:11.5px;">${m.date} · Kernel ${m.kernel}</div>
+              <div class="rel-xs font-mono text-muted">${m.date} · Kernel ${m.kernel}</div>
             </div>
             <p class="m-0 text-heading">${m.note}</p>
             <div class="d-flex flex-wrap rel-gap-2">
               <button class="${btnCls(act)}" data-sync="${i}">${act ? 'Aktif di Hero ✓' : 'Pakai di Hero'}</button>
-              <a href="downloads/${isoName(ch, m, arch)}" class="btn-navy is-ghost font-mono">ISO ↗</a>
+              <a href="${root}/downloads/${isoName(ch, m, arch)}" class="btn-navy is-ghost font-mono">ISO ↗</a>
             </div>
           </div>
           <details class="bridge-cfg">
@@ -282,7 +281,9 @@
     $('contPrevTitle').textContent = `${prev.code} — ${prev.island} (${prev.kanji})`;
     $('contPrevDesc').textContent = prev.contrast;
   } else {
+    $('contPrev').removeAttribute('href');
     $('contPrev').classList.add('disabled');
+    $('contPrev').setAttribute('aria-disabled', 'true');
     $('contPrevTitle').textContent = 'CH.01 (Paling Utara)';
   }
   if (next) {
@@ -290,7 +291,9 @@
     $('contNextTitle').textContent = `${next.code} — ${next.island} (${next.kanji})`;
     $('contNextDesc').textContent = next.contrast;
   } else {
+    $('contNext').removeAttribute('href');
     $('contNext').classList.add('disabled');
+    $('contNext').setAttribute('aria-disabled', 'true');
     $('contNextTitle').textContent = 'CH.12 (Paling Selatan)';
   }
 
