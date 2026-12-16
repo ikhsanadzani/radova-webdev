@@ -192,3 +192,93 @@
   opacity: 0.38;
   cursor: not-allowed;
 }
+
+/* Compact vertical rhythm override */
+main > section {
+  padding-block: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.rel-rule {
+  margin-block: 0 1.25rem;
+}
+
+.hero-spec-strip {
+  margin-bottom: 1rem;
+}
+
+/* Multi-device responsive safety guard (320px -> 1440px+) */
+main#main,
+main#main > section,
+.rel-split > *,
+.card-dock > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.rel-spec,
+.card-dock {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 480px) {
+  .rel-pane,
+  .spine-pane {
+    padding: 1.15rem 1rem;
+  }
+
+  .card-dock {
+    padding: 0.65rem 1rem;
+    font-size: 11px;
+  }
+
+  .rel-stage {
+    min-height: 220px;
+  }
+
+  .rel-kanji {
+    font-size: 2.35rem;
+  }
+}
+
+/* Section header & counter alignment fix: (01)-(05) sejajar dengan // LABEL */
+main#main > section {
+  position: relative;
+  padding-top: 2.35rem;
+}
+
+main#main > section::before {
+  top: 0.75rem;
+  inset-inline-start: 0;
+  line-height: 1;
+}
+
+main#main > section::after {
+  top: 0.75rem;
+  inset-inline-end: 0;
+  line-height: 1;
+}
+
+.hero-spec-strip {
+  padding-block: 0.6rem;
+  margin-bottom: 1.15rem;
+}
+
+/* Lighthouse 100 Accessibility & Contrast polish */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Lighthouse contrast override for .spine-kanji */
+.spine-kanji {
+  color: var(--text-heading) !important;
+  opacity: 0.88 !important;
+}
