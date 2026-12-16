@@ -1,5 +1,5 @@
 :root[data-theme="dark"] .lang-menu .lang-list {
-    background: #150b52;
+    background: #17111F;
     border-color: rgba(196, 192, 212, 0.22);
 }
 :root[data-theme="dark"] .lang-menu .lang-list a {
@@ -358,7 +358,7 @@ button.btn-theme + button.btn-lang {
 :root[data-theme="dark"] .dropdown-content button.d-content-back:hover,
 :root[data-theme="dark"] button.btn-theme:hover,
 :root[data-theme="dark"] button.btn-lang:hover {
-    background-color: var(--navy-900);
+    background-color: #17111F;
     color: #ffffff;
 }
 .lang-menu {
@@ -571,7 +571,7 @@ body > header.site-header,
 :root[data-theme="dark"] .site-header .btn-navy,
 :root[data-theme="dark"] .site-header #about-menu-btn.btn-navy,
 :root[data-theme="dark"] .site-header button.btn-lang {
-    background-color: #150b52;
+    background-color: #17111F;
     color: #ffffff;
     border-color: rgba(196, 192, 212, 0.28);
 }

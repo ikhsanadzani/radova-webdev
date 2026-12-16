@@ -67,7 +67,7 @@ button.btn {
   gap: 0.75rem;
 }
 :root[data-theme="dark"] .btn-navy {
-  background-color: var(--navy-800);
+  background-color: #17111F;
   border-color: rgba(196, 192, 212, 0.28);
   color: var(--white);
 }

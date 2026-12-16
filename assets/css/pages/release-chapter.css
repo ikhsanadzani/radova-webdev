@@ -1,0 +1,306 @@
+/* ponytail: below-the-fold khusus release/chapter/<slug>/index.html */
+.rel-meta { border-top: 1px solid var(--border-line); }
+
+.rel-meta-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-block: 0.55rem;
+  border-bottom: 1px solid var(--border-line);
+  font: 12px var(--font-mono);
+}
+
+.rel-meta-row span:last-child {
+  color: var(--text-heading);
+  font-weight: 700;
+  text-align: end;
+}
+
+.rel-code {
+  font: 11.5px var(--font-mono);
+  overflow-wrap: anywhere;
+  color: var(--text-heading);
+  background: var(--surface-card);
+  padding: 0.5rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-line);
+}
+
+/* Section 02: Wallpaper Slideshow */
+.wp-card {
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  background: var(--surface-card);
+  overflow: hidden;
+}
+
+.wp-wrap { padding: 1.5rem 1.5rem 1rem; }
+
+.wp-stage {
+  max-width: 960px;
+  margin-inline: auto;
+  aspect-ratio: 16/9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-line);
+  background: var(--surface-subtle);
+}
+
+.wp-stage img,
+.wp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.wp-thumbs {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  padding: 0 1.5rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .wp-thumbs { grid-template-columns: repeat(4, 1fr); }
+}
+
+.wp-thumb {
+  padding: 0;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-card);
+  background: var(--surface-card);
+  overflow: hidden;
+  text-align: start;
+}
+
+.wp-thumb:hover,
+.wp-thumb.active { border-color: var(--red-600); }
+
+.wp-thumb-img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: var(--surface-subtle);
+  overflow: hidden;
+}
+
+.wp-thumb-name {
+  padding: 0.5rem 0.65rem;
+  font-size: 12px;
+  color: var(--text-heading);
+}
+
+.swatch {
+  gap: 0.35rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-card);
+  background: var(--surface-card);
+  font: 11px var(--font-mono);
+  color: var(--text-heading);
+}
+
+.swatch:hover { border-color: var(--red-600); }
+
+.swatch-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid var(--border-card);
+}
+
+/* Section 03: Culture & Kernel */
+.thesis-grid {
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .thesis-grid {
+    grid-template-columns: 32fr 68fr;
+    gap: 3.5rem;
+  }
+}
+
+.thesis-kanji {
+  font-size: 3.75rem;
+  line-height: 1;
+  color: var(--text-heading);
+  margin-bottom: 0.5rem;
+}
+
+.thesis-callout {
+  padding: 1.25rem 1.5rem;
+  border-radius: 0 16px 16px 0;
+  background: var(--surface-subtle);
+  border-inline-start: 4px solid var(--red-600);
+  color: var(--text-heading);
+}
+
+[dir="rtl"] .thesis-callout { border-radius: 16px 0 0 16px; }
+
+.bridge-list { border-top: 2px solid var(--red-900); }
+:root[data-theme="dark"] .bridge-list { border-top-color: var(--red-600); }
+
+.bridge-row {
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--border-line);
+}
+
+@media (min-width: 768px) {
+  .bridge-row {
+    grid-template-columns: 44fr 56fr;
+    gap: 2.5rem;
+  }
+}
+
+.bridge-cfg { margin-top: 0.6rem; }
+
+.bridge-cfg summary {
+  font: 700 11.5px var(--font-mono);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.bridge-cfg .rel-code { margin-top: 0.5rem; }
+
+.bridge-cfg pre {
+  font: 11.5px/1.5 var(--font-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: var(--text-heading);
+}
+
+/* Section 04: Monthly Updates & Continuum */
+.monthly-list {
+  border-top: 1px solid var(--border-line);
+  margin-bottom: 2.5rem;
+}
+
+.monthly-band {
+  padding-block: 1.1rem;
+  border-bottom: 1px solid var(--border-line);
+  gap: 0.6rem;
+}
+
+.monthly-top {
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 1024px) {
+  .monthly-top {
+    grid-template-columns: 200px 1fr auto;
+    gap: 1.5rem;
+  }
+}
+
+.monthly-bullets li::before {
+  content: "• ";
+  color: var(--red-600);
+  font-weight: 700;
+}
+
+.cont-card {
+  padding: 1.4rem 1.6rem;
+  border-bottom: 1px solid var(--border-line);
+}
+
+.cont-card:last-child { border-bottom: 0; }
+
+@media (min-width: 1024px) {
+  .cont-card {
+    border-bottom: 0;
+    border-inline-end: 1px solid var(--border-line);
+  }
+  .cont-card:last-child { border-inline-end: 0; }
+}
+
+.cont-card:hover:not(.disabled) { background: var(--surface-subtle); }
+.cont-card.disabled { opacity: 0.38; pointer-events: none; }
+
+.chapter-rail {
+  gap: 0.4rem;
+  padding: 0.75rem 0.9rem;
+  margin-top: 1rem;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  background: var(--surface-dock);
+}
+/* Bridge card: Kiri gambar full | Kanan atas kultur -> Kanan bawah patch OS */
+.bridge-row {
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--border-line);
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .bridge-row {
+    grid-template-columns: 38fr 62fr;
+    gap: 2rem;
+  }
+}
+
+.bridge-media {
+  min-height: 180px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-card);
+  background: var(--surface-subtle);
+}
+
+@media (min-width: 768px) {
+  .bridge-media {
+    min-height: 100%;
+  }
+}
+
+.bridge-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.bridge-body {
+  gap: 1rem;
+  min-width: 0;
+}
+
+.bridge-culture {
+  gap: 0.35rem;
+}
+
+.bridge-patch {
+  gap: 0.45rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border-line);
+}
+
+.bridge-cfg {
+  margin-top: 0.25rem;
+}
+
+.bridge-cfg summary {
+  font: 700 11.5px var(--font-mono);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.bridge-cfg .rel-code {
+  margin-top: 0.5rem;
+}
+
+.bridge-cfg pre {
+  font: 11.5px/1.5 var(--font-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: var(--text-heading);
+}
