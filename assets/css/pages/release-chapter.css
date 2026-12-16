@@ -230,3 +230,77 @@
   border-radius: var(--radius-md);
   background: var(--surface-dock);
 }
+/* Bridge card: Kiri gambar full | Kanan atas kultur -> Kanan bawah patch OS */
+.bridge-row {
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--border-line);
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .bridge-row {
+    grid-template-columns: 38fr 62fr;
+    gap: 2rem;
+  }
+}
+
+.bridge-media {
+  min-height: 180px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-card);
+  background: var(--surface-subtle);
+}
+
+@media (min-width: 768px) {
+  .bridge-media {
+    min-height: 100%;
+  }
+}
+
+.bridge-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.bridge-body {
+  gap: 1rem;
+  min-width: 0;
+}
+
+.bridge-culture {
+  gap: 0.35rem;
+}
+
+.bridge-patch {
+  gap: 0.45rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border-line);
+}
+
+.bridge-cfg {
+  margin-top: 0.25rem;
+}
+
+.bridge-cfg summary {
+  font: 700 11.5px var(--font-mono);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.bridge-cfg .rel-code {
+  margin-top: 0.5rem;
+}
+
+.bridge-cfg pre {
+  font: 11.5px/1.5 var(--font-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: var(--text-heading);
+}
