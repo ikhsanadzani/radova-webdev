@@ -4,66 +4,46 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chapter 02 — Honshu | Radova Linux</title>
-  <script>
-    try {
-      document.documentElement.dataset.theme = localStorage.getItem('radova-theme') || 'light';
-    } catch (_) {
-      document.documentElement.dataset.theme = 'light';
-    }
-  </script>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('radova-theme')||'light'}catch(_){document.documentElement.dataset.theme='light'}</script>
   <link rel="stylesheet" href="../../../assets/css/fonts.css" />
   <link rel="stylesheet" href="../../../assets/css/main.css" />
   <link rel="stylesheet" href="../../../assets/css/pages/release-critical.css" />
-  <link rel="stylesheet" href="../../../assets/css/pages/release.css" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="../../../assets/css/pages/release.css" /></noscript>
+  <link rel="stylesheet" href="../../../assets/css/pages/release-chapter.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="../../../assets/css/pages/release-chapter.css" /></noscript>
 </head>
 <body data-page="chapter" data-chapter="honshu">
-
-<header class="site-header d-flex items-center justify-between w-full">
-  <a class="brand-lockup d-inline-flex items-center no-underline" href="../../../">
-    <img src="../../../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
-    <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
-  </a>
-
-  <div id="primary-nav" class="header-menu">
-    <nav aria-label="Primary navigation">
-      <ul class="nav-list d-flex items-center">
-        <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
-        <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
-        <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
-        <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
-        <li><a class="no-underline" href="../../" aria-current="page">Release</a></li>
-      </ul>
-    </nav>
-
-    <div class="dropdown navbar rel">
-      <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
-      <div class="menu-arrow" aria-hidden="true"></div>
-      <div class="dropdown-content">
-        <a class="d-content-h" href="https://devel.radova.org/about/">About</a>
-        <a class="d-content-r" href="https://devel.radova.org/about/history">History</a>
-        <a class="d-content-c" href="https://devel.radova.org/about/contact">Contact</a>
+  <header class="site-header d-flex items-center justify-between w-full">
+    <a class="brand-lockup d-inline-flex items-center no-underline" href="../../../">
+      <img src="../../../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
+      <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+    </a>
+    <div id="primary-nav" class="header-menu">
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list d-flex items-center">
+          <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
+          <li><a class="no-underline" href="../../" aria-current="page">Release</a></li>
+        </ul>
+      </nav>
+      <div class="dropdown navbar rel">
+        <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+        <div class="menu-arrow" aria-hidden="true"></div>
+        <div class="dropdown-content">
+          <a class="d-content-h" href="https://devel.radova.org/about/">About</a>
+          <a class="d-content-r" href="https://devel.radova.org/about/history">History</a>
+          <a class="d-content-c" href="https://devel.radova.org/about/contact">Contact</a>
+        </div>
       </div>
     </div>
-  </div>
-
-  <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-    <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
-  </button>
-
-  <button
-    type="button"
-    class="nav-toggle flex-col items-center justify-center m-0 p-0"
-    aria-label="Open navigation menu"
-    aria-controls="primary-nav"
-    aria-expanded="false"
-  >
-    <span aria-hidden="true"></span>
-    <span aria-hidden="true"></span>
-    <span aria-hidden="true"></span>
-    <span class="visually-hidden">Open navigation menu</span>
-  </button>
-
+    <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+      <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
+    </button>
+    <button type="button" class="nav-toggle flex-col items-center justify-center m-0 p-0" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      <span class="visually-hidden">Open navigation menu</span>
+    </button>
     <div class="lang-menu">
       <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
       <ul id="lang-list" class="lang-list" hidden>
@@ -73,37 +53,37 @@
       </ul>
     </div>
   </header>
-
   <main id="main" tabindex="-1">
     <section data-label="CHAPTER OVERVIEW" aria-labelledby="chTitle">
-      <div id="specStrip" class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="">
+      <div class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="CHAPTER 02 / 05 // HONSHU">
         <a href="../../" class="btn-navy is-ghost font-mono">← Kembali ke Index</a>
       </div>
-
       <div class="rel-split">
         <div class="rel-stage d-flex flex-col justify-between" aria-hidden="true">
-          <span id="stageKanji" class="rel-kanji"></span>
-          <div id="heroSvg" class="rel-canvas d-flex items-center justify-center"></div>
+          <span class="rel-kanji">本州</span>
+          <div class="rel-canvas d-flex items-center justify-center"><svg class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="16" y1="110" x2="304" y2="110" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><line x1="160" y1="12" x2="160" y2="208" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><path class="draw-stroke" d="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z" stroke="var(--red-600)" stroke-width="1.6" stroke-linejoin="round" fill="var(--red-600)" fill-opacity="0.06"/></svg></div>
           <div class="card-dock d-flex justify-between flex-wrap rel-gap-2 font-mono">
-            <span id="stageCoords"></span>
-            <strong id="stageTag" class="text-heading"></strong>
+            <span>36.2048° N · 138.2529° E</span>
+            <strong class="text-heading">CH.02 · HONSHU</strong>
           </div>
         </div>
-
         <div class="rel-pane d-flex flex-col justify-center">
-          <div><span id="chBadge" class="hero-chip d-inline-flex items-center font-mono fw-700"></span></div>
-          <h1 id="chTitle" class="m-0"></h1>
-          <p id="chSummary" class="m-0"></p>
-
+          <div><span class="hero-chip d-inline-flex items-center font-mono fw-700">CHAPTER 02 · LTS · FLAGSHIP</span></div>
+          <h1 id="chTitle" class="m-0">Chapter 02 — Honshu</h1>
+          <p class="m-0">Chapter utama Long-Term Support bagi perpustakaan, arsip, dan museum — menyeimbangkan kecepatan, zero-trust, dan dukungan 5 tahun.</p>
           <div class="rel-month-group d-flex flex-col">
             <span class="rel-month-kicker font-mono uppercase text-muted">Rilis Bulanan</span>
-            <div id="monthPills" class="rel-month-track d-inline-flex flex-wrap items-center" role="tablist" aria-label="Pilih rilis bulanan"></div>
+            <div id="monthPills" class="rel-month-track d-inline-flex flex-wrap items-center" role="tablist" aria-label="Pilih rilis bulanan">
+              <button type="button" role="tab" aria-selected="true" class="rel-month-tab active" data-tag="2026.12" data-kernel="6.12.4" data-size="2.42 GB" data-iso="radova-ch02-honshu-2026.12-x86_64.iso"><span class="rel-month-dot" aria-hidden="true"></span><span>2026.12</span></button>
+              <button type="button" role="tab" aria-selected="false" class="rel-month-tab" data-tag="2026.11" data-kernel="6.12.2" data-size="2.41 GB" data-iso="radova-ch02-honshu-2026.11-x86_64.iso"><span>2026.11</span></button>
+              <button type="button" role="tab" aria-selected="false" class="rel-month-tab" data-tag="2026.10" data-kernel="6.12.0" data-size="2.40 GB" data-iso="radova-ch02-honshu-2026.10-x86_64.iso"><span>2026.10</span></button>
+            </div>
           </div>
-
-          <p id="isoSpec" class="rel-spec font-mono m-0"></p>
-
+          <p id="isoSpec" class="rel-spec font-mono m-0">radova-ch02-honshu-2026.12-x86_64.iso · 2.42 GB · Kernel 6.12.4</p>
           <div>
-            <a id="downloadBtn" href="#" class="btn btn-primary btn-arrow rel-cta"><span id="downloadText">Download ISO</span></a>
+            <a id="downloadBtn" href="../../../downloads/radova-ch02-honshu-2026.12-x86_64.iso" class="btn btn-primary btn-arrow rel-cta">
+              <span id="downloadText">Download ISO (2026.12)</span>
+            </a>
           </div>
         </div>
       </div>
@@ -114,17 +94,25 @@
       <div class="wp-card">
         <div class="wp-wrap">
           <div class="wp-stage">
-            <img id="wpMainImg" src="" alt="" width="1280" height="720" decoding="async" />
+            <img id="wpMainImg" src="../../../assets/wallpapers/honshu-01.webp" alt="Honshu — 01 Daylight" width="1280" height="720" decoding="async" />
           </div>
         </div>
-
-        <div id="wpThumbs" class="wp-thumbs d-grid" role="listbox" aria-label="Pilihan Wallpaper"></div>
-
+        <div id="wpThumbs" class="wp-thumbs d-grid" role="listbox" aria-label="Pilihan Wallpaper">
+          <button type="button" class="wp-thumb d-flex flex-col active" role="option" aria-selected="true" data-src="../../../assets/wallpapers/honshu-01.webp" data-title="Honshu — 01 Daylight"><div class="wp-thumb-img"><img src="../../../assets/wallpapers/honshu-01.webp" alt="Honshu Daylight" loading="lazy" width="320" height="180" /></div><span class="wp-thumb-name fw-700">01 · Daylight</span></button>
+          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="../../../assets/wallpapers/honshu-02.webp" data-title="Honshu — 02 Obsidian Night"><div class="wp-thumb-img"><img src="../../../assets/wallpapers/honshu-02.webp" alt="Honshu Obsidian Night" loading="lazy" width="320" height="180" /></div><span class="wp-thumb-name fw-700">02 · Obsidian Night</span></button>
+          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="../../../assets/wallpapers/honshu-03.webp" data-title="Honshu — 03 Blueprint"><div class="wp-thumb-img"><img src="../../../assets/wallpapers/honshu-03.webp" alt="Honshu Blueprint" loading="lazy" width="320" height="180" /></div><span class="wp-thumb-name fw-700">03 · Blueprint</span></button>
+          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="../../../assets/wallpapers/honshu-04.webp" data-title="Honshu — 04 Crimson Motif"><div class="wp-thumb-img"><img src="../../../assets/wallpapers/honshu-04.webp" alt="Honshu Crimson Motif" loading="lazy" width="320" height="180" /></div><span class="wp-thumb-name fw-700">04 · Crimson Motif</span></button>
+        </div>
         <div class="card-dock d-flex items-center justify-between flex-wrap rel-gap-3">
-          <strong id="wpActiveTitle" class="text-heading"></strong>
+          <strong id="wpActiveTitle" class="text-heading">Honshu — 01 Daylight</strong>
           <div class="d-flex flex-wrap items-center rel-gap-2">
-            <div id="wpSwatches" class="d-flex flex-wrap rel-gap-2"></div>
-            <a id="wpPackLink" href="#" class="btn-navy is-ghost font-mono">Download 4K Pack ↗</a>
+            <div class="d-flex flex-wrap rel-gap-2">
+              <button type="button" class="swatch d-inline-flex items-center" data-copy="#1B2A4A"><span class="swatch-dot" style="background:#1B2A4A"></span>#1B2A4A</button>
+              <button type="button" class="swatch d-inline-flex items-center" data-copy="#475569"><span class="swatch-dot" style="background:#475569"></span>#475569</button>
+              <button type="button" class="swatch d-inline-flex items-center" data-copy="#F4F3FA"><span class="swatch-dot" style="background:#F4F3FA"></span>#F4F3FA</button>
+              <button type="button" class="swatch d-inline-flex items-center" data-copy="#C8102E"><span class="swatch-dot" style="background:#C8102E"></span>#C8102E</button>
+            </div>
+            <a href="../../../downloads/radova-ch02-honshu-wallpapers-4k.tar.zst" class="btn-navy is-ghost font-mono">Download 4K Pack ↗</a>
           </div>
         </div>
       </div>
@@ -134,49 +122,171 @@
       <hr class="rel-rule" />
       <div class="thesis-grid d-grid items-start">
         <div>
-          <div id="thesisKanji" class="thesis-kanji font-heading fw-900"></div>
-          <p id="thesisRomaji" class="fw-700 text-heading"></p>
+          <div class="thesis-kanji font-heading fw-900">本州</div>
+          <p class="fw-700 text-heading">Honshu (CH.02)</p>
           <div class="rel-meta">
-            <div class="rel-meta-row"><span class="text-muted">Wilayah</span><span id="metaRegion"></span></div>
-            <div class="rel-meta-row"><span class="text-muted">Iklim</span><span id="metaClimate"></span></div>
-            <div class="rel-meta-row"><span class="text-muted">Esensi</span><span id="metaEssence"></span></div>
+            <div class="rel-meta-row"><span class="text-muted">Wilayah</span><span>Pulau Utama Tengah</span></div>
+            <div class="rel-meta-row"><span class="text-muted">Iklim</span><span>Empat Musim Seimbang</span></div>
+            <div class="rel-meta-row"><span class="text-muted">Esensi</span><span>Presisi jalur utama</span></div>
           </div>
         </div>
-
         <div>
-          <h2 id="thesisHeading"></h2>
-          <p id="thesisPara" class="lead"></p>
+          <h2>Presisi Jalur Utama Honshu.</h2>
+          <p class="lead">Honshu menghubungkan perpustakaan nasional, universitas, dan koridor Shinkansen yang menuntut ketepatan hingga hitungan detik. Kapasitas besar dan keteraturan sistematis berjalan beriringan setiap hari.</p>
           <div class="thesis-callout">
-            <strong>Terjemahan ke Radova:</strong>
-            <span id="thesisTrans"></span>
+            <strong>Terjemahan ke Radova:</strong> Menjadi fondasi LTS serba bisa yang cepat melayani ribuan kueri katalog sekaligus tetap terverifikasi.
           </div>
         </div>
       </div>
-
-      <div id="bridgeList" class="bridge-list"></div>
+      <div class="bridge-list">
+        <div class="bridge-row d-grid">
+          <div>
+            <div class="rel-xs font-mono fw-700 text-heading">01 /</div>
+            <h3 class="m-0">Ketepatan jadwal Shinkansen</h3>
+            <p class="m-0">Lalu lintas padat tetap tiba tepat waktu tanpa penumpukan.</p>
+          </div>
+          <div>
+            <h3 class="m-0">→ Penjadwalan I/O Deterministik</h3>
+            <p class="m-0">Menjaga latensi pencarian katalog p99 tetap di bawah 4.2ms.</p>
+            <details class="bridge-cfg">
+              <summary>Lihat konfigurasi ▾</summary>
+              <div class="rel-code d-flex justify-between items-start rel-gap-2">
+                <pre>net.core.default_qdisc = fq_codel
+net.ipv4.tcp_congestion_control = bbr</pre>
+                <button type="button" class="btn-navy is-ghost font-mono" data-copy="net.core.default_qdisc = fq_codel
+net.ipv4.tcp_congestion_control = bbr">Salin</button>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="bridge-row d-grid">
+          <div>
+            <div class="rel-xs font-mono fw-700 text-heading">02 /</div>
+            <h3 class="m-0">Arsip nasional terpusat</h3>
+            <p class="m-0">Setiap dokumen resmi melalui validasi ketat sebelum disimpan.</p>
+          </div>
+          <div>
+            <h3 class="m-0">→ Verifikasi Integritas Real-Time</h3>
+            <p class="m-0">Memvalidasi setiap berkas arsip secara otomatis saat ditulis ke disk.</p>
+            <details class="bridge-cfg">
+              <summary>Lihat konfigurasi ▾</summary>
+              <div class="rel-code d-flex justify-between items-start rel-gap-2">
+                <pre>kernel.kptr_restrict = 2
+fs.protected_hardlinks = 1</pre>
+                <button type="button" class="btn-navy is-ghost font-mono" data-copy="kernel.kptr_restrict = 2
+fs.protected_hardlinks = 1">Salin</button>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="bridge-row d-grid">
+          <div>
+            <div class="rel-xs font-mono fw-700 text-heading">03 /</div>
+            <h3 class="m-0">Koridor trunk berkapasitas besar</h3>
+            <p class="m-0">Jalur antar-kota dirancang untuk volume data dan manusia besar.</p>
+          </div>
+          <div>
+            <h3 class="m-0">→ Optimasi Buffer Jaringan 10GbE</h3>
+            <p class="m-0">Mempercepat transfer koleksi media resolusi tinggi hingga 41%.</p>
+            <details class="bridge-cfg">
+              <summary>Lihat konfigurasi ▾</summary>
+              <div class="rel-code d-flex justify-between items-start rel-gap-2">
+                <pre>net.core.rmem_max = 16777216
+net.core.wmem_max = 16777216</pre>
+                <button type="button" class="btn-navy is-ghost font-mono" data-copy="net.core.rmem_max = 16777216
+net.core.wmem_max = 16777216">Salin</button>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section data-label="MONTHLY UPDATES & CONTINUUM" aria-label="Monthly Updates and Continuum">
       <hr class="rel-rule" />
-      <div id="monthlyList" class="monthly-list"></div>
-
+      <div id="monthlyList" class="monthly-list">
+        <div class="monthly-band d-flex flex-col">
+          <div class="monthly-top d-grid items-center">
+            <div>
+              <div class="d-flex items-center rel-gap-2">
+                <strong class="font-mono text-heading">2026.12</strong>
+                <span class="hero-chip d-inline-flex items-center font-mono fw-700">LATEST</span>
+              </div>
+              <div class="rel-xs font-mono text-muted">2026-12-08 · Kernel 6.12.4</div>
+            </div>
+            <p class="m-0 text-heading">Pengerasan LTS bulanan &amp; optimasi throughput katalog.</p>
+            <div class="d-flex flex-wrap rel-gap-2">
+              <button type="button" class="btn-navy font-mono active" data-sync-tag="2026.12">Aktif di Hero ✓</button>
+              <a href="../../../downloads/radova-ch02-honshu-2026.12-x86_64.iso" class="btn-navy is-ghost font-mono">ISO ↗</a>
+            </div>
+          </div>
+          <details class="bridge-cfg">
+            <summary>Detail perubahan ▾</summary>
+            <ul class="monthly-bullets"><li>Tuning BBR &amp; fq_codel untuk lonjakan trafik OPAC.</li><li>Pembaruan paket inti Memora, Evrocks, Coretez, dan Linkers.</li></ul>
+          </details>
+        </div>
+        <div class="monthly-band d-flex flex-col">
+          <div class="monthly-top d-grid items-center">
+            <div>
+              <div class="d-flex items-center rel-gap-2">
+                <strong class="font-mono text-heading">2026.11</strong>
+                
+              </div>
+              <div class="rel-xs font-mono text-muted">2026-11-06 · Kernel 6.12.2</div>
+            </div>
+            <p class="m-0 text-heading">Stabilisasi driver jaringan 10GbE &amp; audit GPG.</p>
+            <div class="d-flex flex-wrap rel-gap-2">
+              <button type="button" class="btn-navy font-mono is-ghost" data-sync-tag="2026.11">Pakai di Hero</button>
+              <a href="../../../downloads/radova-ch02-honshu-2026.11-x86_64.iso" class="btn-navy is-ghost font-mono">ISO ↗</a>
+            </div>
+          </div>
+          <details class="bridge-cfg">
+            <summary>Detail perubahan ▾</summary>
+            <ul class="monthly-bullets"><li>Perbaikan buffer transfer media museum.</li><li>Pembaruan keyring penandatanganan rilis resmi.</li></ul>
+          </details>
+        </div>
+        <div class="monthly-band d-flex flex-col">
+          <div class="monthly-top d-grid items-center">
+            <div>
+              <div class="d-flex items-center rel-gap-2">
+                <strong class="font-mono text-heading">2026.10</strong>
+                
+              </div>
+              <div class="rel-xs font-mono text-muted">2026-10-04 · Kernel 6.12.0</div>
+            </div>
+            <p class="m-0 text-heading">Rilis fondasi Chapter 02 Flagship LTS.</p>
+            <div class="d-flex flex-wrap rel-gap-2">
+              <button type="button" class="btn-navy font-mono is-ghost" data-sync-tag="2026.10">Pakai di Hero</button>
+              <a href="../../../downloads/radova-ch02-honshu-2026.10-x86_64.iso" class="btn-navy is-ghost font-mono">ISO ↗</a>
+            </div>
+          </div>
+          <details class="bridge-cfg">
+            <summary>Detail perubahan ▾</summary>
+            <ul class="monthly-bullets"><li>Fondasi kernel 6.12 LTS untuk instalasi utama.</li><li>Integrasi 4 wallpaper 4K Honshu.</li></ul>
+          </details>
+        </div>
+      </div>
       <nav class="rel-split" aria-label="Navigasi Chapter">
-        <a id="contPrev" href="#" class="cont-card d-block no-underline">
+        <a href="../hokkaido/" class="cont-card d-block no-underline">
           <div class="rel-xs font-mono text-muted">← // PREVIOUS CHAPTER</div>
-          <h3 id="contPrevTitle" class="m-0"></h3>
-          <p id="contPrevDesc" class="m-0"></p>
+          <h3 class="m-0">CH.01 — Hokkaido (北海道)</h3>
+          <p class="m-0">Lebih dingin &amp; konservatif untuk penyimpanan jangka panjang.</p>
         </a>
-        <a id="contNext" href="#" class="cont-card d-block no-underline">
+        <a href="../shikoku/" class="cont-card d-block no-underline">
           <div class="rel-xs font-mono text-muted">NEXT CHAPTER // →</div>
-          <h3 id="contNextTitle" class="m-0"></h3>
-          <p id="contNextDesc" class="m-0"></p>
+          <h3 class="m-0">CH.03 — Shikoku (四國)</h3>
+          <p class="m-0">Jauh lebih ringan &amp; ringkas tanpa layanan grafis berlebih.</p>
         </a>
       </nav>
-
-      <nav id="chapterRail" class="chapter-rail d-flex flex-wrap" aria-label="Daftar 12 Chapter"></nav>
+      <nav class="chapter-rail d-flex flex-wrap" aria-label="Daftar Chapter">
+        <a href="../hokkaido/" class="btn-navy font-mono is-ghost">CH.01</a>
+        <a href="../honshu/" class="btn-navy font-mono active">CH.02</a>
+        <a href="../shikoku/" class="btn-navy font-mono is-ghost">CH.03</a>
+        <a href="../kyushu/" class="btn-navy font-mono is-ghost">CH.04</a>
+        <a href="../okinawa/" class="btn-navy font-mono is-ghost">CH.05</a>
+      </nav>
     </section>
   </main>
-
   <footer class="site-footer w-full">
     <div class="footer-grid d-grid">
       <nav class="footer-col d-block" aria-label="Learn About Radova">
@@ -201,11 +311,11 @@
         <h2 class="footer-heading font-heading fw-700 text-white">Release Chapters</h2>
         <ul class="footer-links d-flex flex-col m-0 p-0">
           <li><a class="no-underline" href="../../">Chapter index</a></li>
-          <li><a class="no-underline" href="../../honshu/">Honshu</a></li>
+          <li><a class="no-underline" href="../honshu/">Honshu</a></li>
         </ul>
       </nav>
       <nav class="footer-col d-block" aria-label="Help & Specs">
-        <h2 class="footer-heading font-heading fw-700 text-white">Help & Specs</h2>
+        <h2 class="footer-heading font-heading fw-700 text-white">Help &amp; Specs</h2>
         <ul class="footer-links d-flex flex-col m-0 p-0">
           <li><a class="no-underline" href="https://devel.radova.org/about/contact">Contact</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
@@ -223,9 +333,7 @@
       <a class="footer-top font-mono fw-700 uppercase no-underline" href="#main">Back to top ↑</a>
     </div>
   </footer>
-
-  <script src="../../../assets/js/chapter.js" defer></script>
-  <script src="../../../assets/js/app.js" defer></script>
+  <script src="../../../assets/js/pages/release-chapter.js" defer></script>
   <script src="../../../assets/js/loader.js" defer></script>
 </body>
 </html>

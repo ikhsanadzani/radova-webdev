@@ -1,4 +1,4 @@
-/* ponytail: selaras breakpoint (768px/1024px), token warna, dan dark-mode button state Radova */
+/* ponytail: shared above-the-fold; token, navbar, btn, dan section dari main.css */
 .rel-rule {
   height: 2px;
   border: 0;
@@ -98,15 +98,12 @@
   overflow-wrap: anywhere;
 }
 
-.rel-gap-2 {
-  gap: 0.5rem;
-}
+.rel-grow { flex: 1; }
+.rel-xs { font-size: 11.5px; }
+.rel-gap-2 { gap: 0.5rem; }
+.rel-gap-3 { gap: 0.75rem; }
 
-.rel-gap-3 {
-  gap: 0.75rem;
-}
-
-/* Segmented Monthly Release Switcher */
+/* Segmented Monthly Switcher (Hero Chapter) */
 .rel-month-group {
   gap: 0.4rem;
   align-items: flex-start;
@@ -137,9 +134,7 @@
   transition: background-color 0.16s ease, color 0.16s ease;
 }
 
-.rel-month-tab:hover {
-  color: var(--text-heading);
-}
+.rel-month-tab:hover { color: var(--text-heading); }
 
 .rel-month-tab.active {
   background: var(--red-900);
@@ -159,11 +154,9 @@
   background: var(--red-600);
 }
 
-.rel-month-tab.active .rel-month-dot {
-  background: var(--white);
-}
+.rel-month-tab.active .rel-month-dot { background: var(--white); }
 
-/* ponytail: compact modifier di atas .btn.btn-primary.btn-arrow */
+/* Compact CTA modifier di atas .btn.btn-primary.btn-arrow */
 .btn.rel-cta {
   height: 38px;
   padding-inline: 1.1rem 0.4rem;
@@ -178,7 +171,7 @@
   background-size: 14px 14px;
 }
 
-/* ponytail: bedakan jelas state aktif vs ghost di light & dark mode */
+/* Modifier state .btn-navy */
 .btn-navy.is-ghost {
   background: var(--surface-card);
   color: var(--text-heading);

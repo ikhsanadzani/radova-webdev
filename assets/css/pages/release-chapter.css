@@ -1,15 +1,5 @@
-/* ponytail: below-the-fold halaman release — selaras breakpoint 768px/1024px & RTL logical properties */
-.rel-grow {
-  flex: 1;
-}
-
-.rel-xs {
-  font-size: 11.5px;
-}
-
-.rel-meta {
-  border-top: 1px solid var(--border-line);
-}
+/* ponytail: below-the-fold khusus release/chapter/<slug>/index.html */
+.rel-meta { border-top: 1px solid var(--border-line); }
 
 .rel-meta-row {
   display: flex;
@@ -26,92 +16,6 @@
   text-align: end;
 }
 
-/* Index — Latitude Spine & Inspector */
-.rel-filters {
-  gap: 0.4rem;
-  margin-bottom: 1.1rem;
-}
-
-.spine-pane {
-  border-bottom: 1px solid var(--border-line);
-}
-
-@media (min-width: 1024px) {
-  .spine-pane {
-    border-bottom: 0;
-    border-inline-end: 1px solid var(--border-line);
-  }
-}
-
-.spine-list::before {
-  content: "";
-  position: absolute;
-  top: 1.6rem;
-  bottom: 1.6rem;
-  inset-inline-start: 1.55rem;
-  width: 1px;
-  background: var(--border-line);
-  pointer-events: none;
-}
-
-.spine-row {
-  position: relative;
-  gap: 0.85rem;
-  padding-block: 1.1rem;
-  padding-inline: 2.85rem 1.35rem;
-  border-bottom: 1px solid var(--border-line);
-}
-
-.spine-row:last-child {
-  border-bottom: 0;
-}
-
-.spine-row:hover,
-.spine-row.focused {
-  background: var(--surface-subtle);
-}
-
-.spine-node {
-  position: absolute;
-  inset-inline-start: 1.3rem;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--surface-card);
-  border: 2px solid var(--text-muted);
-}
-
-.spine-row:hover .spine-node,
-.spine-row.focused .spine-node {
-  border-color: var(--red-600);
-  background: var(--red-600);
-}
-
-.spine-focus {
-  font-size: 13px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.spine-kanji {
-  font-size: 1.25rem;
-  font-weight: 900;
-  color: var(--red-600);
-  opacity: 0.18;
-}
-
-.insp-map {
-  height: 164px;
-  border: 1px solid var(--border-card);
-  border-radius: var(--radius-md);
-  background: var(--surface-subtle);
-  padding: 0.85rem;
-}
-
-/* Single — Code Snippet */
 .rel-code {
   font: 11.5px var(--font-mono);
   overflow-wrap: anywhere;
@@ -122,7 +26,7 @@
   border: 1px solid var(--border-line);
 }
 
-/* Single — Section 02: Wallpaper Slideshow */
+/* Section 02: Wallpaper Slideshow */
 .wp-card {
   border: 1px solid var(--border-card);
   border-radius: var(--radius-lg);
@@ -130,9 +34,7 @@
   overflow: hidden;
 }
 
-.wp-wrap {
-  padding: 1.5rem 1.5rem 1rem;
-}
+.wp-wrap { padding: 1.5rem 1.5rem 1rem; }
 
 .wp-stage {
   max-width: 960px;
@@ -159,9 +61,7 @@
 }
 
 @media (min-width: 768px) {
-  .wp-thumbs {
-    grid-template-columns: repeat(4, 1fr);
-  }
+  .wp-thumbs { grid-template-columns: repeat(4, 1fr); }
 }
 
 .wp-thumb {
@@ -174,9 +74,7 @@
 }
 
 .wp-thumb:hover,
-.wp-thumb.active {
-  border-color: var(--red-600);
-}
+.wp-thumb.active { border-color: var(--red-600); }
 
 .wp-thumb-img {
   width: 100%;
@@ -201,9 +99,7 @@
   color: var(--text-heading);
 }
 
-.swatch:hover {
-  border-color: var(--red-600);
-}
+.swatch:hover { border-color: var(--red-600); }
 
 .swatch-dot {
   width: 11px;
@@ -212,7 +108,7 @@
   border: 1px solid var(--border-card);
 }
 
-/* Single — Section 03: Culture & Kernel (selaras .manifesto-quote & .swiss-ledger home.css) */
+/* Section 03: Culture & Kernel */
 .thesis-grid {
   grid-template-columns: 1fr;
   gap: 2rem;
@@ -241,17 +137,10 @@
   color: var(--text-heading);
 }
 
-[dir="rtl"] .thesis-callout {
-  border-radius: 16px 0 0 16px;
-}
+[dir="rtl"] .thesis-callout { border-radius: 16px 0 0 16px; }
 
-.bridge-list {
-  border-top: 2px solid var(--red-900);
-}
-
-:root[data-theme="dark"] .bridge-list {
-  border-top-color: var(--red-600);
-}
+.bridge-list { border-top: 2px solid var(--red-900); }
+:root[data-theme="dark"] .bridge-list { border-top-color: var(--red-600); }
 
 .bridge-row {
   grid-template-columns: 1fr;
@@ -267,9 +156,7 @@
   }
 }
 
-.bridge-cfg {
-  margin-top: 0.6rem;
-}
+.bridge-cfg { margin-top: 0.6rem; }
 
 .bridge-cfg summary {
   font: 700 11.5px var(--font-mono);
@@ -277,9 +164,7 @@
   cursor: pointer;
 }
 
-.bridge-cfg .rel-code {
-  margin-top: 0.5rem;
-}
+.bridge-cfg .rel-code { margin-top: 0.5rem; }
 
 .bridge-cfg pre {
   font: 11.5px/1.5 var(--font-mono);
@@ -289,7 +174,7 @@
   color: var(--text-heading);
 }
 
-/* Single — Section 04: Monthly Updates & Continuum */
+/* Section 04: Monthly Updates & Continuum */
 .monthly-list {
   border-top: 1px solid var(--border-line);
   margin-bottom: 2.5rem;
@@ -324,28 +209,18 @@
   border-bottom: 1px solid var(--border-line);
 }
 
-.cont-card:last-child {
-  border-bottom: 0;
-}
+.cont-card:last-child { border-bottom: 0; }
 
 @media (min-width: 1024px) {
   .cont-card {
     border-bottom: 0;
     border-inline-end: 1px solid var(--border-line);
   }
-  .cont-card:last-child {
-    border-inline-end: 0;
-  }
+  .cont-card:last-child { border-inline-end: 0; }
 }
 
-.cont-card:hover:not(.disabled) {
-  background: var(--surface-subtle);
-}
-
-.cont-card.disabled {
-  opacity: 0.38;
-  pointer-events: none;
-}
+.cont-card:hover:not(.disabled) { background: var(--surface-subtle); }
+.cont-card.disabled { opacity: 0.38; pointer-events: none; }
 
 .chapter-rail {
   gap: 0.4rem;
