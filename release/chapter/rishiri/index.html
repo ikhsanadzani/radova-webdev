@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 11 — Rishiri | Radova Linux</title>
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('radova-theme') || 'light';
+    } catch (_) {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
+  <link rel="stylesheet" href="../../../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../../../assets/css/main.css" />
+  <link rel="stylesheet" href="../../../assets/css/pages/release-critical.css" />
+  <link rel="stylesheet" href="../../../assets/css/pages/release.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="../../../assets/css/pages/release.css" /></noscript>
+</head>
+<body data-page="chapter" data-chapter="rishiri">
+
+<header class="site-header d-flex items-center justify-between w-full">
+  <a class="brand-lockup d-inline-flex items-center no-underline" href="../../../">
+    <img src="../../../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
+    <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+  </a>
+
+  <div id="primary-nav" class="header-menu">
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list d-flex items-center">
+        <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
+        <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
+        <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
+        <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
+        <li><a class="no-underline" href="../../" aria-current="page">Release</a></li>
+      </ul>
+    </nav>
+
+    <div class="dropdown navbar rel">
+      <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+      <div class="menu-arrow" aria-hidden="true"></div>
+      <div class="dropdown-content">
+        <a class="d-content-h" href="https://devel.radova.org/about/">About</a>
+        <a class="d-content-r" href="https://devel.radova.org/about/history">History</a>
+        <a class="d-content-c" href="https://devel.radova.org/about/contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
+  </button>
+
+  <button
+    type="button"
+    class="nav-toggle flex-col items-center justify-center m-0 p-0"
+    aria-label="Open navigation menu"
+    aria-controls="primary-nav"
+    aria-expanded="false"
+  >
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span class="visually-hidden">Open navigation menu</span>
+  </button>
+
+    <div class="lang-menu">
+      <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+      <ul id="lang-list" class="lang-list" hidden>
+        <li><a href="../../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+        <li><a href="../../ar/" hreflang="ar" lang="ar">العربية</a></li>
+        <li><a href="../../" hreflang="en" lang="en" aria-current="true">English</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section data-label="CHAPTER OVERVIEW" aria-labelledby="chTitle">
+      <div id="specStrip" class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="">
+        <a href="../../" class="btn-navy is-ghost font-mono">← Kembali ke Index</a>
+      </div>
+
+      <div class="rel-split">
+        <div class="rel-stage d-flex flex-col justify-between" aria-hidden="true">
+          <span id="stageKanji" class="rel-kanji"></span>
+          <div id="heroSvg" class="rel-canvas d-flex items-center justify-center"></div>
+          <div class="card-dock d-flex justify-between flex-wrap rel-gap-2 font-mono">
+            <span id="stageCoords"></span>
+            <strong id="stageTag" class="text-heading"></strong>
+          </div>
+        </div>
+
+        <div class="rel-pane d-flex flex-col justify-center">
+          <div><span id="chBadge" class="hero-chip d-inline-flex items-center font-mono fw-700"></span></div>
+          <h1 id="chTitle" class="m-0"></h1>
+          <p id="chSummary" class="m-0"></p>
+
+          <div class="rel-month-group d-flex flex-col">
+            <span class="rel-month-kicker font-mono uppercase text-muted">Rilis Bulanan</span>
+            <div id="monthPills" class="rel-month-track d-inline-flex flex-wrap items-center" role="tablist" aria-label="Pilih rilis bulanan"></div>
+          </div>
+
+          <p id="isoSpec" class="rel-spec font-mono m-0"></p>
+
+          <div>
+            <a id="downloadBtn" href="#" class="btn btn-primary btn-arrow rel-cta"><span id="downloadText">Download ISO</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-label="DESKTOP WALLPAPER" aria-label="Desktop Wallpaper">
+      <hr class="rel-rule" />
+      <div class="wp-card">
+        <div class="wp-wrap">
+          <div class="wp-stage">
+            <img id="wpMainImg" src="" alt="" width="1280" height="720" decoding="async" />
+          </div>
+        </div>
+
+        <div id="wpThumbs" class="wp-thumbs d-grid" role="listbox" aria-label="Pilihan Wallpaper"></div>
+
+        <div class="card-dock d-flex items-center justify-between flex-wrap rel-gap-3">
+          <strong id="wpActiveTitle" class="text-heading"></strong>
+          <div class="d-flex flex-wrap items-center rel-gap-2">
+            <div id="wpSwatches" class="d-flex flex-wrap rel-gap-2"></div>
+            <a id="wpPackLink" href="#" class="btn-navy is-ghost font-mono">Download 4K Pack ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-label="CULTURE & KERNEL" aria-label="Culture and Kernel">
+      <hr class="rel-rule" />
+      <div class="thesis-grid d-grid items-start">
+        <div>
+          <div id="thesisKanji" class="thesis-kanji font-heading fw-900"></div>
+          <p id="thesisRomaji" class="fw-700 text-heading"></p>
+          <div class="rel-meta">
+            <div class="rel-meta-row"><span class="text-muted">Wilayah</span><span id="metaRegion"></span></div>
+            <div class="rel-meta-row"><span class="text-muted">Iklim</span><span id="metaClimate"></span></div>
+            <div class="rel-meta-row"><span class="text-muted">Esensi</span><span id="metaEssence"></span></div>
+          </div>
+        </div>
+
+        <div>
+          <h2 id="thesisHeading"></h2>
+          <p id="thesisPara" class="lead"></p>
+          <div class="thesis-callout">
+            <strong>Terjemahan ke Radova:</strong>
+            <span id="thesisTrans"></span>
+          </div>
+        </div>
+      </div>
+
+      <div id="bridgeList" class="bridge-list"></div>
+    </section>
+
+    <section data-label="MONTHLY UPDATES & CONTINUUM" aria-label="Monthly Updates and Continuum">
+      <hr class="rel-rule" />
+      <div id="monthlyList" class="monthly-list"></div>
+
+      <nav class="rel-split" aria-label="Navigasi Chapter">
+        <a id="contPrev" href="#" class="cont-card d-block no-underline">
+          <div class="rel-xs font-mono text-muted">← // PREVIOUS CHAPTER</div>
+          <h3 id="contPrevTitle" class="m-0"></h3>
+          <p id="contPrevDesc" class="m-0"></p>
+        </a>
+        <a id="contNext" href="#" class="cont-card d-block no-underline">
+          <div class="rel-xs font-mono text-muted">NEXT CHAPTER // →</div>
+          <h3 id="contNextTitle" class="m-0"></h3>
+          <p id="contNextDesc" class="m-0"></p>
+        </a>
+      </nav>
+
+      <nav id="chapterRail" class="chapter-rail d-flex flex-wrap" aria-label="Daftar 12 Chapter"></nav>
+    </section>
+  </main>
+
+  <footer class="site-footer w-full">
+    <div class="footer-grid d-grid">
+      <nav class="footer-col d-block" aria-label="Learn About Radova">
+        <h2 class="footer-heading font-heading fw-700 text-white">Learn About Radova</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://devel.radova.org/about/">About</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/about/history">History</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col d-block" aria-label="Resources">
+        <h2 class="footer-heading font-heading fw-700 text-white">Resources</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
+          <li><a class="no-underline" target="_blank" rel="noopener" href="https://wiki.radova.org">Wiki</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
+          <li><a class="no-underline" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">Download ISO</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col d-block" aria-label="Release Chapters">
+        <h2 class="footer-heading font-heading fw-700 text-white">Release Chapters</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="../../">Chapter index</a></li>
+          <li><a class="no-underline" href="../../honshu/">Honshu</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col d-block" aria-label="Help & Specs">
+        <h2 class="footer-heading font-heading fw-700 text-white">Help & Specs</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="https://devel.radova.org/about/contact">Contact</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom d-flex flex-col items-start">
+      <div class="footer-brand-bar d-flex flex-wrap items-center">
+        <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
+          <img src="../../../assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+          <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+        </span>
+        <p class="footer-copy m-0">© 2026 yuros.org · Released under the MIT License</p>
+      </div>
+      <a class="footer-top font-mono fw-700 uppercase no-underline" href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../../../assets/js/chapter.js" defer></script>
+  <script src="../../../assets/js/app.js" defer></script>
+  <script src="../../../assets/js/loader.js" defer></script>
+</body>
+</html>

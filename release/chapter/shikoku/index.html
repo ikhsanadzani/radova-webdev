@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chapter — Radova Linux</title>
+  <title>Chapter 03 — Shikoku | Radova Linux</title>
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('radova-theme') || 'light';
@@ -11,17 +11,17 @@
       document.documentElement.dataset.theme = 'light';
     }
   </script>
-  <link rel="stylesheet" href="../../assets/css/fonts.css" />
-  <link rel="stylesheet" href="../../assets/css/main.css" />
-  <link rel="stylesheet" href="../../assets/css/pages/release-critical.css" />
-  <link rel="stylesheet" href="../../assets/css/pages/release.css" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="../../assets/css/pages/release.css" /></noscript>
+  <link rel="stylesheet" href="../../../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../../../assets/css/main.css" />
+  <link rel="stylesheet" href="../../../assets/css/pages/release-critical.css" />
+  <link rel="stylesheet" href="../../../assets/css/pages/release.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="../../../assets/css/pages/release.css" /></noscript>
 </head>
-<body data-page="chapter">
+<body data-page="chapter" data-chapter="shikoku">
 
 <header class="site-header d-flex items-center justify-between w-full">
-  <a class="brand-lockup d-inline-flex items-center no-underline" href="../../">
-    <img src="../../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
+  <a class="brand-lockup d-inline-flex items-center no-underline" href="../../../">
+    <img src="../../../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
     <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
   </a>
 
@@ -32,7 +32,7 @@
         <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
         <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
         <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
-        <li><a class="no-underline" href="../" aria-current="page">Release</a></li>
+        <li><a class="no-underline" href="../../" aria-current="page">Release</a></li>
       </ul>
     </nav>
 
@@ -67,9 +67,9 @@
     <div class="lang-menu">
       <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
       <ul id="lang-list" class="lang-list" hidden>
-        <li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
-        <li><a href="../ar/" hreflang="ar" lang="ar">العربية</a></li>
-        <li><a href="../" hreflang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="../../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+        <li><a href="../../ar/" hreflang="ar" lang="ar">العربية</a></li>
+        <li><a href="../../" hreflang="en" lang="en" aria-current="true">English</a></li>
       </ul>
     </div>
   </header>
@@ -77,7 +77,7 @@
   <main id="main" tabindex="-1">
     <section data-label="CHAPTER OVERVIEW" aria-labelledby="chTitle">
       <div id="specStrip" class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="">
-        <a href="../" class="btn-navy is-ghost font-mono">← Kembali ke Index</a>
+        <a href="../../" class="btn-navy is-ghost font-mono">← Kembali ke Index</a>
       </div>
 
       <div class="rel-split">
@@ -95,37 +95,16 @@
           <h1 id="chTitle" class="m-0"></h1>
           <p id="chSummary" class="m-0"></p>
 
-          <div class="d-flex flex-col rel-gap-2">
-            <div class="d-flex flex-wrap items-center rel-gap-2">
-              <span class="font-mono text-muted" style="min-width:74px;font-size:12px;">BULAN</span>
-              <div id="monthPills" class="d-flex flex-wrap rel-gap-2"></div>
-            </div>
-            <div class="d-flex flex-wrap items-center rel-gap-2">
-              <span class="font-mono text-muted" style="min-width:74px;font-size:12px;">ARCH</span>
-              <div class="d-flex flex-wrap rel-gap-2">
-                <button class="btn-navy font-mono active js-arch" data-arch="x86_64">x86_64</button>
-                <button class="btn-navy is-ghost font-mono js-arch" data-arch="aarch64">aarch64</button>
-              </div>
-            </div>
+          <div class="rel-month-group d-flex flex-col">
+            <span class="rel-month-kicker font-mono uppercase text-muted">Rilis Bulanan</span>
+            <div id="monthPills" class="rel-month-track d-inline-flex flex-wrap items-center" role="tablist" aria-label="Pilih rilis bulanan"></div>
           </div>
 
           <p id="isoSpec" class="rel-spec font-mono m-0"></p>
 
           <div>
-            <a id="downloadBtn" href="#" class="btn btn-primary btn-arrow"><span id="downloadText">Download ISO</span></a>
+            <a id="downloadBtn" href="#" class="btn btn-primary btn-arrow rel-cta"><span id="downloadText">Download ISO</span></a>
           </div>
-
-          <details class="rel-details">
-            <summary class="d-flex justify-between"><span>Verifikasi SHA-256 &amp; GPG</span><span>▾</span></summary>
-            <div class="rel-details-body d-flex flex-col">
-              <div id="shaHash" class="rel-code"></div>
-              <div id="shaCmd" class="rel-code"></div>
-              <div class="d-flex flex-wrap rel-gap-2">
-                <button id="copyShaBtn" class="btn-navy is-ghost font-mono">Salin Hash</button>
-                <button id="copyCmdBtn" class="btn-navy is-ghost font-mono">Salin Perintah</button>
-              </div>
-            </div>
-          </details>
         </div>
       </div>
     </section>
@@ -183,12 +162,12 @@
 
       <nav class="rel-split" aria-label="Navigasi Chapter">
         <a id="contPrev" href="#" class="cont-card d-block no-underline">
-          <div class="font-mono text-muted" style="font-size:11px;">← // PREVIOUS CHAPTER</div>
+          <div class="rel-xs font-mono text-muted">← // PREVIOUS CHAPTER</div>
           <h3 id="contPrevTitle" class="m-0"></h3>
           <p id="contPrevDesc" class="m-0"></p>
         </a>
         <a id="contNext" href="#" class="cont-card d-block no-underline">
-          <div class="font-mono text-muted" style="font-size:11px;">NEXT CHAPTER // →</div>
+          <div class="rel-xs font-mono text-muted">NEXT CHAPTER // →</div>
           <h3 id="contNextTitle" class="m-0"></h3>
           <p id="contNextDesc" class="m-0"></p>
         </a>
@@ -221,8 +200,8 @@
       <nav class="footer-col d-block" aria-label="Release Chapters">
         <h2 class="footer-heading font-heading fw-700 text-white">Release Chapters</h2>
         <ul class="footer-links d-flex flex-col m-0 p-0">
-          <li><a class="no-underline" href="../">Chapter index</a></li>
-          <li><a class="no-underline" href="./?c=honshu">Honshu</a></li>
+          <li><a class="no-underline" href="../../">Chapter index</a></li>
+          <li><a class="no-underline" href="../../honshu/">Honshu</a></li>
         </ul>
       </nav>
       <nav class="footer-col d-block" aria-label="Help & Specs">
@@ -236,7 +215,7 @@
     <div class="footer-bottom d-flex flex-col items-start">
       <div class="footer-brand-bar d-flex flex-wrap items-center">
         <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
-          <img src="../../assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+          <img src="../../../assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
           <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
         </span>
         <p class="footer-copy m-0">© 2026 yuros.org · Released under the MIT License</p>
@@ -245,8 +224,8 @@
     </div>
   </footer>
 
-  <script src="../../assets/js/chapter.js" defer></script>
-  <script src="../../assets/js/app.js" defer></script>
-  <script src="../../assets/js/loader.js" defer></script>
+  <script src="../../../assets/js/chapter.js" defer></script>
+  <script src="../../../assets/js/app.js" defer></script>
+  <script src="../../../assets/js/loader.js" defer></script>
 </body>
 </html>

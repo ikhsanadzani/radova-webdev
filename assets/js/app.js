@@ -2,17 +2,19 @@
   const CHAPTERS = window.RADOVA_CHAPTERS || [];
   const SLIDES = window.RADOVA_SLIDES || [];
   const PAGE_SIZE = 4;
+  const ARCH = 'x86_64';
 
   if (!CHAPTERS.length) {
     throw new Error('Release chapter data is missing: expected window.RADOVA_CHAPTERS.');
   }
 
+  // ponytail: root 3 tingkat dari /release/chapter/<slug>/, 1 tingkat dari /release/
   const isChapter = document.body.dataset.page === 'chapter';
-  const root = isChapter ? '../..' : '..';
+  const root = isChapter ? '../../..' : '..';
   const $ = (id) => document.getElementById(id);
-  const isoName = (ch, m, arch) => `radova-ch${ch.num}-${ch.id}-${m.tag}-${arch}.iso`;
+  const isoName = (ch, m) => `radova-ch${ch.num}-${ch.id}-${m.tag}-${ARCH}.iso`;
   const btnCls = (on) => `btn-navy font-mono ${on ? 'active' : 'is-ghost'}`;
-  const chapterUrl = (id) => `${isChapter ? './' : 'chapter/'}?c=${encodeURIComponent(id)}`;
+  const chapterUrl = (id) => (isChapter ? `../${encodeURIComponent(id)}/` : `chapter/${encodeURIComponent(id)}/`);
 
   const wireframeSvg = (path) => `
     <svg class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -35,8 +37,8 @@
     const feat = CHAPTERS.find((chapter) => chapter.id === 'honshu') || CHAPTERS[0];
     $('featSvg').innerHTML = wireframeSvg(feat.svg);
     $('featDesc').textContent = feat.summary;
-    $('featSpec').textContent = `x86_64 · Kernel ${feat.monthly[0].kernel} LTS · Update ${feat.monthly[0].tag}`;
-    $('featIsoLink').href = `${root}/downloads/${isoName(feat, feat.monthly[0], 'x86_64')}`;
+    $('featSpec').textContent = `${ARCH} · Kernel ${feat.monthly[0].kernel} LTS · Update ${feat.monthly[0].tag}`;
+    $('featIsoLink').href = `${root}/downloads/${isoName(feat, feat.monthly[0])}`;
 
     const filtered = () => CHAPTERS.filter((c) => channel === 'all' || c.channel === channel);
 
@@ -120,10 +122,10 @@
   }
 
   /* SINGLE CHAPTER PAGE */
-  const slug = new URLSearchParams(location.search).get('c') || 'honshu';
+  const slug = document.body.dataset.chapter || new URLSearchParams(location.search).get('c') || 'honshu';
   const chIdx = Math.max(0, CHAPTERS.findIndex((c) => c.id === slug));
   const ch = CHAPTERS[chIdx];
-  let monthIdx = 0, arch = 'x86_64', slideIdx = 0;
+  let monthIdx = 0, slideIdx = 0;
 
   document.title = `Chapter ${ch.num} — ${ch.island} | Radova Linux`;
   $('specStrip').dataset.sys = `CHAPTER ${ch.num} / ${CHAPTERS.length} // ${ch.island.toUpperCase()}`;
@@ -137,15 +139,16 @@
 
   function renderArtifact() {
     const m = ch.monthly[monthIdx];
-    const iso = isoName(ch, m, arch);
-    $('isoSpec').textContent = `${iso} · ${m.size[arch]} · Kernel ${m.kernel}`;
+    const iso = isoName(ch, m);
+    $('isoSpec').textContent = `${iso} · ${m.size[ARCH]} · Kernel ${m.kernel}`;
     $('downloadText').textContent = `Download ISO (${m.tag})`;
     $('downloadBtn').href = `${root}/downloads/${iso}`;
-    $('shaHash').textContent = m.sha[arch];
-    $('shaCmd').textContent = `sha256sum -c ${iso}.sha256`;
-    $('monthPills').innerHTML = ch.monthly.map((item, i) =>
-      `<button class="${btnCls(i === monthIdx)}" data-mi="${i}">${item.tag}</button>`
-    ).join('');
+    $('monthPills').innerHTML = ch.monthly.map((item, i) => `
+      <button type="button" role="tab" aria-selected="${i === monthIdx}" class="rel-month-tab ${i === monthIdx ? 'active' : ''}" data-mi="${i}">
+        ${item.latest ? '<span class="rel-month-dot" aria-hidden="true"></span>' : ''}
+        <span>${item.tag}</span>
+      </button>
+    `).join('');
     renderMonthlyList();
   }
 
@@ -155,17 +158,6 @@
     monthIdx = Number(btn.dataset.mi);
     renderArtifact();
   });
-
-  document.querySelectorAll('.js-arch').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      arch = btn.dataset.arch;
-      document.querySelectorAll('.js-arch').forEach((b) => { b.className = `${btnCls(b === btn)} js-arch`; });
-      renderArtifact();
-    });
-  });
-
-  $('copyShaBtn').onclick = (e) => copyBtn(e.currentTarget, $('shaHash').textContent);
-  $('copyCmdBtn').onclick = (e) => copyBtn(e.currentTarget, $('shaCmd').textContent);
 
   function renderWallpaper() {
     const num = String(slideIdx + 1).padStart(2, '0');
@@ -256,7 +248,7 @@
             <p class="m-0 text-heading">${m.note}</p>
             <div class="d-flex flex-wrap rel-gap-2">
               <button class="${btnCls(act)}" data-sync="${i}">${act ? 'Aktif di Hero ✓' : 'Pakai di Hero'}</button>
-              <a href="${root}/downloads/${isoName(ch, m, arch)}" class="btn-navy is-ghost font-mono">ISO ↗</a>
+              <a href="${root}/downloads/${isoName(ch, m)}" class="btn-navy is-ghost font-mono">ISO ↗</a>
             </div>
           </div>
           <details class="bridge-cfg">
