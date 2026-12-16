@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Radova Packer — Pick Version</title>
+  <meta name="description" content="Pick your Radova Packer version and download source (Official Tarball, Flathub, or GitHub Releases).">
+  <link rel="canonical" href="https://packer.radova.org/downloads/">
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("radova-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/core.css">
+  <link rel="stylesheet" href="/assets/css/packers-index.css">
+  <link rel="stylesheet" href="/assets/css/fonts.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="/assets/css/fonts.css">
+  </noscript>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <a href="/" class="brand" aria-label="Radova Packers Home">
+      <img src="/assets/logo-64.webp" alt="Radova Logo" class="brand-mark" width="32" height="32" decoding="async">
+      <span class="brand-name">RADOVA</span>
+    </a>
+
+    <div id="header-menu" class="header-menu">
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="/" aria-current="page">Packages</a></li>
+          <li><a href="https://radova.org/learns/">Learning</a></li>
+          <li><a href="https://radova.org/events/">Events</a></li>
+          <li><a href="https://radova.org/latest/">Latest</a></li>
+        </ul>
+      </nav>
+
+      <div class="dropdown">
+        <button type="button" id="about-menu-btn" class="btn-navy" aria-haspopup="true" aria-expanded="false">About</button>
+        <div class="dropdown-content">
+          <a href="https://radova.org/about/">About</a>
+          <a href="https://radova.org/about/history">History</a>
+          <a href="https://radova.org/about/contact">Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button id="theme-toggle" type="button" class="btn-theme" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/>
+        </svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/>
+        </svg>
+        <span class="visually-hidden">Switch to dark mode</span>
+      </button>
+      <button id="nav-toggle" type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="header-menu">
+        <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/>
+        </svg>
+        <span class="visually-hidden">Open navigation menu</span>
+      </button>
+      <button id="lang-toggle" type="button" class="btn-lang" aria-label="Switch language to Indonesian">EN</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="dl-title">
+      <div class="hero-spec-strip" data-sys="SYS // DOWNLOADS">
+        <p class="hero-chip">Radova Packer</p>
+      </div>
+      <h1 id="dl-title">Download <span>Radova Packer</span></h1>
+      <p class="hero-lead">Select a version and distribution source to get the install command or direct archive.</p>
+    </section>
+
+    <section class="pkg-section" data-label="pick version" aria-labelledby="sec-pick">
+      <div class="sec-head">
+        <h2 id="sec-pick" class="sec-title">Pick <span>Version</span></h2>
+        <p class="sec-sub">Choose your distribution channel, release version, and architecture.</p>
+      </div>
+
+      <div class="dl-box">
+        <div class="dl-tabs" role="tablist" aria-label="Download source">
+          <button type="button" class="dl-tab" role="tab" data-src="tarball" aria-selected="true">Official Tarball</button>
+          <button type="button" class="dl-tab" role="tab" data-src="flathub" aria-selected="false">Flathub</button>
+          <button type="button" class="dl-tab" role="tab" data-src="github" aria-selected="false">GitHub Releases</button>
+        </div>
+
+        <div class="dl-body">
+          <div class="dl-row">
+            <span>Get Radova Packer</span>
+            <label for="dl-version" class="visually-hidden">Version</label>
+            <select id="dl-version" class="dl-select">
+              <option value="v1.0.0.0" selected>v1.0.0.0 (Latest)</option>
+              <option value="v0.9.5">v0.9.5</option>
+              <option value="v0.9.0">v0.9.0</option>
+            </select>
+            <span>for</span>
+            <label for="dl-arch" class="visually-hidden">Architecture</label>
+            <select id="dl-arch" class="dl-select">
+              <option value="x86_64" selected>Linux x86_64</option>
+              <option value="arm64">Linux ARM64</option>
+            </select>
+          </div>
+
+          <div class="terminal-card" aria-label="Install command preview">
+            <div class="term-bar">
+              <div class="term-dots" aria-hidden="true">
+                <span style="background:#FF5F56"></span>
+                <span style="background:#FFBD2E"></span>
+                <span style="background:#27C93F"></span>
+              </div>
+              <span class="term-title" id="dl-term-title">packer — v1.0.0.0 · x86_64 · tarball</span>
+              <button type="button" id="dl-copy" class="dl-copy-btn" aria-live="polite">Copy</button>
+            </div>
+            <div class="term-body">
+              <div class="term-cmd" id="dl-cmd">$ curl -fsSLO https://packer.radova.org/downloads/packer-v1.0.0.0-x86_64.tar.gz</div>
+              <div class="term-out" id="dl-sub">$ tar -xzf packer-v1.0.0.0-x86_64.tar.gz &amp;&amp; sudo mv packer /usr/local/bin/</div>
+            </div>
+          </div>
+
+          <div class="dl-foot">
+            <span class="dl-meta" id="dl-meta">GPG-ED25519 VERIFIED · v1.0.0.0 · x86_64</span>
+            <div class="dl-actions">
+              <a href="/" class="btn btn-outline btn-sm">Back to Packages</a>
+              <a id="dl-btn" href="/downloads/packer-v1.0.0.0-x86_64.tar.gz" class="btn btn-primary btn-arrow" download>Download v1.0.0.0</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h2 class="footer-heading">Radova Packers</h2>
+        <p class="footer-brand-desc">Official package index, documentation, and manual portal for Radova Linux.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Packages</h2>
+        <ul class="footer-links">
+          <li><a href="/categories/">All Categories</a></li>
+          <li><a href="/downloads/">Downloads</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Documentation</h2>
+        <ul class="footer-links">
+          <li><a href="/mans/">Install</a></li>
+          <li><a href="/blog/">Tutorial</a></li>
+          <li><a href="/docs/">Documentation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Community</h2>
+        <ul class="footer-links">
+          <li><a href="/talks/">Forum</a></li>
+          <li><a href="/info/">Info</a></li>
+          <li><a href="https://github.com/rozard-webgen/packers" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-brand-row">
+        <img src="/assets/logo-64.webp" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
+        <p class="footer-copy">Copyright 2026 Radova Linux. All rights reserved.</p>
+      </div>
+      <a href="#" id="back-to-top" class="footer-top">
+        <svg width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/>
+        </svg>
+        <span data-i18n="backToTop">Back to top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.bundle.js" defer></script>
+  <script>
+    (function () {
+      let src = "tarball";
+      const ver = document.getElementById("dl-version");
+      const arch = document.getElementById("dl-arch");
+      const cmd = document.getElementById("dl-cmd");
+      const sub = document.getElementById("dl-sub");
+      const title = document.getElementById("dl-term-title");
+      const meta = document.getElementById("dl-meta");
+      const btn = document.getElementById("dl-btn");
+      const copyBtn = document.getElementById("dl-copy");
+      const tabs = document.querySelectorAll(".dl-tab");
+      function sync() {
+        const v = ver.value, a = arch.value;
+        title.textContent = "packer — " + v + " · " + a + " · " + src;
+        meta.textContent = "GPG-ED25519 VERIFIED · " + v + " · " + a;
+        if (src === "flathub") {
+          cmd.textContent = "$ flatpak install flathub org.radova.Packer";
+          sub.textContent = "$ flatpak run org.radova.Packer --version";
+          btn.href = "https://flathub.org/";
+          btn.removeAttribute("download");
+          btn.textContent = "Open on Flathub (" + v + ")";
+        } else if (src === "github") {
+          cmd.textContent = "$ gh release download " + v + " -R rozard-webgen/packers";
+          sub.textContent = "$ sha256sum -c SHA256SUMS";
+          btn.href = "https://github.com/rozard-webgen/packers/releases/tag/" + v;
+          btn.removeAttribute("download");
+          btn.textContent = "View Release " + v;
+        } else {
+          const f = "packer-" + v + "-" + a + ".tar.gz";
+          cmd.textContent = "$ curl -fsSLO https://packer.radova.org/downloads/" + f;
+          sub.textContent = "$ tar -xzf " + f + " && sudo mv packer /usr/local/bin/";
+          btn.href = "/downloads/" + f;
+          btn.setAttribute("download", "");
+          btn.textContent = "Download " + v;
+        }
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          tabs.forEach(function (t) { t.setAttribute("aria-selected", "false"); });
+          tab.setAttribute("aria-selected", "true");
+          src = tab.getAttribute("data-src");
+          sync();
+        });
+      });
+      ver.addEventListener("change", sync);
+      arch.addEventListener("change", sync);
+      copyBtn.addEventListener("click", function () {
+        const text = [cmd.textContent, sub.textContent].map(function (l) { return l.replace(/^\$\s*/, ""); }).join("\n");
+        if (navigator.clipboard) navigator.clipboard.writeText(text);
+        copyBtn.textContent = "Copied!";
+        setTimeout(function () { copyBtn.textContent = "Copy"; }, 1600);
+      });
+    })();
+  </script>
+</body>
+</html>
