@@ -1,22 +1,26 @@
 <!DOCTYPE html>
-<html lang="en" data-section="release">
+<html lang="id" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light">
-  <script>try{if(localStorage.getItem("radova-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(_){}</script>
-  <title>Radova Linux Releases — Island identities for every ISO</title>
-  <meta name="description" content="Explore Radova Linux ISO releases, their island identities, release notes, and verified downloads.">
-  <link rel="canonical" href="https://devel.radova.org/release/">
-  <link rel="icon" type="image/png" href="../assets/media/logo.png">
-  <link rel="stylesheet" href="../assets/css/main.css">
-  <link rel="stylesheet" href="../assets/css/pages/release.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radova Linux — OS Release Chapters</title>
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('radova-theme') || 'light';
+    } catch (_) {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/pages/release-critical.css" />
+  <link rel="stylesheet" href="../assets/css/pages/release.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="../assets/css/pages/release.css" /></noscript>
 </head>
-<body>
-  <p class="m-0"><a class="skip-link" href="#main">Skip to content</a></p>
+<body data-page="index">
 
   <header class="site-header d-flex items-center justify-between w-full">
-    <a class="brand-lockup d-inline-flex items-center no-underline" href="https://devel.radova.org/">
+    <a class="brand-lockup d-inline-flex items-center no-underline" href="../">
       <img src="../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
       <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
     </a>
@@ -27,22 +31,21 @@
           <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
-          <li><a class="no-underline" href="https://devel.radova.org/release/" aria-current="page">Release</a></li>
+          <li><a class="no-underline" href="./" aria-current="page">Release</a></li>
         </ul>
       </nav>
       <div class="dropdown navbar rel">
         <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
         <div class="menu-arrow" aria-hidden="true"></div>
         <div class="dropdown-content">
-          <a href="https://devel.radova.org/about/">About</a>
-          <a href="https://devel.radova.org/about/history">History</a>
-          <a href="https://devel.radova.org/about/contact">Contact</a>
+          <a class="d-content-h" href="https://devel.radova.org/about/">About</a>
+          <a class="d-content-r" href="https://devel.radova.org/about/history">History</a>
+          <a class="d-content-c" href="https://devel.radova.org/about/contact">Contact</a>
         </div>
       </div>
     </div>
     <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-      <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg>
-      <span class="visually-hidden">Switch to dark mode</span>
+      <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
     </button>
     <button type="button" class="nav-toggle flex-col items-center justify-center m-0 p-0" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
       <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
@@ -51,128 +54,81 @@
     <div class="lang-menu">
       <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
       <ul id="lang-list" class="lang-list" hidden>
-        <li><a href="https://devel.radova.org/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
-        <li><a href="https://devel.radova.org/ar/" hreflang="ar" lang="ar">العربية</a></li>
-        <li><a href="https://devel.radova.org/release/" hreflang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+        <li><a href="ar/" hreflang="ar" lang="ar">العربية</a></li>
+        <li><a href="./" hreflang="en" lang="en" aria-current="true">English</a></li>
       </ul>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section id="hero" class="hero rel release-hero" aria-labelledby="release-title">
-      <div class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="RADOVA LINUX // ISO RELEASES">
-        <p class="hero-chip d-inline-flex items-center fw-700 m-0">Current release</p>
-        <span class="font-mono text-muted">Yakushima · x86_64</span>
-      </div>
-      <div class="hero-split d-grid release-hero-grid">
-        <div class="hero-split-left min-w-0">
-          <div class="hero-media release-hero-art">
-            <img src="../assets/media/release-island.svg" alt="Radova's red line-art illustration for the Yakushima release" width="1200" height="675" fetchpriority="high" decoding="async">
+    <!-- ponytail: section[data-label] dari layout.css otomatis cetak "// LABEL" & "(01)" -->
+    <section data-label="FEATURED CHAPTER" aria-labelledby="featTitle">
+      <hr class="rel-rule" />
+      <div class="rel-split">
+        <div class="rel-stage d-flex flex-col justify-between" aria-hidden="true">
+          <span class="rel-kanji">本州</span>
+          <div id="featSvg" class="rel-canvas d-flex items-center justify-center"></div>
+          <div class="card-dock d-flex justify-between flex-wrap rel-gap-2 font-mono">
+            <span>36.2048° N · 138.2529° E // <strong class="text-heading">CH.02 · HONSHU</strong></span>
+            <span>LTS FLAGSHIP</span>
           </div>
         </div>
-        <div class="hero-split-right min-w-0">
-          <p class="release-eyebrow">A new shore for institutional memory</p>
-          <h1 id="release-title">Radova Linux<br><span>Yakushima</span></h1>
-          <p class="lead hero-lead release-intro">Yakushima is the Japanese island codename for this release: a calm, low-footprint base with hardened defaults and the tools institutional teams need to get started.</p>
-          <div class="release-meta" aria-label="Release details">
-            <span class="release-tag">x86_64</span>
-            <span class="release-tag">UEFI + BIOS</span>
-            <span class="release-tag">Signed ISO</span>
+
+        <div class="rel-pane d-flex flex-col justify-center">
+          <div><span class="hero-chip d-inline-flex items-center font-mono fw-700">Active Chapter · LTS</span></div>
+          <h1 id="featTitle" class="m-0">Chapter 02 — Honshu</h1>
+          <p id="featDesc" class="m-0"></p>
+          <p id="featSpec" class="rel-spec font-mono m-0"></p>
+          <div class="d-flex flex-wrap items-center rel-gap-3">
+            <a href="chapter/?c=honshu" class="btn btn-primary btn-arrow">Buka Chapter</a>
+            <a id="featIsoLink" href="#" class="btn-navy is-ghost font-mono">Download ISO</a>
           </div>
-          <p class="hero-actions d-flex items-center flex-wrap m-0">
-            <a class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">Download ISO</a>
-            <a class="btn btn-lg release-button-secondary d-inline-flex items-center justify-center" href="https://devel.radova.org/release/2026.11.06/">Release details</a>
-          </p>
         </div>
       </div>
     </section>
 
-    <section id="previous-releases" class="release-section" data-label="RELEASE ARCHIVE" aria-labelledby="archive-title">
-      <p class="visually-hidden">// RELEASE ARCHIVE (01)</p>
-      <div class="release-section-head">
-        <h2 id="archive-title">Other Radova releases.</h2>
-        <p>Previous ISO editions, their island identities, and release notes.</p>
-      </div>
-      <div class="release-archive-heading">
-        <h3>Previous ISO builds</h3>
-        <span class="font-mono">ARCHIVE / RELEASE METADATA</span>
-      </div>
-      <div class="release-list" id="release-list">
-        <article class="release-archive-row" data-release-card>
-          <div class="release-archive-art"><img src="../assets/media/release-island.svg" alt="Island illustration placeholder for archive entry 01" width="1200" height="675" loading="lazy" decoding="async"></div>
-          <div class="release-archive-copy">
-            <p class="release-archive-kicker">ARCHIVE ENTRY 01 / METADATA PENDING</p>
-            <h4>Hokkaido</h4>
-            <p>Japanese island codename reserved; ISO details await confirmation.</p>
-            <div class="release-archive-meta"><span>ISO</span><span>Release pending</span><span>Platform pending</span></div>
-          </div>
-          <div class="release-archive-actions" aria-label="Archive entry actions">
-            <button type="button" disabled aria-label="Verification unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"/></svg></button>
-            <button type="button" disabled aria-label="Download unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M5 17v4h14v-4"/></svg></button>
-          </div>
-        </article>
-        <article class="release-archive-row" data-release-card>
-          <div class="release-archive-art"><img src="../assets/media/release-island.svg" alt="Island illustration placeholder for archive entry 02" width="1200" height="675" loading="lazy" decoding="async"></div>
-          <div class="release-archive-copy">
-            <p class="release-archive-kicker">ARCHIVE ENTRY 02 / METADATA PENDING</p>
-            <h4>Honshu</h4>
-            <p>Japanese island codename reserved; ISO details await confirmation.</p>
-            <div class="release-archive-meta"><span>ISO</span><span>Release pending</span><span>Platform pending</span></div>
-          </div>
-          <div class="release-archive-actions" aria-label="Archive entry actions">
-            <button type="button" disabled aria-label="Verification unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"/></svg></button>
-            <button type="button" disabled aria-label="Download unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M5 17v4h14v-4"/></svg></button>
-          </div>
-        </article>
-        <article class="release-archive-row" data-release-card>
-          <div class="release-archive-art"><img src="../assets/media/release-island.svg" alt="Island illustration placeholder for archive entry 03" width="1200" height="675" loading="lazy" decoding="async"></div>
-          <div class="release-archive-copy">
-            <p class="release-archive-kicker">ARCHIVE ENTRY 03 / METADATA PENDING</p>
-            <h4>Shikoku</h4>
-            <p>Japanese island codename reserved; ISO details await confirmation.</p>
-            <div class="release-archive-meta"><span>ISO</span><span>Release pending</span><span>Platform pending</span></div>
-          </div>
-          <div class="release-archive-actions" aria-label="Archive entry actions">
-            <button type="button" disabled aria-label="Verification unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"/></svg></button>
-            <button type="button" disabled aria-label="Download unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M5 17v4h14v-4"/></svg></button>
-          </div>
-        </article>
-        <article class="release-archive-row" data-release-card>
-          <div class="release-archive-art"><img src="../assets/media/release-island.svg" alt="Island illustration placeholder for archive entry 04" width="1200" height="675" loading="lazy" decoding="async"></div>
-          <div class="release-archive-copy">
-            <p class="release-archive-kicker">ARCHIVE ENTRY 04 / METADATA PENDING</p>
-            <h4>Kyushu</h4>
-            <p>Japanese island codename reserved; ISO details await confirmation.</p>
-            <div class="release-archive-meta"><span>ISO</span><span>Release pending</span><span>Platform pending</span></div>
-          </div>
-          <div class="release-archive-actions" aria-label="Archive entry actions">
-            <button type="button" disabled aria-label="Verification unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"/></svg></button>
-            <button type="button" disabled aria-label="Download unavailable until release metadata is published" title="Release metadata pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M5 17v4h14v-4"/></svg></button>
-          </div>
-        </article>
-      </div>
-      <nav class="release-pagination" aria-label="Release archive pages">
-        <a class="btn btn-outline" href="https://devel.radova.org/release/?page=1#previous-releases" data-archive-page="1">1</a>
-        <a class="btn btn-outline" href="https://devel.radova.org/release/?page=2#previous-releases" data-archive-page="2">2</a>
-        <span id="release-page-status" aria-live="polite">Archive page 1 of 2</span>
-      </nav>
-      <p class="release-note">Archive names are Japanese island codename placeholders, not confirmed ISO releases. Download and verification actions will activate once release metadata, artwork, ISO links, and checksums are confirmed.</p>
-    </section>
+    <section data-label="ARCHIPELAGO CHAPTERS" aria-label="Archipelago Chapters">
+      <hr class="rel-rule" />
 
-    <section class="release-section" data-label="SYSTEM PROFILE" aria-labelledby="release-promise-title">
-      <p class="visually-hidden">// SYSTEM PROFILE (02)</p>
-      <div class="release-section-head">
-        <div>
-          <p class="release-kicker">Built for careful keeping</p>
-          <h2 id="release-promise-title">A useful system, from first boot.</h2>
-        </div>
-        <p>Radova Linux pairs a lean installation image with a ready-to-use workspace for people caring for shared institutional collections.</p>
+      <div id="filterBar" class="rel-filters d-flex flex-wrap" role="tablist">
+        <button class="btn-navy font-mono active" data-channel="all">Semua (12)</button>
+        <button class="btn-navy is-ghost font-mono" data-channel="lts">LTS</button>
+        <button class="btn-navy is-ghost font-mono" data-channel="stable">Stable</button>
+        <button class="btn-navy is-ghost font-mono" data-channel="specialized">Specialized</button>
       </div>
-      <div class="release-facts">
-        <article class="release-fact"><span class="release-fact-number">01 / BOOT</span><h3>Two ways ashore</h3><p>UEFI and legacy BIOS boot support broadens compatibility across current and older x86_64 workstations.</p></article>
-        <article class="release-fact"><span class="release-fact-number">02 / FOOTPRINT</span><h3>Room to work</h3><p>The base profile idles under 650 MB of RAM, leaving more memory for catalog and archive workflows.</p></article>
-        <article class="release-fact"><span class="release-fact-number">03 / PROTECTION</span><h3>Private by default</h3><p>Full-disk LUKS2 encryption presets help protect institutional records on local devices.</p></article>
-        <article class="release-fact"><span class="release-fact-number">04 / WORKSPACE</span><h3>Ready-made tools</h3><p>Pre-configured shortcuts bring the institutional application stack within reach after installation.</p></article>
+
+      <div class="rel-split">
+        <div class="spine-pane d-flex flex-col justify-between">
+          <div id="spineList" class="spine-list rel d-flex flex-col"></div>
+          <div class="card-dock d-flex items-center justify-between flex-wrap rel-gap-2">
+            <span id="pagRange" class="font-mono text-muted"></span>
+            <div id="pagBtns" class="d-flex rel-gap-2"></div>
+          </div>
+        </div>
+
+        <aside class="rel-pane d-flex flex-col justify-between" aria-label="Pratinjau Chapter">
+          <div class="d-flex flex-col rel-gap-3">
+            <div class="d-flex items-center justify-between rel-gap-2">
+              <span id="inspBadge" class="hero-chip d-inline-flex items-center font-mono fw-700"></span>
+              <span id="inspCode" class="font-mono fw-700 text-heading"></span>
+            </div>
+            <div id="inspSvg" class="insp-map d-flex items-center justify-center" aria-hidden="true"></div>
+            <div>
+              <h3 id="inspTitle" class="m-0"></h3>
+              <p id="inspDesc" class="m-0"></p>
+            </div>
+            <div class="rel-meta">
+              <div class="rel-meta-row"><span class="text-muted">Update Terbaru</span><span id="inspLatest"></span></div>
+              <div class="rel-meta-row"><span class="text-muted">Fokus OS</span><span id="inspFocus"></span></div>
+              <div class="rel-meta-row"><span class="text-muted">Kultur Utama</span><span id="inspCulture"></span></div>
+            </div>
+          </div>
+
+          <div>
+            <a id="inspLink" href="chapter/?c=honshu" class="btn btn-primary btn-arrow">Buka Dossier Chapter</a>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
@@ -185,7 +141,7 @@
           <li><a class="no-underline" href="https://devel.radova.org/about/">About</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/about/history">History</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
-          <li><a class="no-underline" href="https://devel.radova.org/release/">Releases</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
         </ul>
       </nav>
       <nav class="footer-col d-block" aria-label="Resources">
@@ -197,11 +153,17 @@
           <li><a class="no-underline" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">Download ISO</a></li>
         </ul>
       </nav>
-      <nav class="footer-col d-block" aria-label="Help and specifications">
-        <h2 class="footer-heading font-heading fw-700 text-white">Help &amp; Specs</h2>
+      <nav class="footer-col d-block" aria-label="Release Chapters">
+        <h2 class="footer-heading font-heading fw-700 text-white">Release Chapters</h2>
+        <ul class="footer-links d-flex flex-col m-0 p-0">
+          <li><a class="no-underline" href="./">Chapter index</a></li>
+          <li><a class="no-underline" href="chapter/?c=honshu">Honshu</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col d-block" aria-label="Help & Specs">
+        <h2 class="footer-heading font-heading fw-700 text-white">Help & Specs</h2>
         <ul class="footer-links d-flex flex-col m-0 p-0">
           <li><a class="no-underline" href="https://devel.radova.org/about/contact">Contact</a></li>
-          <li><a class="no-underline" href="https://devel.radova.org/release/2026.11.06/#requirements">System Requirements</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
         </ul>
       </nav>
@@ -218,23 +180,8 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var cards = Array.from(document.querySelectorAll("[data-release-card]"));
-      var pageSize = 2;
-      var pageCount = Math.ceil(cards.length / pageSize);
-      var requestedPage = Number(new URLSearchParams(window.location.search).get("page")) || 1;
-      var page = Math.min(Math.max(requestedPage, 1), pageCount);
-      var start = (page - 1) * pageSize;
-      cards.forEach(function (card, index) {
-        card.hidden = index < start || index >= start + pageSize;
-      });
-      document.querySelectorAll("[data-archive-page]").forEach(function (link) {
-        if (Number(link.dataset.archivePage) === page) link.setAttribute("aria-current", "page");
-      });
-      document.getElementById("release-page-status").textContent = "Archive page " + page + " of " + pageCount;
-    })();
-  </script>
+  <script src="../assets/js/chapter.js" defer></script>
+  <script src="../assets/js/app.js" defer></script>
   <script src="../assets/js/loader.js" defer></script>
 </body>
 </html>
