@@ -905,3 +905,21 @@ section[data-label]::before {
 .term-dot--red { background-color: #FF5F56; }
 .term-dot--yellow { background-color: #FFBD2E; }
 .term-dot--green { background-color: #27C93F; }
+
+/*radova-packers-prod-fix*/
+:root { --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1); }
+section[data-label]::after { content: none !important; }
+.site-header .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; }
+.header-actions { display: inline-flex; align-items: center; gap: 0.65rem; flex-shrink: 0; }
+:root[data-theme="dark"] .btn-theme .icon-moon,
+:root:not([data-theme="dark"]) .btn-theme .icon-sun { display: none; }
+.btn-outline { background: transparent; border: 1.5px solid var(--border-card); color: var(--text-heading); }
+.btn-outline:hover { border-color: var(--red-600); color: var(--red-600); background: var(--surface-subtle); }
+:root[data-theme="dark"] .btn-outline { border-color: rgba(196, 192, 212, 0.35); color: #FFFFFF; }
+.site-footer .footer-grid { display: grid; }
+.site-footer .footer-bottom { display: flex; flex-direction: column; align-items: flex-start; }
+@media (min-width: 768px) { .site-footer .footer-bottom { flex-direction: row; align-items: center; justify-content: space-between; } }
+.footer-brand-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; }
+.footer-brand-row img { filter: brightness(0) invert(1); }
+.footer-brand-desc { font-size: 14px; line-height: 1.55; color: rgba(255, 255, 255, 0.82); margin: 0; }
+.footer-top { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; }
