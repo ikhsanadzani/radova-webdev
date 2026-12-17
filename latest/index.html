@@ -18,6 +18,9 @@
 
 
 /*radova-spatial-ux*/@media (min-width:768px) and (max-width:1023px){.site-header .nav-list{flex-wrap:wrap!important;row-gap:6px}.site-header .header-menu{min-width:0}}@media (max-width:767px){.site-header .btn-theme{width:44px;height:44px;min-width:44px;min-height:44px}}:root{--pad-x:1rem;--pad-y:clamp(4.5rem,8.5vw,7rem);--container-max:100%}@media (min-width:576px){:root{--container-max:540px}}@media (min-width:768px){:root{--container-max:min(92vw,920px)}}@media (min-width:1024px){:root{--container-max:min(94vw,1080px)}}@media (min-width:1280px){:root{--container-max:1200px}}@media (min-width:1536px){:root{--container-max:1450px}}main>section{padding-block:var(--pad-y)}/*radova-nav-responsive*/@media (min-width:768px){.site-header .header-menu{gap:clamp(0.75rem,2vw,2.5rem)!important;min-width:0}.site-header .nav-list{gap:clamp(0.65rem,1.5vw,1.75rem)!important}}@media (min-width:768px) and (max-width:1023px){.site-header{gap:clamp(8px,1.2vw,14px)!important;padding-inline:16px!important}.site-header .nav-list{flex-wrap:wrap!important;row-gap:6px;gap:clamp(8px,1.2vw,16px)!important}.site-header .nav-list a{font-size:14px}.site-header .btn-navy,.site-header #about-menu-btn.btn-navy{padding:6px 12px;font-size:12px}.site-header button.btn-lang{padding:6px 10px;font-size:12px}}@media (max-width:767px){.site-header{gap:clamp(6px,2vw,12px)!important;padding-inline:12px!important}.site-header .btn-theme,.site-header .nav-toggle{width:44px!important;height:44px!important;min-width:44px;min-height:44px}.site-header button.btn-lang{min-height:44px;padding:7px 12px}.site-header button.btn-theme{margin-left:unset;margin-inline-start:auto}}.dropdown-content{overflow:hidden!important;border-radius:16px!important}.dropdown-content>a:first-child:hover,.dropdown-content>a:first-child:focus-visible{border-start-start-radius:16px!important;border-start-end-radius:16px!important}.dropdown-content>:last-child:hover,.dropdown-content>:last-child:focus-visible{border-end-start-radius:16px!important;border-end-end-radius:16px!important}</style>
+  <link rel="stylesheet" href="../assets/css/atomic/critical.css">
+  <link rel="stylesheet" href="../assets/css/atomic/non-critical.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../assets/css/atomic/non-critical.css"></noscript>
   <link rel="stylesheet" href="../assets/css/pages/latest.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="../assets/css/pages/latest.css"></noscript>
     <link rel="alternate" hreflang="en" href="https://devel.radova.org/latest/">
@@ -193,11 +196,11 @@
 
       <ol class="card-grid" id="post-cards">
         <li data-tags="announcement, website, newsroom">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="news/introducing-radova-latest/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/archives-400.webp" srcset="../assets/hero/archives-400.webp 400w, ../assets/hero/archives-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="Introducing Radova Latest" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">News</span><span class="sep"> · </span><span>Announcement</span></p>
               <h2><a href="news/introducing-radova-latest/">Introducing Radova Latest</a></h2>
               <p class="post-card__summary">A single place to follow announcements, technical articles, community agenda in WIB, and RSA security advisories.</p>
@@ -206,11 +209,11 @@
           </article>
         </li>
         <li data-tags="introduction, architecture, radova-linux">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="article/what-radova-linux-is-for/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/libraries-400.webp" srcset="../assets/hero/libraries-400.webp 400w, ../assets/hero/libraries-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="What Radova Linux Is For" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">Article</span><span class=\"sep\"> · </span><span>Architecture</span><span class="sep"> · </span><span>2 min read</span></p>
               <h2><a href="article/what-radova-linux-is-for/">What Radova Linux Is For</a></h2>
               <p class="post-card__summary">Why libraries, archives, and institutional repositories need a pre-integrated Linux OS with Memora, Evrocks, Coretez, and Linkers.</p>
@@ -219,11 +222,11 @@
           </article>
         </li>
         <li data-tags="release, iso, mkarchiso">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="news/radova-linux-2026-11-iso-release/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/digital-assets-400.webp" srcset="../assets/hero/digital-assets-400.webp 400w, ../assets/hero/digital-assets-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="Radova Linux 2026.11 ISO Released" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">News</span><span class="sep"> · </span><span>Release 2026.11</span></p>
               <h2><a href="news/radova-linux-2026-11-iso-release/">Radova Linux 2026.11 ISO Released</a></h2>
               <p class="post-card__summary">The November 2026.11.06 x86_64 installation image ships with kernel hardening defaults, UEFI/BIOS dual boot, and turnkey archival services.</p>
@@ -232,11 +235,11 @@
           </article>
         </li>
         <li data-tags="security, luks2, storage">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="article/zero-trust-storage-luks2-archival-integrity/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/archives-400.webp" srcset="../assets/hero/archives-400.webp 400w, ../assets/hero/archives-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="Zero-Trust Storage &amp; LUKS2 Archival Integrity" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">Article</span><span class=\"sep\"> · </span><span>Security &amp; Storage</span><span class="sep"> · </span><span>3 min read</span></p>
               <h2><a href="article/zero-trust-storage-luks2-archival-integrity/">Zero-Trust Storage & LUKS2 Archival Integrity</a></h2>
               <p class="post-card__summary">How Radova Linux combines Argon2id LUKS2 full-disk encryption, SHA-256 manifest ledgers, and immutable snapshots to protect archival storage.</p>
@@ -245,11 +248,11 @@
           </article>
         </li>
         <li data-tags="packer, mirrors, infrastructure">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="news/packer-mirror-network-expansion/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/repositories-400.webp" srcset="../assets/hero/repositories-400.webp 400w, ../assets/hero/repositories-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="Packer Mirror Network &amp; Signing Expansion" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">News</span><span class="sep"> · </span><span>Infrastructure</span></p>
               <h2><a href="news/packer-mirror-network-expansion/">Packer Mirror Network & Signing Expansion</a></h2>
               <p class="post-card__summary">New regional repository mirrors and mandatory keyring verification reduce package sync latency for libraries and campus archives.</p>
@@ -258,11 +261,11 @@
           </article>
         </li>
         <li data-tags="memora, evrocks, coretez, linkers">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="article/inside-memora-evrocks-coretez-linkers/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/digital-assets-400.webp" srcset="../assets/hero/digital-assets-400.webp 400w, ../assets/hero/digital-assets-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="Inside the Four Pillars: Memora, Evrocks, Coretez, Linkers" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">Article</span><span class="sep"> · </span><span>Four Pillars</span><span class="sep"> · </span><span>3 min read</span></p>
               <h2><a href="article/inside-memora-evrocks-coretez-linkers/">Inside the Four Pillars: Memora, Evrocks, Coretez, Linkers</a></h2>
               <p class="post-card__summary">An architectural walkthrough of how Radova's four pre-installed applications share metadata schemas, local storage pools, and service supervision.</p>
@@ -272,11 +275,11 @@
         </li>
         <!-- Agenda card removed per revision:
         <li data-tags="agenda, community">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="agenda/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/digital-assets-400.webp" srcset="../assets/hero/digital-assets-400.webp 400w, ../assets/hero/digital-assets-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="Community Events &amp;amp; Discussion Sessions" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">Agenda</span><span class="sep"> · </span><span>WIB (UTC+7)</span></p>
               <h2><a href="agenda/">Community Events &amp; Discussion Sessions</a></h2>
               <p class="post-card__summary">Upcoming and past Radova community sessions with downloadable ICS calendar schedules. No events scheduled yet.</p>
@@ -286,11 +289,11 @@
         </li>
         -->
         <li data-tags="security, advisory">
-          <article class="post-card">
+          <article class="post-card relative flex flex-col h-full m-0 p-0 bg-transparent">
             <a class="post-card__media" href="security/" tabindex="-1" aria-hidden="true">
               <img class="cover__image" src="../assets/hero/repositories-400.webp" srcset="../assets/hero/repositories-400.webp 400w, ../assets/hero/repositories-640.webp 640w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw" alt="Security Advisories &amp;amp; Severity Guide" width="960" height="720" loading="lazy" decoding="async">
             </a>
-            <div class="post-card__body">
+            <div class="post-card__body flex flex-col flex-1">
               <p class="cover__kicker"><span class="badge badge--type">Security</span><span class="sep"> · </span><span>RSA Bulletins</span></p>
               <h2><a href="security/">Security Advisories &amp; Severity Guide</a></h2>
               <p class="post-card__summary">Official RSA-YYYY-NNN vulnerability bulletins, severity classifications, affected versions, and private disclosure guide.</p>
@@ -301,11 +304,11 @@
       </ol>
     </main>
 
-    <footer class="site-footer">
-      <div class="footer-grid d-grid">
+    <footer class="site-footer container w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
+      <div class="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b-white-12">
         <nav class="footer-col d-block" aria-label="Learn About Radova">
           <h2 class="footer-heading font-heading fw-700 text-white">Learn About Radova</h2>
-          <ul class="footer-links d-flex flex-col m-0 p-0">
+          <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
             <li><a class="no-underline" href="https://devel.radova.org/about/">About</a></li>
             <li><a class="no-underline" href="https://devel.radova.org/about/history">History</a></li>
             <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
@@ -315,7 +318,7 @@
 
         <nav class="footer-col d-block" aria-label="Resources">
           <h2 class="footer-heading font-heading fw-700 text-white">Resources</h2>
-          <ul class="footer-links d-flex flex-col m-0 p-0">
+          <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
             <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
             <li><a class="no-underline" target="_blank" rel="noopener" href="https://wiki.radova.org">Wiki</a></li>
             <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
@@ -325,7 +328,7 @@
 
         <nav class="footer-col d-block" aria-label="Core Pillars">
           <h2 class="footer-heading font-heading fw-700 text-white">Core Pillars</h2>
-          <ul class="footer-links d-flex flex-col m-0 p-0">
+          <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
             <li><a class="no-underline" href="https://devel.radova.org/#fitur">Memora</a></li>
             <li><a class="no-underline" href="https://devel.radova.org/#fitur">Evrocks</a></li>
             <li><a class="no-underline" href="https://devel.radova.org/#fitur">Coretez</a></li>
@@ -335,7 +338,7 @@
 
         <nav class="footer-col d-block" aria-label="Help & Specs">
           <h2 class="footer-heading font-heading fw-700 text-white">Help & Specs</h2>
-          <ul class="footer-links d-flex flex-col m-0 p-0">
+          <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
             <li><a class="no-underline" href="https://devel.radova.org/about/contact">Contact</a></li>
             <li><a class="no-underline" href="https://devel.radova.org/#fitur">System Requirements</a></li>
             <li><a class="no-underline" href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
@@ -343,8 +346,8 @@
         </nav>
       </div>
 
-      <div class="footer-bottom d-flex flex-col items-start">
-        <div class="footer-brand-bar d-flex flex-wrap items-center">
+      <div class="footer-bottom flex flex-col md:flex-row items-start md:items-center md:justify-between gap-5 pt-7">
+        <div class="footer-brand-bar flex flex-wrap items-center gap-4">
           <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
             <img src="../assets/logo-64.webp" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
             <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
@@ -352,7 +355,7 @@
           <p class="footer-copy m-0">© 2026 yuros.org · Released under the MIT License</p>
         </div>
 
-        <a class="footer-top fw-700 uppercase no-underline" href="#main">Back to top ↑</a>
+        <a class="footer-top inline-flex items-center px-3.5 py-2 border border-white-45 rounded-full font-mono text-xs font-bold uppercase tracking-wide text-white no-underline" href="#main">Back to top ↑</a>
       </div>
     </footer>
     <script src="../assets/js/loader.js" defer></script>
