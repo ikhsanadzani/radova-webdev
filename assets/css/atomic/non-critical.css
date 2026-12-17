@@ -1,0 +1,56 @@
+/* Radova Atomic CSS — Non-Critical Layer (Post-Interaction, Motion & Cosmetic Paint) */
+@layer tokens, reset, legacy, atomic;
+
+@layer atomic {
+  /* Secondary Text & Overflow Helpers */
+  .capitalize { text-transform: capitalize; }
+  .normal-case { text-transform: none; }
+  .underline { text-decoration: underline; text-underline-offset: 0.2em; }
+  .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .overflow-visible { overflow: visible; }
+  .overflow-y-auto { overflow-y: auto; }
+  .opacity-75 { opacity: 0.75; }
+
+  /* Elevation, Blur & Motion */
+  .shadow-none { box-shadow: none; }
+  .shadow-sm { box-shadow: 0 4px 16px rgba(219, 0, 15, 0.24); }
+  .shadow-md { box-shadow: 0 12px 30px rgba(14, 3, 71, 0.12); }
+  .shadow-lg { box-shadow: 0 16px 28px rgba(0, 0, 0, 0.14); }
+  .backdrop-blur { -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%); }
+  .cursor-pointer { cursor: pointer; }
+  .select-none { user-select: none; }
+  .transition { transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }
+
+  /* Post-Interaction States (Hover, Focus, Group, Structural) */
+  .hover\:bg-red-600:hover { background-color: var(--red-600); }
+  .hover\:bg-red-700:hover { background-color: var(--red-700); }
+  .hover\:bg-subtle:hover { background-color: var(--surface-subtle); }
+  .hover\:text-white:hover { color: var(--white); }
+  .hover\:text-red-600:hover { color: var(--red-600); }
+  .hover\:border-red-600:hover { border-color: var(--red-600); }
+  .hover\:underline:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  .hover\:opacity-100:hover { opacity: 1; }
+  .last\:border-b-0:last-child { border-block-end: 0; }
+  .first\:hover\:rounded-t-2xl:first-child:hover { border-start-start-radius: 15px; border-start-end-radius: 15px; }
+  .last\:hover\:rounded-b-2xl:last-child:hover { border-end-start-radius: 15px; border-end-end-radius: 15px; }
+
+  .group:hover .group-hover\:opacity-100,
+  .group:focus-within .group-focus-within\:opacity-100 { opacity: 1; }
+  .group:hover .group-hover\:visible,
+  .group:focus-within .group-focus-within\:visible { visibility: visible; }
+  .group:hover .group-hover\:block,
+  .group:focus-within .group-focus-within\:block { display: block; }
+
+  /* Dark & Responsive Elevation / Hover */
+  :root[data-theme="dark"] .dark\:shadow-lg { box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45); }
+  :root[data-theme="dark"] .dark\:hover\:bg-red-600:hover { background-color: var(--red-600); }
+  :root[data-theme="dark"] .dark\:hover\:text-white:hover { color: var(--white); }
+
+  @media (min-width: 768px) {
+    .md\:shadow-lg { box-shadow: 0 16px 28px rgba(0, 0, 0, 0.14); }
+  }
+
+  /* Group Hover Color Extensions */
+  .group:hover .group-hover\:bg-red-600 { background-color: var(--red-600); }
+  .group:hover .group-hover\:border-red-600 { border-color: var(--red-600); }
+}
