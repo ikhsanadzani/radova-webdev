@@ -18,14 +18,14 @@
   <link rel="stylesheet" href="../../../assets/css/pages/release.css" />
 </head>
 <body data-page="chapter" data-chapter="okinawa">
- <header class="site-header d-flex items-center justify-between w-full">
- <a class="brand-lockup d-inline-flex items-center no-underline" href="../../../">
+ <header class="site-header flex items-center justify-between w-full">
+ <a class="brand-lockup inline-flex items-center no-underline" href="../../../">
  <img src="../../../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
- <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+ <span class="brand-name font-heading font-black uppercase">RADOVA</span>
  </a>
  <div id="primary-nav" class="header-menu">
  <nav aria-label="Primary navigation">
- <ul class="nav-list d-flex items-center">
+ <ul class="nav-list flex items-center">
  <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
  <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
  <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
@@ -33,8 +33,8 @@
  <li><a class="no-underline" href="../../" aria-current="page">Release</a></li>
  </ul>
  </nav>
- <div class="dropdown navbar rel">
- <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline rel-btn-ghost transition" aria-haspopup="true" aria-expanded="false">About</button>
+ <div class="dropdown navbar relative">
+ <button type="button" id="about-menu-btn" class="btn-navy font-mono font-bold uppercase no-underline rel-btn-ghost transition" aria-haspopup="true" aria-expanded="false">About</button>
  <div class="menu-arrow" aria-hidden="true"></div>
  <div class="dropdown-content">
  <a class="d-content-h" href="https://devel.radova.org/about/">About</a>
@@ -43,7 +43,7 @@
  </div>
  </div>
  </div>
- <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+ <button type="button" id="theme-toggle" class="btn-theme inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
  <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
  </button>
  <button type="button" class="nav-toggle flex-col items-center justify-center m-0 p-0" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
@@ -51,7 +51,7 @@
  <span class="visually-hidden">Open navigation menu</span>
  </button>
  <div class="lang-menu">
- <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+ <button type="button" id="lang-toggle" class="btn-lang inline-flex items-center justify-center m-0 shrink-0 font-mono font-bold uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
  <ul id="lang-list" class="lang-list" hidden>
  <li><a href="../../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
  <li><a href="../../ar/" hreflang="ar" lang="ar">العربية</a></li>
@@ -74,7 +74,7 @@
  </div>
  </div>
  <div class="min-w-0 p-4 sm:py-7 sm:px-8 gap-4 flex flex-col justify-center">
- <div><span class="hero-chip d-inline-flex items-center font-mono fw-700">CHAPTER 05 · STABLE</span></div>
+ <div><span class="hero-chip inline-flex items-center font-mono font-bold">CHAPTER 05 · STABLE</span></div>
  <h1 id="chTitle" class="m-0 text-4xl leading-tight">Chapter 05 — Okinawa</h1>
  <p class="m-0">Dirancang bagi perpustakaan cabang di daerah terpencil dengan koneksi tak menentu melalui sinkronisasi mesh tahan putus.</p>
  <div class="flex flex-col gap-1.5 items-start">
@@ -101,14 +101,14 @@
  <div class="flex flex-col py-3 border-b gap-2.5">
  <div class="grid grid-cols-1 rel-monthly-top items-center gap-3 lg:gap-6">
  <div>
- <div class="d-flex items-center gap-2">
+ <div class="flex items-center gap-2">
  <strong class="font-mono text-heading">2026.12</strong>
- <span class="hero-chip d-inline-flex items-center font-mono fw-700">LATEST</span>
+ <span class="hero-chip inline-flex items-center font-mono font-bold">LATEST</span>
  </div>
  <div class="text-2xs font-mono text-muted">2026-12-08 · Kernel 6.11.4</div>
  </div>
  <p class="m-0 text-heading">Optimasi mesh WireGuard &amp; kompresi delta.</p>
- <div class="d-flex flex-wrap gap-2">
+ <div class="flex flex-wrap gap-2">
  <button type="button" class="btn-navy font-mono active rel-btn-ghost transition" data-sync-tag="2026.12">Aktif di Hero ✓</button>
  <a href="../../../downloads/radova-ch05-okinawa-2026.12-x86_64.iso" class="btn-navy is-ghost font-mono rel-btn-ghost transition">ISO ↗</a>
  </div>
@@ -121,14 +121,14 @@
  <div class="flex flex-col py-3 border-b gap-2.5">
  <div class="grid grid-cols-1 rel-monthly-top items-center gap-3 lg:gap-6">
  <div>
- <div class="d-flex items-center gap-2">
+ <div class="flex items-center gap-2">
  <strong class="font-mono text-heading">2026.11</strong>
  
  </div>
  <div class="text-2xs font-mono text-muted">2026-11-06 · Kernel 6.11.2</div>
  </div>
  <p class="m-0 text-heading">Stabilitas koneksi roaming &amp; MTU probing.</p>
- <div class="d-flex flex-wrap gap-2">
+ <div class="flex flex-wrap gap-2">
  <button type="button" class="btn-navy font-mono is-ghost rel-btn-ghost transition" data-sync-tag="2026.11">Pakai di Hero</button>
  <a href="../../../downloads/radova-ch05-okinawa-2026.11-x86_64.iso" class="btn-navy is-ghost font-mono rel-btn-ghost transition">ISO ↗</a>
  </div>
@@ -141,14 +141,14 @@
  <div class="flex flex-col py-3 border-b gap-2.5">
  <div class="grid grid-cols-1 rel-monthly-top items-center gap-3 lg:gap-6">
  <div>
- <div class="d-flex items-center gap-2">
+ <div class="flex items-center gap-2">
  <strong class="font-mono text-heading">2026.10</strong>
  
  </div>
  <div class="text-2xs font-mono text-muted">2026-10-04 · Kernel 6.11.0</div>
  </div>
  <p class="m-0 text-heading">Rilis fondasi Chapter 05 Maritime Edge.</p>
- <div class="d-flex flex-wrap gap-2">
+ <div class="flex flex-wrap gap-2">
  <button type="button" class="btn-navy font-mono is-ghost rel-btn-ghost transition" data-sync-tag="2026.10">Pakai di Hero</button>
  <a href="../../../downloads/radova-ch05-okinawa-2026.10-x86_64.iso" class="btn-navy is-ghost font-mono rel-btn-ghost transition">ISO ↗</a>
  </div>
@@ -177,8 +177,8 @@
  </div>
  <div class="card-dock flex items-center justify-between flex-wrap gap-3 break-anywhere">
  <strong id="wpActiveTitle" class="text-heading">Okinawa — 01 Daylight</strong>
- <div class="d-flex flex-wrap items-center gap-2">
- <div class="d-flex flex-wrap gap-2">
+ <div class="flex flex-wrap items-center gap-2">
+ <div class="flex flex-wrap gap-2">
  <button type="button" class="swatch inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full border bg-card font-mono text-2xs text-heading cursor-pointer hover:border-red-600 transition" data-copy="#0F4C5C"><span class="swatch-dot w-2.5 h-2.5 rounded-full border" data-swatch="#0F4C5C"></span>#0F4C5C</button>
  <button type="button" class="swatch inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full border bg-card font-mono text-2xs text-heading cursor-pointer hover:border-red-600 transition" data-copy="#2A9D8F"><span class="swatch-dot w-2.5 h-2.5 rounded-full border" data-swatch="#2A9D8F"></span>#2A9D8F</button>
  <button type="button" class="swatch inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full border bg-card font-mono text-2xs text-heading cursor-pointer hover:border-red-600 transition" data-copy="#EBF7F8"><span class="swatch-dot w-2.5 h-2.5 rounded-full border" data-swatch="#EBF7F8"></span>#EBF7F8</button>
@@ -195,7 +195,7 @@
  <div class="grid grid-cols-1 rel-thesis-grid items-start gap-8 mb-5">
  <div>
  <div class="font-heading font-black text-4xl sm:text-5xl leading-none text-heading"></div>
- <p class="fw-700 text-heading">Okinawa (CH.05)</p>
+ <p class="font-bold text-heading">Okinawa (CH.05)</p>
  <div class="border-t">
  <div class="flex justify-between gap-3 py-2 border-b font-mono text-2xs"><span class="text-muted">Wilayah</span><span class="text-heading font-bold text-end">Kepulauan Ryukyu</span></div>
  <div class="flex justify-between gap-3 py-2 border-b font-mono text-2xs"><span class="text-muted">Iklim</span><span class="text-heading font-bold text-end">Subtropis Maritim</span></div>
@@ -316,7 +316,7 @@ net.ipv4.tcp_mtu_probing = 1">Salin</button>
  </main>
  <footer class="site-footer container w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
  <div class="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b-white-12">
- <nav class="footer-col d-block" aria-label="Learn About Radova">
+ <nav class="footer-col block" aria-label="Learn About Radova">
  <h2 class="footer-heading font-bold text-sm text-white mb-4">Learn About Radova</h2>
  <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
  <li><a class="no-underline" href="https://devel.radova.org/about/">About</a></li>
@@ -325,7 +325,7 @@ net.ipv4.tcp_mtu_probing = 1">Salin</button>
  <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
  </ul>
  </nav>
- <nav class="footer-col d-block" aria-label="Resources">
+ <nav class="footer-col block" aria-label="Resources">
  <h2 class="footer-heading font-bold text-sm text-white mb-4">Resources</h2>
  <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
  <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
@@ -334,14 +334,14 @@ net.ipv4.tcp_mtu_probing = 1">Salin</button>
  <li><a class="no-underline" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">Download ISO</a></li>
  </ul>
  </nav>
- <nav class="footer-col d-block" aria-label="Release Chapters">
+ <nav class="footer-col block" aria-label="Release Chapters">
  <h2 class="footer-heading font-bold text-sm text-white mb-4">Release Chapters</h2>
  <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
  <li><a class="no-underline" href="../../">Chapter index</a></li>
  <li><a class="no-underline" href="../honshu/">Honshu</a></li>
  </ul>
  </nav>
- <nav class="footer-col d-block" aria-label="Help & Specs">
+ <nav class="footer-col block" aria-label="Help & Specs">
  <h2 class="footer-heading font-bold text-sm text-white mb-4">Help &amp; Specs</h2>
  <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
  <li><a class="no-underline" href="https://devel.radova.org/about/contact">Contact</a></li>
@@ -351,9 +351,9 @@ net.ipv4.tcp_mtu_probing = 1">Salin</button>
  </div>
  <div class="footer-bottom flex flex-col md:flex-row items-start md:items-center md:justify-between gap-5 pt-7">
  <div class="footer-brand-bar flex flex-wrap items-center gap-4">
- <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
+ <span class="brand-lockup brand-lockup-light inline-flex items-center no-underline">
  <img src="../../../assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
- <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+ <span class="brand-name font-heading font-black uppercase">RADOVA</span>
  </span>
  <p class="footer-copy text-xs text-footer-copy m-0">© 2026 yuros.org · Released under the MIT License</p>
  </div>

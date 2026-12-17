@@ -26,15 +26,15 @@
 
   <p class="m-0"><a class="skip-link" href="#main">انتقل إلى المحتوى</a></p>
 
-<header class="site-header d-flex items-center justify-between w-full">
-  <a class="brand-lockup d-inline-flex items-center no-underline" href="./">
+<header class="site-header flex items-center justify-between w-full">
+  <a class="brand-lockup inline-flex items-center no-underline" href="./">
     <img src="../assets/media/logo-64.webp" alt="Radova Logo" width="32" height="32" decoding="async">
-    <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+    <span class="brand-name font-heading font-black uppercase">RADOVA</span>
   </a>
 
   <div id="primary-nav" class="header-menu">
     <nav aria-label="التنقل الرئيسي">
-      <ul class="nav-list d-flex items-center">
+      <ul class="nav-list flex items-center">
         <li><a class="no-underline" href="https://devel.radova.org/packages/">الحزم</a></li>
         <li><a class="no-underline" href="https://devel.radova.org/learns/ar/">التعلّم</a></li>
         <li><a class="no-underline" href="https://devel.radova.org/events/ar/">الفعاليات</a></li>
@@ -43,8 +43,8 @@
       </ul>
     </nav>
 
-    <div class="dropdown navbar rel">
-      <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">من نحن</button>
+    <div class="dropdown navbar relative">
+      <button type="button" id="about-menu-btn" class="btn-navy font-mono font-bold uppercase no-underline" aria-haspopup="true" aria-expanded="false">من نحن</button>
       <div class="menu-arrow" aria-hidden="true"></div>
       <div class="dropdown-content">
         <a class="d-content-h" href="https://devel.radova.org/about/ar/">من نحن</a>
@@ -54,7 +54,7 @@
     </div>
   </div>
 
-  <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false" title="التبديل إلى الوضع الداكن">
+  <button type="button" id="theme-toggle" class="btn-theme inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false" title="التبديل إلى الوضع الداكن">
     <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">التبديل إلى الوضع الداكن</span>
   </button>
 
@@ -72,7 +72,7 @@
   </button>
 
     <div class="lang-menu">
-      <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="AR: اختر اللغة" aria-expanded="false" aria-controls="lang-list"><span>AR</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+      <button type="button" id="lang-toggle" class="btn-lang inline-flex items-center justify-center m-0 shrink-0 font-mono font-bold uppercase" aria-label="AR: اختر اللغة" aria-expanded="false" aria-controls="lang-list"><span>AR</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
       <ul id="lang-list" class="lang-list" hidden>
         <li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
         <li><a href="./" hreflang="ar" lang="ar" aria-current="true">العربية</a></li>
@@ -82,12 +82,12 @@
 </header>
   <main id="main" tabindex="-1">
 
-    <section id="hero" class="hero rel" aria-labelledby="hero-title">
-      <div class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="SYS // INIT 1 ">
-        <p class="hero-chip d-inline-flex items-center fw-700 m-0">جاهز للانطلاق<span class="visually-hidden"> — SYS // INIT 1</span></p>
+    <section id="hero" class="hero relative" aria-labelledby="hero-title">
+      <div class="hero-spec-strip flex items-center justify-between flex-wrap" data-sys="SYS // INIT 1 ">
+        <p class="hero-chip inline-flex items-center font-bold m-0">جاهز للانطلاق<span class="visually-hidden"> — SYS // INIT 1</span></p>
       </div>
 
-      <div class="hero-split d-grid">
+      <div class="hero-split grid">
         <div class="hero-split-left min-w-0">
           <div class="hero-media">
             <!-- ponytail: native <img> works both with and without JS/CSS -->
@@ -99,8 +99,8 @@
           <h1 id="hero-title">Just As Simple <br><span>As That</span></h1>
           <p class="lead hero-lead">صُمّم Radova Linux للمكتبات ودور الأرشيف والمتاحف والمستودعات المؤسسية — يجمع بين الأمان المتقدّم وأدوات إدارة المعلومات الجاهزة فور التشغيل.</p>
 
-          <p class="hero-actions d-flex items-center flex-wrap m-0">
-            <a href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">تنزيل</a>
+          <p class="hero-actions flex items-center flex-wrap m-0">
+            <a href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download" class="btn btn-lg btn-primary btn-arrow inline-flex items-center justify-center">تنزيل</a>
           </p>
         </div>
       </div>
@@ -115,54 +115,54 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-2 lg:items-stretch gap-5 home-fitur-matrix">
         <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
-          <div class="card-zone-body rel d-flex flex-col items-start">
-            <span class="card-index-pill font-mono fw-700" aria-hidden="true">01</span>
-            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-lightning" aria-hidden="true"></span></span>
+          <div class="card-zone-body relative flex flex-col items-start">
+            <span class="card-index-pill font-mono font-bold" aria-hidden="true">01</span>
+            <span class="card-icon-wrap inline-flex items-center justify-center"><span class="icon-phosphor icon-lightning" aria-hidden="true"></span></span>
             <h3> Memora </h3>
             <p>شغّل تطبيق Memora المدمج مسبقًا مباشرة من سطح المكتب لإدارة عمليات المكتبة.</p>
             <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">المعالج (CPU): x86_64 ثنائي النواة 1.5 GHz · أدنى 2 / موصى 4+</span>
           </div>
           <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة المكتبات<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">قيد التطوير</strong></span></p>
+            <p class="mini-ui flex flex-wrap justify-between m-0"><span class="mini-row inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة المكتبات<span class="visually-hidden"> — </span></span><strong class="mini-v font-bold group-hover:text-white">قيد التطوير</strong></span></p>
           </div>
         </article>
 
         <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
-          <div class="card-zone-body rel d-flex flex-col items-start">
-            <span class="card-index-pill font-mono fw-700" aria-hidden="true">02</span>
-            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-feather" aria-hidden="true"></span></span>
+          <div class="card-zone-body relative flex flex-col items-start">
+            <span class="card-index-pill font-mono font-bold" aria-hidden="true">02</span>
+            <span class="card-icon-wrap inline-flex items-center justify-center"><span class="icon-phosphor icon-feather" aria-hidden="true"></span></span>
             <h3> Evrocks </h3>
             <p>استخدم تطبيق Evrocks المثبّت مسبقًا على الفور دون الحاجة إلى إعداد برمجيات أرشفة خارجية يدويًا.</p>
             <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">الذاكرة (RAM): 2 GB RAM · أدنى 2 GB / موصى 4+ GB</span>
           </div>
           <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة الأرشيف<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">قيد التطوير</strong></span></p>
+            <p class="mini-ui flex flex-wrap justify-between m-0"><span class="mini-row inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة الأرشيف<span class="visually-hidden"> — </span></span><strong class="mini-v font-bold group-hover:text-white">قيد التطوير</strong></span></p>
           </div>
         </article>
 
         <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
-          <div class="card-zone-body rel d-flex flex-col items-start">
-            <span class="card-index-pill font-mono fw-700" aria-hidden="true">03</span>
-            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-git-branch" aria-hidden="true"></span></span>
+          <div class="card-zone-body relative flex flex-col items-start">
+            <span class="card-index-pill font-mono font-bold" aria-hidden="true">03</span>
+            <span class="card-icon-wrap inline-flex items-center justify-center"><span class="icon-phosphor icon-git-branch" aria-hidden="true"></span></span>
             <h3> Coretez </h3>
             <p>افتح منصة Coretez المدمجة لإدارة الأصول الرقمية فور إقلاع النظام.</p>
             <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">التخزين: 20 GB · أدنى 20 GB / موصى 50+ GB NVMe</span>
           </div>
           <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة الأصول الرقمية<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">قيد التطوير</strong></span></p>
+            <p class="mini-ui flex flex-wrap justify-between m-0"><span class="mini-row inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة الأصول الرقمية<span class="visually-hidden"> — </span></span><strong class="mini-v font-bold group-hover:text-white">قيد التطوير</strong></span></p>
           </div>
         </article>
 
         <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
-          <div class="card-zone-body rel d-flex flex-col items-start">
-            <span class="card-index-pill font-mono fw-700" aria-hidden="true">04</span>
-            <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-arrows-clockwise" aria-hidden="true"></span></span>
+          <div class="card-zone-body relative flex flex-col items-start">
+            <span class="card-index-pill font-mono font-bold" aria-hidden="true">04</span>
+            <span class="card-icon-wrap inline-flex items-center justify-center"><span class="icon-phosphor icon-arrows-clockwise" aria-hidden="true"></span></span>
             <h3> Linkers </h3>
             <p>أدِر المستودعات المؤسسية والأعمال الأكاديمية فورًا عبر منصة Linkers المهيّأة مسبقًا.</p>
             <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">الشاشة والرسوميات: 1024×768 · أدنى iGPU/VM / موصى 1080p+</span>
           </div>
           <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة المستودعات<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">قيد التطوير</strong></span></p>
+            <p class="mini-ui flex flex-wrap justify-between m-0"><span class="mini-row inline-flex items-center"><span class="mini-k text-muted uppercase">إدارة المستودعات<span class="visually-hidden"> — </span></span><strong class="mini-v font-bold group-hover:text-white">قيد التطوير</strong></span></p>
           </div>
         </article>
       </div>
@@ -171,9 +171,9 @@
     <section id="manifesto" data-label="البيان" aria-labelledby="manifesto-title" class="bg-page border-b home-manifesto before:mb-12">
       <!-- ponytail: expose CSS ::before/::after section label to Lynx -->
       <p class="visually-hidden">// البيان (02)</p>
-      <div class="grid grid-cols-1 grid-cols-1 md:grid-cols-12 md:items-start gap-12 home-manifesto-grid">
+      <div class="grid grid-cols-1 md:grid-cols-12 md:items-start gap-12 home-manifesto-grid">
         <div class="border-t-3 dark:border-t-red-600 pt-6 md:col-span-5 md:sticky md:top-26">
-          <h2 id="manifesto-title" class="font-heading font-black text-heading home-manifesto-title font-heading font-black text-heading capitalize m-0" data-sub="الفلسفة // بنية انعدام الثقة (ZERO-TRUST)">اجعلها بسيطة، <br><span class="block text-accent mt-1">بلا تعقيد</span></h2>
+          <h2 id="manifesto-title" class="font-heading font-black text-heading home-manifesto-title capitalize m-0" data-sub="الفلسفة // بنية انعدام الثقة (ZERO-TRUST)">اجعلها بسيطة، <br><span class="block text-accent mt-1">بلا تعقيد</span></h2>
           <p class="visually-hidden">الفلسفة // بنية انعدام الثقة (ZERO-TRUST)</p>
         </div>
 
@@ -250,7 +250,7 @@
             </ul>
           </div>
           <p class="m-0">
-            <a href="https://devel.radova.org/about/ar/contact" class="btn btn-lg btn-primary btn-arrow d-inline-flex items-center justify-center">كن راعيًا</a>
+            <a href="https://devel.radova.org/about/ar/contact" class="btn btn-lg btn-primary btn-arrow inline-flex items-center justify-center">كن راعيًا</a>
           </p>
         </aside>
       </div>
@@ -260,47 +260,47 @@
     <!-- Old #spesifikasi commented out per revision:
     <section id="spesifikasi" data-label="المتطلبات" aria-labelledby="spesifikasi-title" class="bg-page">
       <p class="visually-hidden">// المتطلبات (03)</p>
-      <h2 id="spesifikasi-title" class="section-center font-heading fw-900 text-heading">لا حاجة إلى عتاد باهظ.</h2>
+      <h2 id="spesifikasi-title" class="section-center font-heading font-black text-heading">لا حاجة إلى عتاد باهظ.</h2>
       <p class="lead section-lead text-muted">يعمل Radova Linux بسلاسة على حواسيب المكتبات الحالية ومحطات عمل الأرشفة الحديثة على حدٍّ سواء.</p>
 
-      <div class="specs-grid d-grid">
-        <article class="spec-card d-flex flex-col rel" data-icon="cpu">
+      <div class="specs-grid grid">
+        <article class="spec-card flex flex-col relative" data-icon="cpu">
           <h3>المعالج (CPU)</h3>
           <p class="spec-val font-mono"><strong>x86_64 ثنائي النواة 1.5 GHz</strong></p>
           <p>يدعم معالجات Intel وAMD القياسية بمعمارية 64-بت لتشغيل Memora وEvrocks وCoretez بسلاسة.</p>
-          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
-            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>نواتان</dd></div>
-            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>4 أنوية فأكثر</dd></div>
+          <dl class="mini-ui flex flex-wrap justify-between mt-auto">
+            <div class="mini-row flex flex-col"><dt>الحد الأدنى</dt><dd>نواتان</dd></div>
+            <div class="mini-row flex flex-col"><dt>الموصى به</dt><dd>4 أنوية فأكثر</dd></div>
           </dl>
         </article>
 
-        <article class="spec-card d-flex flex-col rel" data-icon="memory">
+        <article class="spec-card flex flex-col relative" data-icon="memory">
           <h3>الذاكرة (RAM)</h3>
           <p class="spec-val font-mono"><strong>2 GB RAM</strong></p>
           <p>يوفر مساحة ذاكرة كافية لفهرسة سجلات المكتبة وتصفح الأرشيفات الرقمية في آنٍ واحد.</p>
-          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
-            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>2 GB</dd></div>
-            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>4 GB+</dd></div>
+          <dl class="mini-ui flex flex-wrap justify-between mt-auto">
+            <div class="mini-row flex flex-col"><dt>الحد الأدنى</dt><dd>2 GB</dd></div>
+            <div class="mini-row flex flex-col"><dt>الموصى به</dt><dd>4 GB+</dd></div>
           </dl>
         </article>
 
-        <article class="spec-card d-flex flex-col rel" data-icon="hard-drives">
+        <article class="spec-card flex flex-col relative" data-icon="hard-drives">
           <h3>التخزين</h3>
           <p class="spec-val font-mono"><strong>مساحة تخزين 20 GB</strong></p>
           <p>تثبيت أساسي مدمج مع تشفير كامل للقرص لحماية السجلات المؤسسية والأصول الرقمية المحلية.</p>
-          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
-            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>20 GB</dd></div>
-            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>50+ GB NVMe</dd></div>
+          <dl class="mini-ui flex flex-wrap justify-between mt-auto">
+            <div class="mini-row flex flex-col"><dt>الحد الأدنى</dt><dd>20 GB</dd></div>
+            <div class="mini-row flex flex-col"><dt>الموصى به</dt><dd>50+ GB NVMe</dd></div>
           </dl>
         </article>
 
-        <article class="spec-card d-flex flex-col rel" data-icon="monitor">
+        <article class="spec-card flex flex-col relative" data-icon="monitor">
           <h3>الشاشة والرسوميات</h3>
           <p class="spec-val font-mono"><strong>دقة 1024×768</strong></p>
           <p>يعمل على بطاقات الرسوميات المدمجة من Intel أو AMD والشاشات الافتراضية لعرض المستندات بوضوح.</p>
-          <dl class="mini-ui d-flex flex-wrap justify-between mt-auto">
-            <div class="mini-row d-flex flex-col"><dt>الحد الأدنى</dt><dd>iGPU / VM</dd></div>
-            <div class="mini-row d-flex flex-col"><dt>الموصى به</dt><dd>1080p+</dd></div>
+          <dl class="mini-ui flex flex-wrap justify-between mt-auto">
+            <div class="mini-row flex flex-col"><dt>الحد الأدنى</dt><dd>iGPU / VM</dd></div>
+            <div class="mini-row flex flex-col"><dt>الموصى به</dt><dd>1080p+</dd></div>
           </dl>
         </article>
       </div>
@@ -311,7 +311,7 @@
 
   <footer class="site-footer container w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
     <div class="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b-white-12">
-      <nav class="footer-col d-block" aria-label="تعرّف على Radova">
+      <nav class="footer-col block" aria-label="تعرّف على Radova">
         <h2 class="footer-heading font-bold text-sm text-white mb-4">تعرّف على Radova</h2>
         <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a class="no-underline" href="https://devel.radova.org/about/ar/">من نحن</a></li>
@@ -321,7 +321,7 @@
         </ul>
       </nav>
 
-      <nav class="footer-col d-block" aria-label="الموارد">
+      <nav class="footer-col block" aria-label="الموارد">
         <h2 class="footer-heading font-bold text-sm text-white mb-4">الموارد</h2>
         <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a class="no-underline" href="https://devel.radova.org/packages/">الحزم</a></li>
@@ -331,7 +331,7 @@
         </ul>
       </nav>
 
-      <nav class="footer-col d-block" aria-label="الركائز الأساسية">
+      <nav class="footer-col block" aria-label="الركائز الأساسية">
         <h2 class="footer-heading font-bold text-sm text-white mb-4">الركائز الأساسية</h2>
         <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a class="no-underline" href="#fitur">Memora</a></li>
@@ -341,7 +341,7 @@
         </ul>
       </nav>
 
-      <nav class="footer-col d-block" aria-label="المساعدة والمواصفات">
+      <nav class="footer-col block" aria-label="المساعدة والمواصفات">
         <h2 class="footer-heading font-bold text-sm text-white mb-4">المساعدة والمواصفات</h2>
         <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a class="no-underline" href="https://devel.radova.org/about/ar/contact">اتصل بنا</a></li>
@@ -353,9 +353,9 @@
 
     <div class="footer-bottom flex flex-col md:flex-row items-start md:items-center md:justify-between gap-5 pt-7">
       <div class="footer-brand-bar flex flex-wrap items-center gap-4">
-        <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
+        <span class="brand-lockup brand-lockup-light inline-flex items-center no-underline">
           <img src="../assets/media/logo-white-64.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
-          <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+          <span class="brand-name font-heading font-black uppercase">RADOVA</span>
         </span>
         <p class="footer-copy text-xs text-footer-copy m-0">© 2026 yuros.org · صدر بموجب رخصة MIT</p>
       </div>
