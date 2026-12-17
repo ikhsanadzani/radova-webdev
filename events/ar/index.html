@@ -72,7 +72,7 @@
     </div>
   </header>
 
-          <main id="main" class="site-main" data-event-tab="all" tabindex="-1">
+          <main id="main" class="site-main block mb-8" data-event-tab="all" tabindex="-1">
   
 
     <!-- 1. Eventbrite Hero Banner with Stacked Pastel Highlight Blocks -->
@@ -159,9 +159,9 @@
     <!-- 4. Eventbrite 3-Column Borderless Photo Event Cards -->
     <section class="timetable-section" aria-labelledby="upcoming-heading">
       <h2 id="upcoming-heading" class="eb-section-heading">الفعاليات في عبر الإنترنت · WIB (UTC+7)</h2>
-      <ul class="timetable-grid">
+      <ul class="timetable-grid grid m-0 p-0">
         <li class="timetable-col">
-          <div class="eb-card-thumb">
+          <div class="eb-card-thumb relative aspect-video mb-3 bg-subtle border">
             <img src="../../assets/img/event-ebpf.webp" alt="تتبّع نواة لينكس باستخدام eBPF وBCC" width="640" height="360" loading="lazy" decoding="async">
           </div>
           <div class="slot-body">
@@ -169,7 +169,7 @@
             <h3 class="slot-title"><a href="workshop/linux-kernel-tracing-ebpf/">تتبّع نواة لينكس باستخدام eBPF وBCC</a></h3>
             <p class="eb-card-time"><time datetime="2026-11-24T19:00:00+07:00">الثلاثاء، 24 نوفمبر • 19:00 WIB (UTC+7)</time></p>
             <p class="slot-speaker">جلسة مباشرة عبر الإنترنت • 30 مقعداً</p>
-            <div class="eb-card-bottom">
+            <div class="eb-card-bottom flex items-end justify-between gap-3">
               <div>
                 <p class="eb-card-price">من 150,000 روبية إندونيسية</p>
                 <p class="eb-card-promoted">مُروَّج · فريق رادوفا الأساسي</p>
@@ -187,7 +187,7 @@
           </div>
         </li>
         <li class="timetable-col">
-          <div class="eb-card-thumb">
+          <div class="eb-card-thumb relative aspect-video mb-3 bg-subtle border">
             <img src="../../assets/img/event-bootcamp.webp" alt="دفعة هندسة الأنظمة وتحزيم الحزم في رادوفا" width="640" height="360" loading="lazy" decoding="async">
           </div>
           <div class="slot-body">
@@ -195,7 +195,7 @@
             <h3 class="slot-title"><a href="bootcamp/radova-systems-engineering-cohort/">دفعة هندسة الأنظمة وتحزيم الحزم في رادوفا</a></h3>
             <p class="eb-card-time"><time datetime="2026-12-07T19:00:00+07:00">الاثنين، 07 ديسمبر • 19:00 WIB (UTC+7)</time></p>
             <p class="slot-speaker">دفعة عبر الإنترنت • 20 مقعداً</p>
-            <div class="eb-card-bottom">
+            <div class="eb-card-bottom flex items-end justify-between gap-3">
               <div>
                 <p class="eb-card-price">من 450,000 روبية إندونيسية</p>
                 <p class="eb-card-promoted">مُروَّج · فريق رادوفا الأساسي</p>
@@ -213,14 +213,14 @@
           </div>
         </li>
         <li class="timetable-col">
-          <div class="eb-card-thumb">
+          <div class="eb-card-thumb relative aspect-video mb-3 bg-subtle border">
             <img src="../../assets/img/track-archival.webp" alt="مختبر التخزين الأرشيفي Memora والتحقق من البصمات الرقمية" width="640" height="360" loading="lazy" decoding="async">
           </div>
           <div class="slot-body">
             <h3 class="slot-title"><a href="workshop/linux-kernel-tracing-ebpf/">مختبر التخزين الأرشيفي Memora والتحقق من البصمات الرقمية</a></h3>
             <p class="eb-card-time"><time datetime="2026-12-17T19:00:00+07:00">الخميس، 17 ديسمبر • 19:00 WIB (UTC+7)</time></p>
             <p class="slot-speaker">جلسة مباشرة عبر الإنترنت • 30 مقعداً</p>
-            <div class="eb-card-bottom">
+            <div class="eb-card-bottom flex items-end justify-between gap-3">
               <div>
                 <p class="eb-card-price">مجاناً</p>
                 <p class="eb-card-promoted">مُروَّج · فريق رادوفا الأساسي</p>
@@ -297,11 +297,11 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-grid">
+  <footer class="site-footer container w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
+    <div class="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b-white-12">
       <nav class="footer-col" aria-label="تعرّف على Radova">
         <h2 class="footer-heading">تعرّف على Radova</h2>
-        <ul class="footer-links">
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/ar/">من نحن</a></li>
           <li><a href="https://devel.radova.org/about/ar/history">التاريخ</a></li>
           <li><a href="https://devel.radova.org/latest/ar/">الأحدث</a></li>
@@ -311,7 +311,7 @@
 
       <nav class="footer-col" aria-label="الموارد">
         <h2 class="footer-heading">الموارد</h2>
-        <ul class="footer-links">
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/packages/">الحزم</a></li>
           <li><a target="_blank" rel="noopener" href="https://wiki.radova.org">ويكي</a></li>
           <li><a href="https://devel.radova.org/learns/ar/">التعلّم</a></li>
@@ -321,7 +321,7 @@
 
       <nav class="footer-col" aria-label="الركائز الأساسية">
         <h2 class="footer-heading">الركائز الأساسية</h2>
-        <ul class="footer-links">
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/ar/#fitur">Memora</a></li>
           <li><a href="https://devel.radova.org/ar/#fitur">Evrocks</a></li>
           <li><a href="https://devel.radova.org/ar/#fitur">Coretez</a></li>
@@ -331,7 +331,7 @@
 
       <nav class="footer-col" aria-label="Help and Specs">
         <h2 class="footer-heading">المساعدة والمواصفات</h2>
-        <ul class="footer-links">
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/ar/contact">اتصل بنا</a></li>
           <li><a href="https://devel.radova.org/ar/#fitur">متطلبات النظام</a></li>
           <li><a href="https://devel.radova.org/latest/ar/security/">إرشادات الأمان</a></li>
@@ -339,8 +339,8 @@
       </nav>
     </div>
 
-    <div class="footer-bottom">
-      <div class="footer-brand-bar">
+    <div class="footer-bottom flex flex-col md:flex-row items-start md:items-center md:justify-between gap-5 pt-7">
+      <div class="footer-brand-bar flex flex-wrap items-center gap-4">
         <span class="brand-lockup brand-lockup-light">
           <img src="../../assets/logo.png" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
           <span class="brand-name">RADOVA</span>
@@ -348,7 +348,7 @@
         <p class="footer-copy">© 2026 yuros.org · Released under the MIT License</p>
       </div>
 
-      <a class="footer-top" href="#main">العودة إلى الأعلى ↑</a>
+      <a class="footer-top inline-flex items-center px-3.5 py-2 border border-white-45 rounded-full font-mono text-xs font-bold uppercase tracking-wide text-white no-underline" href="#main">العودة إلى الأعلى ↑</a>
     </div>
   </footer>
   <script src="../../assets/js/loader.js" defer></script>

@@ -59,8 +59,6 @@
   position: absolute;
   inset-inline-start: 1.15rem;
   bottom: 0.65rem;
-  display: inline-flex;
-  align-items: center;
   gap: 0.4rem;
   padding: 0.26rem 0.65rem;
   border-radius: 8px;
@@ -180,12 +178,8 @@ nav.tab-grid ul {
 }
 
 .lr-hover-card .meta {
-  display: inline-flex;
-  flex-direction: row;
-  align-items: center;
   gap: 0.4rem;
   line-height: 1.2;
-  white-space: nowrap;
   flex-shrink: 0;
 }
 
@@ -200,7 +194,6 @@ nav.tab-grid ul {
 
 .lr-hover-card .meta > span {
   display: inline-block;
-  white-space: nowrap;
 }
 
 .lr-hover-card > div:last-child {

@@ -136,7 +136,7 @@
          Without one: <span class="avatar" aria-hidden="true">INITIALS</span> -->
     <section class="ab-section" aria-labelledby="team-title">
       <div class="wrap">
-        <div class="team-split">
+        <div class="team-split grid gap-5">
         <div class="team-head">
           <p class="eyebrow">The team</p>
           <h2 id="team-title">Meet the teams <span>behind Radova.</span></h2>
@@ -144,66 +144,66 @@
         </div>
 
         <!-- Three teams per page, zigzag (left, right, left); the arrows below page through them.
-             Add a team = add one <li class="team-row">; pages fill themselves.
+             Add a team = add one <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">; pages fill themselves.
              tabindex: the track scrolls sideways, so keyboard users must be able to focus it -->
         <ol id="team-track" class="team" role="list" tabindex="0" aria-label="Radova teams">
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Evrocks</h3><p class="role">Archive</p></div>
             <ul class="members" role="list" aria-label="Evrocks members">
               <li class="member"><span class="avatar" aria-hidden="true">E</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">E</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Memora</h3><p class="role">Library</p></div>
             <ul class="members" role="list" aria-label="Memora members">
               <li class="member"><span class="avatar" aria-hidden="true">M</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">M</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Coretez</h3><p class="role">Digital Asset Management</p></div>
             <ul class="members" role="list" aria-label="Coretez members">
               <li class="member"><span class="avatar" aria-hidden="true">C</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">C</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Linkers</h3><p class="role">Institutional Repository</p></div>
             <ul class="members" role="list" aria-label="Linkers members">
               <li class="member"><span class="avatar" aria-hidden="true">L</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">L</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Linux Developers</h3></div>
             <ul class="members" role="list" aria-label="Linux Developers members">
               <li class="member"><span class="avatar" aria-hidden="true">L</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">L</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Interface</h3></div>
             <ul class="members" role="list" aria-label="Interface members">
               <li class="member"><span class="avatar" aria-hidden="true">I</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">I</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Bug Hunters</h3></div>
             <ul class="members" role="list" aria-label="Bug Hunters members">
               <li class="member"><span class="avatar" aria-hidden="true">B</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">B</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Security</h3></div>
             <ul class="members" role="list" aria-label="Security members">
               <li class="member"><span class="avatar" aria-hidden="true">S</span><span class="member-name">Member 1</span></li>
               <li class="member"><span class="avatar" aria-hidden="true">S</span><span class="member-name">Member 2</span></li>
             </ul>
           </li>
-          <li class="team-row">
+          <li class="team-row relative flex flex-col items-center justify-center bg-subtle border">
             <div class="team-id"><h3>Training</h3></div>
             <ul class="members" role="list" aria-label="Training members">
               <li class="member"><span class="avatar" aria-hidden="true">T</span><span class="member-name">Member 1</span></li>
@@ -212,7 +212,7 @@
           </li>
         </ol>
         <!-- after the tiles so phones see the arrows right under them; wide screens place it under the heading -->
-        <div class="team-nav">
+        <div class="team-nav flex gap-3">
           <button type="button" class="team-prev" aria-controls="team-track" aria-label="Previous teams" aria-disabled="true">
             <svg width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216 128H40M112 56l-72 72 72 72"/></svg>
           <span class="visually-hidden">Previous teams</span></button>
