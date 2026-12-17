@@ -297,3 +297,15 @@ footer.site-footer a.footer-top:hover {
   border-color: var(--red-600) !important;
   background-color: rgba(219, 0, 15, 0.18) !important;
 }
+/* Consistent footer divider & logo sizing */
+footer.site-footer .footer-grid {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16) !important;
+}
+
+footer.site-footer .brand-lockup img {
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 6px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
