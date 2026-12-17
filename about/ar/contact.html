@@ -22,6 +22,9 @@
   <link rel="alternate" hreflang="id" href="https://devel.radova.org/about/id/contact">
   <link rel="alternate" hreflang="ar" href="https://devel.radova.org/about/ar/contact">
   <link rel="alternate" hreflang="x-default" href="https://devel.radova.org/about/contact">
+  <link rel="stylesheet" href="../../assets/css/atomic/critical.css">
+  <link rel="stylesheet" href="../../assets/css/atomic/non-critical.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../assets/css/atomic/non-critical.css"></noscript>
   <link rel="stylesheet" href="../../assets/css/pages/about.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="../../assets/css/pages/about.css"></noscript>
 </head>
@@ -228,11 +231,11 @@
 
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-grid">
+  <footer class="site-footer container w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
+    <div class="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b-white-12">
       <nav class="footer-col" aria-label="تعرّف على Radova">
-        <h2 class="footer-heading">تعرّف على Radova</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">تعرّف على Radova</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/ar/">من نحن</a></li>
           <li><a href="https://devel.radova.org/about/ar/history">التاريخ</a></li>
           <li><a href="https://devel.radova.org/latest/ar/">الأحدث</a></li>
@@ -241,8 +244,8 @@
       </nav>
 
       <nav class="footer-col" aria-label="الموارد">
-        <h2 class="footer-heading">الموارد</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">الموارد</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/packages/">الحزم</a></li>
           <li><a target="_blank" rel="noopener" href="https://wiki.radova.org">ويكي</a></li>
           <li><a href="https://devel.radova.org/learns/ar/">التعلّم</a></li>
@@ -251,8 +254,8 @@
       </nav>
 
       <nav class="footer-col" aria-label="الركائز الأساسية">
-        <h2 class="footer-heading">الركائز الأساسية</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">الركائز الأساسية</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/ar/#fitur">Memora</a></li>
           <li><a href="https://devel.radova.org/ar/#fitur">Evrocks</a></li>
           <li><a href="https://devel.radova.org/ar/#fitur">Coretez</a></li>
@@ -261,8 +264,8 @@
       </nav>
 
       <nav class="footer-col" aria-label="المساعدة والمواصفات">
-        <h2 class="footer-heading">المساعدة والمواصفات</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">المساعدة والمواصفات</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/ar/contact">اتصل بنا</a></li>
           <li><a href="https://devel.radova.org/ar/#fitur">متطلبات النظام</a></li>
           <li><a href="https://devel.radova.org/latest/ar/security/">تنبيهات الأمان</a></li>
@@ -270,16 +273,16 @@
       </nav>
     </div>
 
-    <div class="footer-bottom">
-      <div class="footer-brand-bar">
+    <div class="footer-bottom flex flex-col md:flex-row items-start md:items-center md:justify-between gap-5 pt-7">
+      <div class="footer-brand-bar flex flex-wrap items-center gap-4">
         <span class="brand-lockup brand-lockup-light">
           <img src="../../assets/logo-white-64.webp" alt="شعار Radova" width="28" height="28" loading="lazy" decoding="async">
           <span class="brand-name">RADOVA</span>
         </span>
-        <p class="footer-copy">© 2026 yuros.org · صدر بموجب رخصة MIT</p>
+        <p class="footer-copy text-xs text-footer-copy m-0">© 2026 yuros.org · صدر بموجب رخصة MIT</p>
       </div>
 
-      <a class="footer-top" href="#main">العودة إلى الأعلى ↑</a>
+      <a class="footer-top inline-flex items-center gap-1.5 px-3.5 py-2 border border-white-45 rounded-full font-mono text-xs font-bold uppercase tracking-wide text-white no-underline" href="#main">العودة إلى الأعلى ↑</a>
     </div>
   </footer>
   <script src="../../assets/js/legacy/contact.js" defer></script>

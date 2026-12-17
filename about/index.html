@@ -23,6 +23,9 @@
   <link rel="alternate" hreflang="id" href="https://devel.radova.org/about/id/">
   <link rel="alternate" hreflang="ar" href="https://devel.radova.org/about/ar/">
   <link rel="alternate" hreflang="x-default" href="https://devel.radova.org/about/">
+  <link rel="stylesheet" href="../assets/css/atomic/critical.css">
+  <link rel="stylesheet" href="../assets/css/atomic/non-critical.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../assets/css/atomic/non-critical.css"></noscript>
   <link rel="stylesheet" href="../assets/css/pages/about.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="../assets/css/pages/about.css"></noscript>
   <style>
@@ -226,11 +229,11 @@
 
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-grid">
+  <footer class="site-footer container w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
+    <div class="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b-white-12">
       <nav class="footer-col" aria-label="Learn About Radova">
-        <h2 class="footer-heading">Learn About Radova</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">Learn About Radova</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/">About</a></li>
           <li><a href="https://devel.radova.org/about/history">History</a></li>
           <li><a href="https://devel.radova.org/latest/">Latest</a></li>
@@ -239,8 +242,8 @@
       </nav>
 
       <nav class="footer-col" aria-label="Resources">
-        <h2 class="footer-heading">Resources</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">Resources</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/packages/">Packages</a></li>
           <li><a target="_blank" rel="noopener" href="https://wiki.radova.org">Wiki</a></li>
           <li><a href="https://devel.radova.org/learns">Learning</a></li>
@@ -249,8 +252,8 @@
       </nav>
 
       <nav class="footer-col" aria-label="Core Pillars">
-        <h2 class="footer-heading">Core Pillars</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">Core Pillars</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/#fitur">Memora</a></li>
           <li><a href="https://devel.radova.org/#fitur">Evrocks</a></li>
           <li><a href="https://devel.radova.org/#fitur">Coretez</a></li>
@@ -259,8 +262,8 @@
       </nav>
 
       <nav class="footer-col" aria-label="Help and Specs">
-        <h2 class="footer-heading">Help &amp; Specs</h2>
-        <ul class="footer-links">
+        <h2 class="footer-heading font-bold text-sm text-white mb-4">Help &amp; Specs</h2>
+        <ul class="footer-links flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/contact">Contact</a></li>
           <li><a href="https://devel.radova.org/#fitur">System Requirements</a></li>
           <li><a href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
@@ -268,16 +271,16 @@
       </nav>
     </div>
 
-    <div class="footer-bottom">
-      <div class="footer-brand-bar">
+    <div class="footer-bottom flex flex-col md:flex-row items-start md:items-center md:justify-between gap-5 pt-7">
+      <div class="footer-brand-bar flex flex-wrap items-center gap-4">
         <span class="brand-lockup brand-lockup-light">
           <img src="../assets/logo-white-64.webp" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
           <span class="brand-name">RADOVA</span>
         </span>
-        <p class="footer-copy">© 2026 yuros.org · Released under the MIT License</p>
+        <p class="footer-copy text-xs text-footer-copy m-0">© 2026 yuros.org · Released under the MIT License</p>
       </div>
 
-      <a class="footer-top" href="#main">Back to top ↑</a>
+      <a class="footer-top inline-flex items-center gap-1.5 px-3.5 py-2 border border-white-45 rounded-full font-mono text-xs font-bold uppercase tracking-wide text-white no-underline" href="#main">Back to top ↑</a>
     </div>
   </footer>
 
