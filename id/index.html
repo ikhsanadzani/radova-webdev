@@ -17,8 +17,11 @@
   <link rel="alternate" hreflang="ar" href="https://devel.radova.org/ar/">
   <link rel="alternate" hreflang="x-default" href="https://devel.radova.org/">
   <link rel="stylesheet" href="../assets/css/main.css">
-  <link rel="stylesheet" href="../assets/css/pages/home.css">
-  </head>
+  <link rel="stylesheet" href="../assets/css/atomic/critical.css">
+  <link rel="stylesheet" href="../assets/css/atomic/non-critical.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../assets/css/atomic/non-critical.css"></noscript>
+    <link rel="stylesheet" href="../assets/css/pages/home.css">
+</head>
 <body>
 
   <p class="m-0"><a class="skip-link" href="#main">Langsung ke konten</a></p>
@@ -103,108 +106,108 @@
       </div>
     </section>
 
-    <section id="fitur" data-label="JANGAN ULANGI DIRI ANDA" aria-labelledby="fitur-title" class="bg-page">
+    <section id="fitur" data-label="JANGAN ULANGI DIRI ANDA" aria-labelledby="fitur-title" class="bg-page border-b">
       <p class="visually-hidden">// JANGAN ULANGI DIRI ANDA (01)</p>
-      <div class="fitur-head items-end justify-between flex-wrap">
-        <h2 id="fitur-title">Empat Pilar utama dalam <span>satu sistem Linux.</span></h2>
-        <p class="fitur-head-meta font-mono text-muted uppercase m-0">4 PILAR // ARSITEKTUR SISTEM</p>
+      <div class="flex items-end justify-between flex-wrap gap-6 mb-12 pb-6 border-b">
+        <h2 id="fitur-title" class="text-start text-4xl leading-tight tracking-tight capitalize home-fitur-heading">Empat Pilar utama dalam <span>satu sistem Linux.</span></h2>
+        <p class="font-mono text-xs font-semibold tracking-wider text-muted uppercase m-0">4 PILAR // ARSITEKTUR SISTEM</p>
       </div>
 
-      <div class="fitur-matrix d-grid">
-        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+      <div class="grid grid-cols-1 lg:grid-cols-2 lg:items-stretch gap-5 home-fitur-matrix">
+        <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
           <div class="card-zone-body rel d-flex flex-col items-start">
             <span class="card-index-pill font-mono fw-700" aria-hidden="true">01</span>
             <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-lightning" aria-hidden="true"></span></span>
             <h3> Memora </h3>
             <p>Jalankan aplikasi Memora yang sudah terpasang langsung dari desktop untuk mengelola operasional perpustakaan.</p>
-            <span class="spec-inline-note">Prosesor (CPU): x86_64 Dual-Core 1,5 GHz · Min 2 Core / Rek 4+ Core</span>
+            <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">Prosesor (CPU): x86_64 Dual-Core 1,5 GHz · Min 2 Core / Rek 4+ Core</span>
           </div>
-          <div class="card-dock mt-auto font-mono w-full">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN PERPUSTAKAAN<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN PERPUSTAKAAN<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">Tahap Pengembangan</strong></span></p>
           </div>
         </article>
 
-        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+        <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
           <div class="card-zone-body rel d-flex flex-col items-start">
             <span class="card-index-pill font-mono fw-700" aria-hidden="true">02</span>
             <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-feather" aria-hidden="true"></span></span>
             <h3> Evrocks </h3>
             <p>Akses aplikasi Evrocks bawaan secara instan tanpa perlu memasang atau mengatur software kearsipan tambahan.</p>
-            <span class="spec-inline-note">Memori (RAM): 2 GB RAM · Min 2 GB / Rek 4+ GB</span>
+            <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">Memori (RAM): 2 GB RAM · Min 2 GB / Rek 4+ GB</span>
           </div>
-          <div class="card-dock mt-auto font-mono w-full">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN ARSIP<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN ARSIP<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">Tahap Pengembangan</strong></span></p>
           </div>
         </article>
 
-        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+        <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
           <div class="card-zone-body rel d-flex flex-col items-start">
             <span class="card-index-pill font-mono fw-700" aria-hidden="true">03</span>
             <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-git-branch" aria-hidden="true"></span></span>
             <h3> Coretez </h3>
             <p>Buka platform Coretez bawaan untuk mengelola aset digital begitu sistem selesai booting.</p>
-            <span class="spec-inline-note">Penyimpanan: 20 GB Ruang · Min 20 GB / Rek 50+ GB NVMe</span>
+            <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">Penyimpanan: 20 GB Ruang · Min 20 GB / Rek 50+ GB NVMe</span>
           </div>
-          <div class="card-dock mt-auto font-mono w-full">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN ASET DIGITAL<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN ASET DIGITAL<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">Tahap Pengembangan</strong></span></p>
           </div>
         </article>
 
-        <article class="spec-card-interlock m-0 d-flex flex-col justify-between rel">
+        <article class="group m-0 p-0 bg-card rounded-3xl border shadow-none overflow-hidden flex flex-col justify-between relative hover:border-red-600 hover:shadow-card hover:-translate-y-0.5 dark:hover:shadow-lg transition">
           <div class="card-zone-body rel d-flex flex-col items-start">
             <span class="card-index-pill font-mono fw-700" aria-hidden="true">04</span>
             <span class="card-icon-wrap d-inline-flex items-center justify-center"><span class="icon-phosphor icon-arrows-clockwise" aria-hidden="true"></span></span>
             <h3> Linkers </h3>
             <p>Kelola repositori lembaga dan karya ilmiah dengan cepat melalui platform Linkers yang sudah siap pakai.</p>
-            <span class="spec-inline-note">Layar &amp; Grafis: 1024×768 · Min iGPU / VM / Rek 1080p+</span>
+            <span class="block mt-2.5 font-mono text-2xs font-bold text-heading">Layar &amp; Grafis: 1024×768 · Min iGPU / VM / Rek 1080p+</span>
           </div>
-          <div class="card-dock mt-auto font-mono w-full">
-            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN REPOSITORI<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700">Tahap Pengembangan</strong></span></p>
+          <div class="card-dock mt-auto font-mono w-full group-hover:bg-red-900 group-hover:text-white transition">
+            <p class="mini-ui d-flex flex-wrap justify-between m-0"><span class="mini-row d-inline-flex items-center"><span class="mini-k text-muted uppercase">MANAJEMEN REPOSITORI<span class="visually-hidden"> — </span></span><strong class="mini-v fw-700 group-hover:text-white">Tahap Pengembangan</strong></span></p>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="manifesto" data-label="pernyataan" aria-labelledby="manifesto-title" class="bg-page">
+    <section id="manifesto" data-label="pernyataan" aria-labelledby="manifesto-title" class="bg-page border-b home-manifesto before:mb-12">
       <!-- ponytail: expose CSS ::before/::after section label to Lynx -->
       <p class="visually-hidden">// PERNYATAAN (02)</p>
-      <div class="manifesto-grid d-grid">
-        <div class="manifesto-col-left">
-          <h2 id="manifesto-title" class="manifesto-title font-heading fw-900 text-heading m-0" data-sub="FILOSOFI // ARSITEKTUR ZERO-TRUST">Simpel saja, <br><span>jangan dipersulit</span></h2>
+      <div class="grid grid-cols-1 grid-cols-1 md:grid-cols-12 md:items-start gap-12 home-manifesto-grid">
+        <div class="border-t-3 dark:border-t-red-600 pt-6 md:col-span-5 md:sticky md:top-26">
+          <h2 id="manifesto-title" class="font-heading font-black text-heading home-manifesto-title font-heading font-black text-heading capitalize m-0" data-sub="FILOSOFI // ARSITEKTUR ZERO-TRUST">Simpel saja, <br><span class="block text-accent mt-1">jangan dipersulit</span></h2>
           <p class="visually-hidden">FILOSOFI // ARSITEKTUR ZERO-TRUST</p>
         </div>
 
-        <div class="manifesto-col-right">
-          <p class="manifesto-lead font-heading fw-700 text-heading">Kelola aset Anda tanpa kendala</p>
-          <p class="manifesto-deep text-muted">Radova Linux adalah sistem operasi mandiri yang dirancang khusus untuk pengelolaan arsip lembaga, perpustakaan, dan kedaulatan aset digital.</p>
+        <div class="md:col-span-7">
+          <p class="font-heading font-bold text-heading home-manifesto-lead leading-snug tracking-tight capitalize mb-6">Kelola aset Anda tanpa kendala</p>
+          <p class="text-lg leading-loose text-muted mb-12 max-w-prose">Radova Linux adalah sistem operasi mandiri yang dirancang khusus untuk pengelolaan arsip lembaga, perpustakaan, dan kedaulatan aset digital.</p>
 
           
           <div class="radova-featured-apps" style="margin-bottom:2rem">
             <h3 style="font-size:1.1rem;margin:0 0 0.65rem">Aplikasi Unggulan Lembaga Informasi</h3>
             <ul style="margin:0;padding-inline-start:1.2rem;display:grid;gap:0.4rem;list-style:disc;color:var(--text-muted)"><li><strong>Memora</strong> — Katalog perpustakaan, sirkulasi, dan alur kerja bibliografi.</li><li><strong>Evrocks</strong> — Pelestarian arsip jangka panjang dan verifikasi integritas.</li><li><strong>Coretez</strong> — Manajemen Aset Digital (DAM) terpusat untuk koleksi media.</li><li><strong>Linkers</strong> — Repositori institusi dan sinkronisasi metadata karya ilmiah.</li></ul>
           </div>
-          <div class="swiss-ledger d-grid">
-            <article class="ledger-item m-0 rel" data-index="01 /">
-              <h3><span class="visually-hidden">01 / </span>Performa Tinggi</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 border-t-2 dark:border-t-red-600 border-b">
+            <article class="rounded-none bg-transparent shadow-none border-0 border-t first:border-t-0 md:border-t-0 home-ledger-item py-7 ps-0 pe-6 m-0 relative" data-index="01 /">
+              <h3 class="text-xl leading-snug m-0 mb-2"><span class="visually-hidden">01 / </span>Performa Tinggi</h3>
               <p>Memangkas proses latar belakang yang tidak perlu agar perangkat Anda dapat memproses katalog besar dan berkas media dengan cepat.</p>
             </article>
-            <article class="ledger-item m-0 rel" data-index="02 /">
-              <h3><span class="visually-hidden">02 / </span>Keamanan Berlapis</h3>
+            <article class="rounded-none bg-transparent shadow-none border-0 border-t first:border-t-0 md:border-t-0 home-ledger-item py-7 ps-0 pe-6 m-0 relative" data-index="02 /">
+              <h3 class="text-xl leading-snug m-0 mb-2"><span class="visually-hidden">02 / </span>Keamanan Berlapis</h3>
               <p>Melindungi basis data lembaga dan arsip lokal lewat pengamanan kernel Linux serta kontrol akses yang ketat.</p>
             </article>
-            <article class="ledger-item m-0 rel" data-index="03 /">
-              <h3><span class="visually-hidden">03 / </span>Kontrol Aset Terpusat</h3>
+            <article class="rounded-none bg-transparent shadow-none border-0 border-t first:border-t-0 md:border-t-0 home-ledger-item py-7 ps-0 pe-6 m-0 relative" data-index="03 /">
+              <h3 class="text-xl leading-snug m-0 mb-2"><span class="visually-hidden">03 / </span>Kontrol Aset Terpusat</h3>
               <p>Unggah, beri tag, dan temukan kembali aset lembaga Anda melalui satu aplikasi terpusat.</p>
             </article>
-            <article class="ledger-item m-0 rel" data-index="04 /">
-              <h3><span class="visually-hidden">04 / </span>Kedaulatan Data</h3>
+            <article class="rounded-none bg-transparent shadow-none border-0 border-t first:border-t-0 md:border-t-0 home-ledger-item py-7 ps-0 pe-6 m-0 relative" data-index="04 /">
+              <h3 class="text-xl leading-snug m-0 mb-2"><span class="visually-hidden">04 / </span>Kedaulatan Data</h3>
               <p>Kendali penuh ada di tangan lembaga Anda atas seluruh katalog, arsip, dan berkas digital di atas Linux.</p>
             </article>
           </div>
 
-          <blockquote class="manifesto-quote">
-            <p>"Hari ini harus lebih baik dari hari esok"</p>
-            <cite> - null</cite>
+          <blockquote class="mt-10 bg-subtle border-s-4 py-6 px-8 rounded-e-2xl dark:border dark:border-s-3">
+            <p class="text-xl italic leading-normal mb-2 capitalize">"Hari ini harus lebih baik dari hari esok"</p>
+            <cite class="font-body text-sm not-italic font-medium"> - null</cite>
           </blockquote>
         </div>
       </div>
