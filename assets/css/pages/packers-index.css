@@ -928,3 +928,32 @@ a { text-decoration: none; }
 .footer-brand-desc { font-size: 14px; line-height: 1.55; color: rgba(255, 255, 255, 0.82); margin: 0; }
 .footer-top { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; }
 section[data-label]::after { content: none !important; }
+
+/*radova-packers-hover-sync*/
+:is(.featured-card, .pkg-card, .wiki-card, .wiki-card--group):hover {
+  transform: translateY(-2px);
+  border-color: rgba(219, 0, 15, 0.45);
+  box-shadow: 0 10px 24px rgba(14, 3, 71, 0.08);
+}
+:root[data-theme="dark"] :is(.featured-card, .pkg-card, .wiki-card, .wiki-card--group):hover {
+  border-color: rgba(255, 107, 116, 0.55);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
+.wiki-card--group .wiki-links li {
+  border-radius: 8px;
+  transition: background-color 0.15s ease, padding-inline 0.15s ease;
+}
+.wiki-card--group .wiki-links li:hover {
+  background: var(--surface-subtle);
+  padding-inline: 0.45rem;
+}
+.wiki-card--group .wiki-links li:hover a {
+  color: var(--red-600);
+}
+.wiki-card--group .wiki-links li:hover a::after {
+  transform: translateX(3px);
+  color: var(--red-600);
+}
+:root[data-theme="dark"] .wiki-card--group .wiki-links li:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
