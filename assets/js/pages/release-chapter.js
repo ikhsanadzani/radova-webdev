@@ -1,6 +1,19 @@
 (function () {
+  document.documentElement.classList.add('js-ready');
+  document.querySelectorAll('link[data-async-css]').forEach((el) => {
+    el.media = 'all';
+  });
+})();
+
+(function () {
   const $ = (id) => document.getElementById(id);
 
+  // Terapkan warna dot palet dari atribut data-swatch
+  document.querySelectorAll('[data-swatch]').forEach((dot) => {
+    dot.style.backgroundColor = dot.dataset.swatch;
+  });
+
+  // 1. Sinkronisasi rilis bulanan Hero <-> Monthly Ledger
   function selectMonth(tag) {
     const tab = document.querySelector(`#monthPills [data-tag="${tag}"]`);
     if (!tab) return;
@@ -36,6 +49,7 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
+  // 2. Galeri Wallpaper Statis
   $('wpThumbs')?.addEventListener('click', (e) => {
     const thumb = e.target.closest('[data-src]');
     const img = $('wpMainImg');
@@ -50,6 +64,22 @@
     });
   });
 
+  // 3. Split-Console Switcher (Culture -> Kernel Patch)
+  $('bridgeConsole')?.addEventListener('click', (e) => {
+    const tab = e.target.closest('[data-bridge-idx]');
+    if (!tab) return;
+    const idx = tab.dataset.bridgeIdx;
+    $('bridgeConsole').querySelectorAll('[data-bridge-idx]').forEach((b) => {
+      const on = b === tab;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+    $('bridgeConsole').querySelectorAll('[data-bridge-panel]').forEach((p) => {
+      if (p.dataset.bridgePanel !== idx) { p.setAttribute('data-panel-hidden', 'true'); } else { p.removeAttribute('data-panel-hidden'); }
+    });
+  });
+
+  // 4. Salin HEX & Konfigurasi (1 handler delegasi)
   document.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-copy]');
     if (!btn || !navigator.clipboard) return;

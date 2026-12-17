@@ -4,12 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Radova Linux — OS Release Chapters</title>
+  <link rel="icon" type="image/webp" href="../assets/media/logo-64.webp" />
+  <meta name="description" content="Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://devel.radova.org/release/" />
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('radova-theme')||'light'}catch(_){document.documentElement.dataset.theme='light'}</script>
-  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="preload" as="style" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" media="print" data-async-css />
   <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="stylesheet" href="../assets/css/pages/release-critical.css" />
-  <link rel="stylesheet" href="../assets/css/pages/release-index.css" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="../assets/css/pages/release-index.css" /></noscript>
+  <link rel="stylesheet" href="../assets/css/pages/release-index.css" media="print" />
+  <noscript><link rel="stylesheet" href="../assets/css/pages/release-index.css" media="print" data-async-css /></noscript>
 </head>
 <body data-page="index">
   <header class="site-header d-flex items-center justify-between w-full">
@@ -25,6 +30,7 @@
           <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
           <li><a class="no-underline" href="./" aria-current="page">Release</a></li>
+          <li><a class="no-underline" href="https://devel.radova.org/release/">Release</a></li>
         </ul>
       </nav>
       <div class="dropdown navbar rel">
@@ -55,11 +61,11 @@
   </header>
   <main id="main" tabindex="-1">
     <section data-label="FEATURED CHAPTER" aria-labelledby="featTitle">
-      <hr class="rel-rule" />
+      <hr class="rel-rule" /><h2 class="sr-only">Featured Chapter</h2>
       <div class="rel-split">
         <div class="rel-stage d-flex flex-col justify-between" aria-hidden="true">
           <span class="rel-kanji">本州</span>
-          <div class="rel-canvas d-flex items-center justify-center"><svg class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="16" y1="110" x2="304" y2="110" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><line x1="160" y1="12" x2="160" y2="208" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><path class="draw-stroke" d="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z" stroke="var(--red-600)" stroke-width="1.6" stroke-linejoin="round" fill="var(--red-600)" fill-opacity="0.06"/></svg></div>
+          <div class="rel-canvas d-flex items-center justify-center"><svg aria-hidden="true" class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="16" y1="110" x2="304" y2="110" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><line x1="160" y1="12" x2="160" y2="208" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><path class="draw-stroke" d="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z" stroke="var(--red-600)" stroke-width="1.6" stroke-linejoin="round" fill="var(--red-600)" fill-opacity="0.06"/></svg></div>
           <div class="card-dock d-flex justify-between flex-wrap rel-gap-2 font-mono">
             <span>36.2048° N · 138.2529° E // <strong class="text-heading">CH.02 · HONSHU</strong></span>
             <span>LTS · FLAGSHIP</span>
@@ -79,11 +85,11 @@
     </section>
 
     <section data-label="ARCHIPELAGO CHAPTERS" aria-label="Archipelago Chapters">
-      <hr class="rel-rule" />
+      <hr class="rel-rule" /><h2 class="sr-only">Archipelago Chapters</h2>
       <div id="filterBar" class="rel-filters d-flex flex-wrap" role="tablist">
-        <button type="button" class="btn-navy font-mono active" data-channel="all">Semua (5)</button>
-        <button type="button" class="btn-navy is-ghost font-mono" data-channel="lts">LTS</button>
-        <button type="button" class="btn-navy is-ghost font-mono" data-channel="stable">Stable</button>
+        <button role="tab" type="button" class="btn-navy font-mono active" data-channel="all">Semua (5)</button>
+        <button role="tab" type="button" class="btn-navy is-ghost font-mono" data-channel="lts">LTS</button>
+        <button role="tab" type="button" class="btn-navy is-ghost font-mono" data-channel="stable">Stable</button>
       </div>
       <div class="rel-split">
         <div class="spine-pane d-flex flex-col justify-between">
@@ -220,7 +226,7 @@
               <span id="inspBadge" class="hero-chip d-inline-flex items-center font-mono fw-700">LTS · Flagship</span>
               <span id="inspCode" class="font-mono fw-700 text-heading">CH.02 // HONSHU</span>
             </div>
-            <div id="inspSvg" class="insp-map d-flex items-center justify-center" aria-hidden="true"><svg class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="16" y1="110" x2="304" y2="110" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><line x1="160" y1="12" x2="160" y2="208" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><path class="draw-stroke" d="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z" stroke="var(--red-600)" stroke-width="1.6" stroke-linejoin="round" fill="var(--red-600)" fill-opacity="0.06"/></svg></div>
+            <div id="inspSvg" class="insp-map d-flex items-center justify-center" aria-hidden="true"><svg aria-hidden="true" class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="16" y1="110" x2="304" y2="110" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><line x1="160" y1="12" x2="160" y2="208" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><path class="draw-stroke" d="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z" stroke="var(--red-600)" stroke-width="1.6" stroke-linejoin="round" fill="var(--red-600)" fill-opacity="0.06"/></svg></div>
             <div>
               <h3 id="inspTitle" class="m-0">Chapter 02 — Honshu</h3>
               <p id="inspDesc" class="m-0">Chapter utama Long-Term Support bagi perpustakaan, arsip, dan museum — menyeimbangkan kecepatan, zero-trust, dan dukungan 5 tahun.</p>
@@ -253,7 +259,7 @@
         <h2 class="footer-heading font-heading fw-700 text-white">Resources</h2>
         <ul class="footer-links d-flex flex-col m-0 p-0">
           <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
-          <li><a class="no-underline" target="_blank" rel="noopener" href="https://wiki.radova.org">Wiki</a></li>
+          <li><a class="no-underline" target="_blank" rel="noopener noreferrer" href="https://wiki.radova.org">Wiki</a></li>
           <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
           <li><a class="no-underline" href="https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download">Download ISO</a></li>
         </ul>

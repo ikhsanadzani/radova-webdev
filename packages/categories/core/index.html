@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core &amp; System Tools | Categories | Radova Packers</title>
+  <meta name="description" content="All Core &amp; System Tools packages in Radova Packers: kernel, boot, init, storage snapshots, memory, and audio utilities.">
+  <link rel="canonical" href="https://packer.radova.org/categories/core/">
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("radova-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <style>:root{--red-900:#A10000;--red-700:#BB080B;--red-600:#DB000F;--red-500:#FF0000;--navy-950:#0B0711;--navy-900:#0E0347;--navy-800:#150B52;--blue:#0035C6;--lavender:#F7F6FF;--white:#FFFFFF;--surface-page:#FFFFFF;--surface-card:#FFFFFF;--surface-subtle:#F2F6FC;--surface-dock:#E8EFFA;--surface-header:rgba(255,255,255,0.88);--text-primary:#A10000;--text-heading:#A10000;--text-muted:#475B7A;--text-accent:#DB000F;--border-line:rgba(15,35,71,0.12);--border-card:rgba(15,35,71,0.16);--font-heading:"Lato",system-ui,-apple-system,sans-serif;--font-body:"Roboto Variable",system-ui,-apple-system,sans-serif;--font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--ease-out:cubic-bezier(0.22,1,0.36,1);--pad-x:1rem;--container-max:100%}:root[data-theme="dark"]{--surface-page:#0B0912;--surface-card:#151224;--surface-subtle:#100E1B;--surface-dock:#0D0B17;--surface-header:rgba(11,9,18,0.88);--text-primary:#F4F2FA;--text-heading:#FFFFFF;--text-muted:#A8A3BE;--text-accent:#FF5C66;--border-line:rgba(216,212,238,0.10);--border-card:rgba(216,212,238,0.14)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{font-size:100%;scroll-behavior:smooth;-webkit-text-size-adjust:100%}@media (min-width:576px){:root{--container-max:510px}}@media (min-width:768px){:root{--container-max:700px}}@media (min-width:1024px){:root{--container-max:950px}}@media (min-width:1280px){:root{--container-max:1200px}}@media (min-width:1536px){:root{--container-max:1450px}}body{font-family:var(--font-body);font-size:1rem;line-height:1.6;color:var(--text-primary);background-color:var(--surface-page);overflow-x:clip;min-height:100dvh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);color:var(--text-heading);font-weight:900;line-height:1.1;letter-spacing:-0.02em}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--red-600);outline-offset:3px}.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}.skip-link:focus{position:fixed;left:1rem;top:1rem;width:auto;height:auto;z-index:200;padding:0.65rem 1rem;border-radius:8px;background:var(--red-600);color:#FFFFFF;font-weight:700}.site-header,main>section,.site-footer{padding-inline:max(var(--pad-x),calc((100% - var(--container-max)) / 2))}.site-header{position:sticky;top:0;z-index:100;min-height:58px;padding-block:10px;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;background:var(--surface-header);backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);border-bottom:1px solid var(--border-line)}.brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0}.brand-mark{width:32px;height:32px;border-radius:7px;object-fit:contain;flex-shrink:0}.brand-name{font-family:var(--font-heading);font-size:13px;font-weight:900;line-height:1.2;letter-spacing:0.02em;text-transform:uppercase;color:var(--navy-900)}:root[data-theme="dark"] .brand-name{color:var(--white)}.header-menu{display:flex;align-items:center;flex:1;gap:clamp(0.75rem,2vw,2.5rem);min-width:0}@media (min-width:768px){.header-menu>nav:first-child{margin-inline:auto}}.nav-list{list-style:none;display:flex;align-items:center;gap:clamp(0.65rem,1.5vw,1.75rem)}.nav-list a{display:inline-flex;align-items:center;font-size:15px;font-weight:500;line-height:1.2;color:var(--navy-900);padding-block:6px}:root[data-theme="dark"] .nav-list a{color:#FFFFFF}.nav-list a:hover{color:var(--red-600)}.nav-list a[aria-current="page"]{font-weight:700;color:var(--navy-900);text-decoration:underline;text-decoration-color:var(--red-600);text-decoration-thickness:2px;text-underline-offset:6px}:root[data-theme="dark"] .nav-list a[aria-current="page"]{color:#FFFFFF;text-decoration-color:#FF6B74}.dropdown{position:relative;display:inline-block}.btn-navy{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 16px;background-color:var(--red-900);border:1px solid transparent;color:var(--lavender);font-family:var(--font-mono);font-size:13px;font-weight:700;line-height:1.2;text-transform:uppercase;border-radius:16px;cursor:pointer}.btn-navy:hover,.btn-navy.active{background-color:var(--red-600);color:#FFFFFF}:root[data-theme="dark"] .btn-navy{background-color:var(--navy-800);border-color:rgba(196,192,212,0.28);color:#FFFFFF}:root[data-theme="dark"] .btn-navy:hover,:root[data-theme="dark"] .btn-navy.active{background-color:var(--red-600);border-color:var(--red-600)}.dropdown-content{position:absolute;top:calc(100% + 14px);inset-inline-end:0;background:var(--surface-card);min-width:220px;border-radius:16px;box-shadow:0 16px 24px rgba(0,0,0,0.12);z-index:999;opacity:0;visibility:hidden;border:1px solid var(--border-card);overflow:hidden}.dropdown-content.active,.btn-navy.active~.dropdown-content,.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{opacity:1;visibility:visible}.dropdown-content a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:0.95rem 1.35rem;color:var(--text-muted);font-family:var(--font-heading);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid var(--border-line)}.dropdown-content a:last-child{border-bottom:none}.dropdown-content a:hover,.dropdown-content a:focus{background-color:var(--red-600);color:#FFFFFF}:root[data-theme="dark"] .dropdown-content a{color:#FFFFFF}.header-actions{display:flex;align-items:center;gap:0.6rem;flex-shrink:0}button.btn-theme{width:36px;height:36px;border-radius:999px;border:1.5px solid var(--border-card);background:var(--surface-card);color:var(--text-heading);display:inline-flex;align-items:center;justify-content:center}:root[data-theme="dark"] button.btn-theme{color:var(--white);background:#1A162D}button.btn-lang{height:34px;padding:0 0.85rem;border-radius:16px;border:1.5px solid var(--border-card);background:var(--surface-card);color:var(--navy-900);font-family:var(--font-mono);font-size:13px;font-weight:700;text-transform:uppercase}:root[data-theme="dark"] button.btn-lang{color:var(--white);background:#1A162D}.icon-sun{display:none}:root[data-theme="dark"] .icon-sun{display:block}:root[data-theme="dark"] .icon-moon{display:none}.nav-toggle{display:none;width:38px;height:38px;border-radius:10px;border:1px solid var(--border-line);background:transparent;color:var(--text-heading);align-items:center;justify-content:center}@media (max-width:767px){.nav-toggle{display:inline-flex}.header-menu{display:none;position:fixed;left:0;right:0;top:58px;height:calc(100dvh - 58px);background:var(--surface-page);flex-direction:column;align-items:stretch;padding:1rem 1.25rem 2rem;border-top:1px solid var(--border-line);z-index:99;gap:0.25rem;overflow-y:auto}.header-menu.is-open{display:flex}.nav-list{flex-direction:column;align-items:stretch;gap:0.25rem}.nav-list a,.dropdown-content a{padding:0.6rem 0.75rem;border-radius:10px;font-size:15.5px;font-weight:700;text-transform:none;letter-spacing:0;border-bottom:none}.dropdown .btn-navy{display:none}.dropdown-content{position:static;opacity:1;visibility:visible;box-shadow:none;border:none;border-radius:0;background:transparent;min-width:100%}}main{flex:1;counter-reset:section-counter}.hero{background:radial-gradient(45% 50% at 82% 18%,rgba(219,0,15,0.10),transparent 70%),radial-gradient(35% 40% at 15% 30%,rgba(14,3,71,0.04),transparent 70%),var(--surface-page);padding-top:clamp(1rem,2vw,1.5rem);padding-bottom:clamp(2.25rem,4vw,3.25rem);border-bottom:1px solid var(--border-line)}:root[data-theme="dark"] .hero{background:radial-gradient(46% 52% at 82% 18%,rgba(219,0,15,0.14),transparent 72%),radial-gradient(38% 46% at 15% 32%,rgba(45,38,94,0.28),transparent 72%),var(--surface-page)}.hero-spec-strip{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:1px solid var(--border-line);border-bottom:1px solid var(--border-line);padding-block:0.55rem;margin-bottom:clamp(1.75rem,3.5vw,2.75rem)}.hero-spec-strip::after{content:attr(data-sys);font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em}.hero-chip{display:inline-flex;align-items:center;gap:0.5rem;padding:0.35rem 0.9rem;border-radius:999px;border:1px solid rgba(219,0,15,0.25);background:rgba(219,0,15,0.04);color:var(--text-heading);font-size:13px;font-weight:700}.hero-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red-600);flex-shrink:0}:root[data-theme="dark"] .hero-chip{background:rgba(219,0,15,0.14);border-color:rgba(219,0,15,0.45);color:var(--white)}.hero h1{font-size:clamp(2.1rem,4.8vw,3.5rem);font-weight:900;line-height:1.05;letter-spacing:-0.03em;color:var(--text-heading);margin-bottom:1.15rem}.hero h1 span{color:var(--text-accent)}.hero-lead{font-size:clamp(1rem,1.4vw,1.125rem);line-height:1.7;color:var(--text-muted);margin-bottom:1.5rem;max-width:58ch}.cat-pills{display:flex;flex-wrap:wrap;gap:0.6rem;list-style:none}.cat-pill{display:inline-flex;align-items:center;padding:0.45rem 1rem;border-radius:999px;border:1px solid var(--border-card);background:var(--surface-card);font-size:13.5px;font-weight:600;color:var(--navy-900)}:root[data-theme="dark"] .cat-pill{color:#FFFFFF}.cat-pill[aria-current="page"]{background:var(--red-600);border-color:var(--red-600);color:#FFFFFF}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.65rem;height:48px;padding:0 1.5rem;border-radius:9999px;font-family:var(--font-body);font-size:15px;font-weight:700;border:1.5px solid transparent;white-space:nowrap;transition:transform 0.2s var(--ease-out),opacity 0.2s var(--ease-out)}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--red-600);border-color:var(--red-600);color:#FFFFFF;box-shadow:0 4px 16px rgba(219,0,15,0.24)}.btn-primary:hover{background:var(--red-700);border-color:var(--red-700)}.btn-arrow{padding-inline:1.5rem 0.6rem}.btn-arrow::after{content:"";display:inline-block;width:30px;height:30px;border-radius:50%;flex-shrink:0;background:#FFFFFF url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%20fill%3D%22%23DB000F%22%3E%3Cpath%20d%3D%22M200%2C64V168a8%2C8%2C0%2C0%2C1-16%2C0V83.31L69.66%2C197.66a8%2C8%2C0%2C0%2C1-11.32-11.32L172.69%2C72H88a8%2C8%2C0%2C0%2C1%2C0-16H192A8%2C8%2C0%2C0%2C1%2C200%2C64Z%22%2F%3E%3C%2Fsvg%3E") center/16px 16px no-repeat}.btn-outline{background:transparent;border-color:var(--red-900);color:var(--red-900)}.btn-outline:hover{background:var(--red-900);color:#FFFFFF}:root[data-theme="dark"] .btn-outline{border-color:rgba(196,192,212,0.35);color:#FFFFFF}:root[data-theme="dark"] .btn-outline:hover{border-color:var(--red-600);background:var(--red-600)}@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0.01ms !important;scroll-behavior:auto !important}}</style>
+  <link rel="stylesheet" href="/assets/css/pages/packers-index.css">
+  <link rel="stylesheet" href="/assets/css/pages/packers-index.css">
+  <link rel="stylesheet" href="/assets/css/pages/packers-index.css">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <noscript>
+    <link rel="stylesheet" href="/assets/css/pages/packers-index.css">
+    <link rel="stylesheet" href="/assets/css/pages/packers-index.css">
+    <link rel="stylesheet" href="/assets/css/fonts.css">
+  </noscript>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <a href="/packages/" class="brand" aria-label="Radova Packers Home">
+    <a href="/packages/" class="brand" aria-label="Radova Packers Home">
+      <img src="/assets/logo.png" alt="Radova Logo" class="brand-mark" width="32" height="32" decoding="async">
+      <img src="/assets/logo.png" alt="Radova Logo" class="brand-mark" width="32" height="32" decoding="async">
+      <span class="brand-name">RADOVA</span>
+    </a>
+
+    <div id="header-menu" class="header-menu">
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="/packages/" aria-current="page">Packages</a></li>
+          <li><a href="/packages/" aria-current="page">Packages</a></li>
+          <li><a href="https://devel.radova.org/learns/">Learning</a></li>
+          <li><a href="https://devel.radova.org/learns/">Learning</a></li>
+          <li><a href="https://devel.radova.org/events/">Events</a></li>
+          <li><a href="https://devel.radova.org/events/">Events</a></li>
+          <li><a href="https://devel.radova.org/latest/">Latest</a></li>
+          <li><a href="https://devel.radova.org/latest/">Latest</a></li>
+          <li><a href="https://devel.radova.org/release/">Release</a></li>
+        </ul>
+      </nav>
+
+      <div class="dropdown">
+        <button type="button" id="about-menu-btn" class="btn-navy" aria-haspopup="true" aria-expanded="false">About</button>
+        <div class="dropdown-content">
+          <a href="https://devel.radova.org/about/">About</a>
+          <a href="https://devel.radova.org/about/">About</a>
+          <a href="https://devel.radova.org/about/history">History</a>
+          <a href="https://devel.radova.org/about/history">History</a>
+          <a href="https://devel.radova.org/about/contact">Contact</a>
+          <a href="https://devel.radova.org/about/contact">Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button id="theme-toggle" type="button" class="btn-theme" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/>
+        </svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/>
+        </svg>
+      </button>
+      <button id="nav-toggle" type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="header-menu">
+        <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/>
+        </svg>
+      </button>
+      <button id="lang-toggle" type="button" class="btn-lang" aria-label="Switch language to Indonesian">EN</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-spec-strip" data-sys="SYS // CATEGORY: CORE">
+        <p class="hero-chip">Core &amp; System Tools</p>
+      </div>
+
+      <h1 id="hero-title">Core &amp; <span>System Tools</span></h1>
+      <p class="hero-lead">Complete index of kernel, boot, init, storage, memory, and audio system packages maintained by the Radova core team.</p>
+
+      <nav aria-label="Category Switcher">
+        <ul class="cat-pills">
+          <li><a href="/packages/categories/" class="cat-pill">All Categories</a></li>
+          <li><a href="/packages/categories/" class="cat-pill">All Categories</a></li>
+          <li><a href="/packages/categories/core/" class="cat-pill" aria-current="page">Core &amp; System</a></li>
+          <li><a href="/packages/categories/core/" class="cat-pill" aria-current="page">Core &amp; System</a></li>
+          <li><a href="/packages/categories/dev/" class="cat-pill">Development &amp; DevOps</a></li>
+          <li><a href="/packages/categories/dev/" class="cat-pill">Development &amp; DevOps</a></li>
+          <li><a href="/packages/categories/security/" class="cat-pill">Security &amp; Networking</a></li>
+          <li><a href="/packages/categories/security/" class="cat-pill">Security &amp; Networking</a></li>
+          <li><a href="/packages/categories/desktop/" class="cat-pill">Desktop &amp; Multimedia</a></li>
+          <li><a href="/packages/categories/desktop/" class="cat-pill">Desktop &amp; Multimedia</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section id="all-core" class="pkg-section" data-label="all core packages" aria-labelledby="sec-all-core">
+      <div class="sec-head">
+        <h2 id="sec-all-core" class="sec-title">All Core <span>Packages</span></h2>
+        <p class="sec-sub">9 signed packages available in the Core Stable channel.</p>
+      </div>
+
+      <div class="pkg-grid">
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">radova-kernel-lts</h3>
+            <p class="pkg-desc">Hardened Linux kernel LTS</p>
+            <div class="pkg-meta"><span class="pkg-ver">v6.12.8</span> <span class="pkg-tag">// Kernel</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">systemd-opt</h3>
+            <p class="pkg-desc">Fast parallel service manager</p>
+            <div class="pkg-meta"><span class="pkg-ver">v256.4</span> <span class="pkg-tag">// Core</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">radova-init</h3>
+            <p class="pkg-desc">Minimalist boot orchestrator</p>
+            <div class="pkg-meta"><span class="pkg-ver">v3.2.1</span> <span class="pkg-tag">// Core</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">btrfs-snap</h3>
+            <p class="pkg-desc">Automated filesystem snapshots</p>
+            <div class="pkg-meta"><span class="pkg-ver">v1.9.0</span> <span class="pkg-tag">// Storage</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">zram-tune</h3>
+            <p class="pkg-desc">Smart compressed swap daemon</p>
+            <div class="pkg-meta"><span class="pkg-ver">v2.1.4</span> <span class="pkg-tag">// Memory</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">grub-theme-radova</h3>
+            <p class="pkg-desc">Official Radova bootloader theme</p>
+            <div class="pkg-meta"><span class="pkg-ver">v1.4.2</span> <span class="pkg-tag">// Boot</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">pipewire-pro</h3>
+            <p class="pkg-desc">Low-latency audio routing stack</p>
+            <div class="pkg-meta"><span class="pkg-ver">v1.2.6</span> <span class="pkg-tag">// Audio</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">dracut-radova</h3>
+            <p class="pkg-desc">Modular initramfs image builder</p>
+            <div class="pkg-meta"><span class="pkg-ver">v105</span> <span class="pkg-tag">// Boot</span></div>
+          </div>
+        </a>
+        <a href="/packages/mans/" class="pkg-card">
+        <a href="/packages/mans/" class="pkg-card">
+          <span class="pkg-logo pkg-logo--core" aria-hidden="true"></span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">chrony-hardened</h3>
+            <p class="pkg-desc">Audited NTS time synchronization</p>
+            <div class="pkg-meta"><span class="pkg-ver">v4.6.1</span> <span class="pkg-tag">// Core</span></div>
+          </div>
+        </a>
+      </div>
+      <div class="sec-cta">
+        <a href="/packages/" class="btn btn-outline">Back to Package Index</a>
+        <a href="/packages/" class="btn btn-outline">Back to Package Index</a>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div class="cta-banner">
+        <div>
+          <h2 id="cta-title">Submit Your Package to Radova Packers</h2>
+          <p>Read the packaging manual and publish reproducible builds for the Radova Linux community.</p>
+        </div>
+        <a href="/packages/mans/" class="btn btn-primary btn-arrow">Read Packaging Manual</a>
+        <a href="/packages/mans/" class="btn btn-primary btn-arrow">Read Packaging Manual</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h2 class="footer-heading">Radova Packers</h2>
+        <p class="footer-brand-desc">Official package index, documentation, and manual portal for Radova Linux.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Packages</h2>
+        <ul class="footer-links">
+          <li><a href="/packages/categories/">All Categories</a></li>
+          <li><a href="/packages/categories/">All Categories</a></li>
+          <li><a href="/packages/categories/core/">Core &amp; System</a></li>
+          <li><a href="/packages/categories/core/">Core &amp; System</a></li>
+          <li><a href="/packages/categories/dev/">Development &amp; DevOps</a></li>
+          <li><a href="/packages/categories/dev/">Development &amp; DevOps</a></li>
+          <li><a href="/packages/categories/security/">Security &amp; Networking</a></li>
+          <li><a href="/packages/categories/security/">Security &amp; Networking</a></li>
+          <li><a href="/packages/categories/desktop/">Desktop &amp; Multimedia</a></li>
+          <li><a href="/packages/categories/desktop/">Desktop &amp; Multimedia</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Documentation</h2>
+        <ul class="footer-links">
+          <li><a href="/packages/mans/">Manual</a></li>
+          <li><a href="/packages/mans/">Manual</a></li>
+          <li><a href="/packages/blog/">Tutorial</a></li>
+          <li><a href="/packages/blog/">Tutorial</a></li>
+          <li><a href="/packages/docs/">Documentation</a></li>
+          <li><a href="/packages/docs/">Documentation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Community</h2>
+        <ul class="footer-links">
+          <li><a href="/packages/talks/">Forum</a></li>
+          <li><a href="/packages/talks/">Forum</a></li>
+          <li><a href="/packages/info/">Info</a></li>
+          <li><a href="/packages/info/">Info</a></li>
+          <li><a href="https://github.com/rozard-webgen/packers" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-brand-row">
+        <img src="/assets/logo.png" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
+        <img src="/assets/logo.png" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
+        <p class="footer-copy">Copyright 2026 Radova Linux. All rights reserved.</p>
+      </div>
+      <a href="#" id="back-to-top" class="footer-top">
+        <svg width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/>
+        </svg>
+        <span data-i18n="backToTop">Back to top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/loader.js" defer></script>
+  <script src="/assets/js/loader.js" defer></script>
+</body>
+</html>

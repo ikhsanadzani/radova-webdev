@@ -900,3 +900,8 @@ section[data-label]::before {
   align-items: center;
   gap: 0.75rem;
 }
+
+/* Terminal window dots (no inline styles) */
+.term-dot--red { background-color: #FF5F56; }
+.term-dot--yellow { background-color: #FFBD2E; }
+.term-dot--green { background-color: #27C93F; }
