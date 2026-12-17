@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <style>
+    .glide {
+      stroke-dasharray: 16 84;
+      animation: glide 6.18s linear infinite;
+    }
+
+    .glide.slow {
+      animation-duration: 9.88s;
+      animation-direction: reverse;
+      animation-delay: -3.09s;
+    }
+
+    @keyframes glide {
+      from { stroke-dashoffset: 100; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .glide { animation: none; stroke-dasharray: none; }
+    }
+  </style>
+
+  <defs>
+    <pattern id="phi-grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="17" r="0.9" fill="#7C8EA8" fill-opacity="0.2" />
+    </pattern>
+
+    <linearGradient id="fade-mask" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.1" />
+      <stop offset="23.6%" stop-color="#fff" stop-opacity="0.85" />
+      <stop offset="78.6%" stop-color="#fff" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+
+    <mask id="grid-mask">
+      <rect width="1200" height="675" fill="url(#fade-mask)" />
+    </mask>
+
+    <linearGradient id="rail-red" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DB000F" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF263F" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#DB000F" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="rail-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0035C6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#4777EF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0035C6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ribbon-red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF263F" stop-opacity="0.55" />
+      <stop offset="61.8%" stop-color="#FF263F" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FF263F" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ribbon-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4777EF" stop-opacity="0.55" />
+      <stop offset="61.8%" stop-color="#4777EF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#4777EF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ribbon-slate" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C8EA8" stop-opacity="0.38" />
+      <stop offset="61.8%" stop-color="#7C8EA8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#7C8EA8" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="x-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FF263F" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#4777EF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#4777EF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Masked 34px dot field -->
+  <rect width="1200" height="675" fill="url(#phi-grid)" mask="url(#grid-mask)" />
+
+  <!-- Soft radial aura at left Golden Section (cx=283.5, cy=338) -->
+  <circle cx="283.5" cy="338" r="175" fill="url(#x-glow)" />
+
+  <!-- Unified Golden-Ratio sweeping ribbons flowing from the X -->
+  <g stroke-linecap="round">
+    <path d="M283.5 338 C458 249 620 406 840 318 C960 270 1050 296 1140 282" stroke="url(#ribbon-red)" stroke-width="1.5" />
+    <path d="M283.5 338 C458 338 640 298 840 338 C980 366 1060 338 1150 338" stroke="url(#ribbon-slate)" stroke-width="1.5" />
+    <path d="M283.5 338 C458 427 620 270 840 358 C960 406 1050 380 1140 394" stroke="url(#ribbon-blue)" stroke-width="1.5" />
+
+    <!-- Smooth kinetic light pulses along the ribbons -->
+    <path pathLength="100" d="M283.5 338 C458 249 620 406 840 318 C960 270 1050 296 1140 282" stroke="#FF263F" stroke-width="2" stroke-opacity="0.6" class="glide" />
+    <path pathLength="100" d="M283.5 338 C458 427 620 270 840 358 C960 406 1050 380 1140 394" stroke="#4777EF" stroke-width="2" stroke-opacity="0.6" class="glide slow" />
+  </g>
+
+  <!-- Clean, bold tapered X anchored at Golden Section (cx=283.5, cy=338) -->
+  <g>
+    <polygon points="150,471.5 280,334.5 417,204.5 287,341.5" fill="url(#rail-red)" />
+    <polygon points="150,204.5 287,334.5 417,471.5 280,341.5" fill="url(#rail-blue)" />
+    <line pathLength="100" x1="150" y1="471.5" x2="417" y2="204.5" stroke="#FF263F" stroke-width="1.75" stroke-opacity="0.6" stroke-linecap="round" class="glide" />
+  </g>
+</svg>
