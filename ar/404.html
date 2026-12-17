@@ -14,7 +14,10 @@
 
 
 /*radova-nav-responsive*/@media (min-width:768px){.site-header .header-menu{gap:clamp(0.75rem,2vw,2.5rem)!important;min-width:0}.site-header .nav-list{gap:clamp(0.65rem,1.5vw,1.75rem)!important}}@media (min-width:768px) and (max-width:1023px){.site-header{gap:clamp(8px,1.2vw,14px)!important;padding-inline:16px!important}.site-header .nav-list{flex-wrap:wrap!important;row-gap:6px;gap:clamp(8px,1.2vw,16px)!important}.site-header .nav-list a{font-size:14px}.site-header .btn-navy,.site-header #about-menu-btn.btn-navy{padding:6px 12px;font-size:12px}.site-header button.btn-lang{padding:6px 10px;font-size:12px}}@media (max-width:767px){.site-header{gap:clamp(6px,2vw,12px)!important;padding-inline:12px!important}.site-header .btn-theme,.site-header .nav-toggle{width:44px!important;height:44px!important;min-width:44px;min-height:44px}.site-header button.btn-lang{min-height:44px;padding:7px 12px}.site-header button.btn-theme{margin-left:unset;margin-inline-start:auto}}.dropdown-content{overflow:hidden!important;border-radius:16px!important}.dropdown-content>a:first-child:hover,.dropdown-content>a:first-child:focus-visible{border-start-start-radius:16px!important;border-start-end-radius:16px!important}.dropdown-content>:last-child:hover,.dropdown-content>:last-child:focus-visible{border-end-start-radius:16px!important;border-end-end-radius:16px!important}</style>
-  <link rel="stylesheet" href="../assets/css/pages/404-below.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="../assets/css/atomic/critical.css">
+  <link rel="stylesheet" href="../assets/css/atomic/non-critical.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../assets/css/atomic/non-critical.css"></noscript>
+<link rel="stylesheet" href="../assets/css/pages/404-below.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="../assets/css/pages/404-below.css"></noscript>
 <link rel="stylesheet" href="../assets/css/fonts.css" media="print" onload="this.media='all'">
   <meta name="htmx-config" content='{"allowEval":false,"allowScriptTags":false,"selfRequestsOnly":true,"includeIndicatorStyles":false}'>
@@ -88,7 +91,7 @@
     </section>
   </main>
 
-  <footer class="site-footer w-full">
+  <footer class="site-footer w-full w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
     <div class="footer-grid d-grid">
       <nav class="footer-col d-block" aria-label="تعرّف على Radova">
         <h2 class="footer-heading font-heading fw-700 text-white">تعرّف على Radova</h2>

@@ -22,7 +22,10 @@
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}/*radova-spatial-ux*/@media (min-width:768px) and (max-width:1023px){.site-header .nav-list{flex-wrap:wrap!important;row-gap:6px}.site-header .header-menu{min-width:0}}@media (max-width:767px){.site-header .btn-theme{width:44px;height:44px;min-width:44px;min-height:44px}}/*radova-nav-responsive*/@media (min-width:768px){.site-header .header-menu{gap:clamp(0.75rem,2vw,2.5rem)!important;min-width:0}.site-header .nav-list{gap:clamp(0.65rem,1.5vw,1.75rem)!important}}@media (min-width:768px) and (max-width:1023px){.site-header{gap:clamp(8px,1.2vw,14px)!important;padding-inline:16px!important}.site-header .nav-list{flex-wrap:wrap!important;row-gap:6px;gap:clamp(8px,1.2vw,16px)!important}.site-header .nav-list a{font-size:14px}.site-header .btn-navy,.site-header #about-menu-btn.btn-navy{padding:6px 12px;font-size:12px}.site-header button.btn-lang{padding:6px 10px;font-size:12px}}@media (max-width:767px){.site-header{gap:clamp(6px,2vw,12px)!important;padding-inline:12px!important}.site-header .btn-theme,.site-header .nav-toggle{width:44px!important;height:44px!important;min-width:44px;min-height:44px}.site-header button.btn-lang{min-height:44px;padding:7px 12px}.site-header button.btn-theme{margin-left:unset;margin-inline-start:auto}}.dropdown-content{overflow:hidden!important;border-radius:16px!important}.dropdown-content>a:first-child:hover,.dropdown-content>a:first-child:focus-visible{border-start-start-radius:16px!important;border-start-end-radius:16px!important}.dropdown-content>:last-child:hover,.dropdown-content>:last-child:focus-visible{border-end-start-radius:16px!important;border-end-end-radius:16px!important}</style>
   <link rel="stylesheet" href="../assets/css/pages/404-below.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="../assets/css/pages/404-below.css"></noscript>
-  <link rel="stylesheet" href="../assets/css/pages/learns.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="../assets/css/atomic/critical.css">
+  <link rel="stylesheet" href="../assets/css/atomic/non-critical.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../assets/css/atomic/non-critical.css"></noscript>
+<link rel="stylesheet" href="../assets/css/pages/learns.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="../assets/css/pages/learns.css"></noscript>
   <script>try{if(localStorage.getItem("radova-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/fonts.css" media="print" onload="this.media='all'">
@@ -101,11 +104,11 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-grid">
+  <footer class="site-footer w-full max-w-none bg-footer dark:bg-footer-grad border-t-3-red py-footer text-footer-ink">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b">
       <nav class="footer-col" aria-label="Learn About Radova">
         <h2 class="footer-heading">Learn About Radova</h2>
-        <ul class="footer-links">
+        <ul class="flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/">About</a></li>
           <li><a href="https://devel.radova.org/about/history">History</a></li>
           <li><a href="https://devel.radova.org/latest/">Latest</a></li>
@@ -115,7 +118,7 @@
 
       <nav class="footer-col" aria-label="Resources">
         <h2 class="footer-heading">Resources</h2>
-        <ul class="footer-links">
+        <ul class="flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/packages/">Packages</a></li>
           <li><a target="_blank" rel="noopener" href="https://wiki.radova.org">Wiki</a></li>
           <li><a href="https://devel.radova.org/learns">Learning</a></li>
@@ -125,7 +128,7 @@
 
       <nav class="footer-col" aria-label="Core Pillars">
         <h2 class="footer-heading">Core Pillars</h2>
-        <ul class="footer-links">
+        <ul class="flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/#fitur">Memora</a></li>
           <li><a href="https://devel.radova.org/#fitur">Evrocks</a></li>
           <li><a href="https://devel.radova.org/#fitur">Coretez</a></li>
@@ -135,7 +138,7 @@
 
       <nav class="footer-col" aria-label="Help and Specs">
         <h2 class="footer-heading">Help &amp; Specs</h2>
-        <ul class="footer-links">
+        <ul class="flex flex-col items-start gap-2.5 m-0 p-0 list-none">
           <li><a href="https://devel.radova.org/about/contact">Contact</a></li>
           <li><a href="https://devel.radova.org/#fitur">System Requirements</a></li>
           <li><a href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
@@ -143,13 +146,13 @@
       </nav>
     </div>
 
-    <div class="footer-bottom">
-      <div class="footer-brand-bar">
+    <div class="flex flex-col md:flex-row items-start md:items-center md:justify-between gap-5 pt-7">
+      <div class="flex flex-wrap items-center gap-3">
         <span class="brand-lockup brand-lockup-light">
           <img src="../assets/favicon.svg" alt="" width="28" height="28" loading="eager" decoding="async">
           <span class="brand-name">RADOVA</span>
         </span>
-        <p class="footer-copy">© 2026 yuros.org · Released under the MIT License</p>
+        <p class="text-xs m-0">© 2026 yuros.org · Released under the MIT License</p>
       </div>
 
       <a class="footer-top" href="#main">Back to top ↑</a>
