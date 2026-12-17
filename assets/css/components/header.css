@@ -644,3 +644,5 @@ body > header.site-header,
         margin-inline-start: auto;
     }
 }
+
+.dropdown-content{overflow:hidden!important;border-radius:16px!important}.dropdown-content>a:first-child:hover,.dropdown-content>a:first-child:focus-visible{border-start-start-radius:16px!important;border-start-end-radius:16px!important}.dropdown-content>:last-child:hover,.dropdown-content>:last-child:focus-visible{border-end-start-radius:16px!important;border-end-end-radius:16px!important}
