@@ -243,3 +243,57 @@ footer.site-footer .footer-top {
   color: #FFFFFF !important;
   border-color: rgba(255, 255, 255, 0.55) !important;
 }
+/* Compact pill CTA lock for Back to top */
+footer.site-footer .footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding-top: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  footer.site-footer .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+body > footer.site-footer a.footer-top,
+footer.site-footer a.footer-top {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: fit-content !important;
+  max-width: max-content !important;
+  flex: 0 0 auto !important;
+  align-self: flex-start;
+  white-space: nowrap !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  line-height: 1 !important;
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+  padding: 0.45rem 0.95rem !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+}
+
+@media (min-width: 768px) {
+  body > footer.site-footer a.footer-top,
+  footer.site-footer a.footer-top {
+    align-self: auto;
+  }
+}
+
+body > footer.site-footer a.footer-top:hover,
+footer.site-footer a.footer-top:hover {
+  color: #FFFFFF !important;
+  border-color: var(--red-600) !important;
+  background-color: rgba(219, 0, 15, 0.18) !important;
+}
