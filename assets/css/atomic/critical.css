@@ -640,3 +640,5 @@
   .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .lg\:gap-10 { gap: 2.5rem; }
 }
+
+.grid-cols-meta { grid-template-columns: auto minmax(0, 1fr); }

@@ -57,6 +57,3 @@
 .hover\:ps-1\.5:hover { padding-inline-start: 0.35rem; }
 .transition-fast { transition: transform 200ms ease, border-color 180ms ease, box-shadow 180ms ease, color 150ms ease, padding-inline-start 150ms ease; }
 
-.grid-cols-row { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
-.grid-cols-meta { grid-template-columns: auto minmax(0, 1fr); }
-.grid-cols-grads { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }

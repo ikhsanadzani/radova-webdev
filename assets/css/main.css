@@ -84,7 +84,7 @@
 /* ---- base.css ---- */
 html,
 :root {
-    font-size: 100% !important;
+    font-size: 100%;
 }
 body > main {
     padding-block: 0;
