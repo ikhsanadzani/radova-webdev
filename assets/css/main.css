@@ -84,7 +84,6 @@
 /* ---- base.css ---- */
 html,
 :root {
-    --pico-font-size: 100% !important;
     font-size: 100% !important;
 }
 body > main {
@@ -120,13 +119,6 @@ button {
 *::before,
 *::after {
     box-sizing: border-box;
-}
-html,
-:root {
-    --pico-font-size: 100% !important;
-    font-size: 100% !important;
-    --font-heading: "Lato", system-ui, -apple-system, sans-serif;
-    --font-body: "Roboto Variable", system-ui, -apple-system, sans-serif;
 }
 body {
     font-family: var(--font-body);
@@ -292,16 +284,6 @@ html {
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-    }
-}
-@media (prefers-reduced-motion: reduce) {
-    *,
-    ::before,
-    ::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
