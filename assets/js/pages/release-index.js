@@ -10,6 +10,7 @@
   const PAGE_SIZE = 4;
   const spine = document.getElementById('spineList');
   const rows = spine ? Array.from(spine.querySelectorAll('.spine-row')) : [];
+  rows.slice(PAGE_SIZE).forEach((r) => r.setAttribute('data-panel-hidden', 'true'));
   if (!rows.length) return;
 
   const $ = (id) => document.getElementById(id);
@@ -47,8 +48,8 @@
     page = Math.max(1, Math.min(page, pages));
     const start = (page - 1) * PAGE_SIZE;
 
-    rows.forEach((r) => { if (true) { r.setAttribute('data-panel-hidden', 'true'); } else { r.removeAttribute('data-panel-hidden'); } });
-    visible.slice(start, start + PAGE_SIZE).forEach((r) => { if (false) { r.setAttribute('data-panel-hidden', 'true'); } else { r.removeAttribute('data-panel-hidden'); } });
+    rows.forEach((r) => r.setAttribute('data-panel-hidden', 'true'));
+    visible.slice(start, start + PAGE_SIZE).forEach((r) => r.removeAttribute('data-panel-hidden'));
 
     if ($('pagRange')) {
       $('pagRange').textContent = `CH.${pad(start + 1)}–${pad(Math.min(start + PAGE_SIZE, visible.length))} DARI ${pad(visible.length)}`;
@@ -57,7 +58,7 @@
     pageBtns.forEach((btn) => {
       const p = Number(btn.dataset.page);
       const current = p === page;
-      if (p > pages) { btn.setAttribute('data-panel-hidden', 'true'); } else { btn.removeAttribute('data-panel-hidden'); }
+      if (p > pages) btn.setAttribute('data-panel-hidden', 'true'); else btn.removeAttribute('data-panel-hidden');
       setActiveBtn(btn, current);
       btn.setAttribute('aria-current', current ? 'page' : 'false');
     });

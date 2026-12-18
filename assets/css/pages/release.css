@@ -127,3 +127,24 @@
     grid-column: auto;
   }
 }
+
+/* Chapter palette swatch dots */
+.swatch-dot[data-swatch="#2B1B1E"] { background-color: #2B1B1E; }
+.swatch-dot[data-swatch="#7C2D12"] { background-color: #7C2D12; }
+.swatch-dot[data-swatch="#F8F2F0"] { background-color: #F8F2F0; }
+.swatch-dot[data-swatch="#DC2626"] { background-color: #DC2626; }
+.swatch-dot[data-swatch="#0F2347"] { background-color: #0F2347; }
+.swatch-dot[data-swatch="#3B6E9C"] { background-color: #3B6E9C; }
+.swatch-dot[data-swatch="#E8F1F8"] { background-color: #E8F1F8; }
+.swatch-dot[data-swatch="#C8102E"] { background-color: #C8102E; }
+.swatch-dot[data-swatch="#0F4C5C"] { background-color: #0F4C5C; }
+.swatch-dot[data-swatch="#2A9D8F"] { background-color: #2A9D8F; }
+.swatch-dot[data-swatch="#EBF7F8"] { background-color: #EBF7F8; }
+.swatch-dot[data-swatch="#E63946"] { background-color: #E63946; }
+.swatch-dot[data-swatch="#2F3E35"] { background-color: #2F3E35; }
+.swatch-dot[data-swatch="#6B8074"] { background-color: #6B8074; }
+.swatch-dot[data-swatch="#F3F5F2"] { background-color: #F3F5F2; }
+.swatch-dot[data-swatch="#A80D1E"] { background-color: #A80D1E; }
+.swatch-dot[data-swatch="#1B2A4A"] { background-color: #1B2A4A; }
+.swatch-dot[data-swatch="#475569"] { background-color: #475569; }
+.swatch-dot[data-swatch="#F4F3FA"] { background-color: #F4F3FA; }

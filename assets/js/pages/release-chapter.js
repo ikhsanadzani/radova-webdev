@@ -8,10 +8,6 @@
 (function () {
   const $ = (id) => document.getElementById(id);
 
-  // Terapkan warna dot palet dari atribut data-swatch
-  document.querySelectorAll('[data-swatch]').forEach((dot) => {
-    dot.style.backgroundColor = dot.dataset.swatch;
-  });
 
   // 1. Sinkronisasi rilis bulanan Hero <-> Monthly Ledger
   function selectMonth(tag) {
